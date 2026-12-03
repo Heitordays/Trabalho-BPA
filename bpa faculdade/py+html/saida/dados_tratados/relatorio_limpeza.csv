@@ -1,0 +1,8 @@
+arquivo;defeito;quantidade;acao
+produtores.csv;Municipio com maiusculas/minusculas diferentes;80;padronizado para a grafia mais frequente
+produtores.csv;Nome com espacos duplicados;32;espacos extras removidos
+produtores.csv;Nome todo em maiuscula ou minuscula;47;padronizado (Primeira Letra Maiuscula)
+produtores.csv;CPF em dois formatos (com e sem pontuacao);845;"CPF e telefone NAO entram no arquivo tratado (nao sao necessarios; protecao de dados/LGPD)"
+avaliacoes_bpa.csv;Produtor com mais de uma visita (so a mais recente vale);40;removidas 1400 linhas de visitas antigas
+fazendas.csv;produtor_id que nao existe em produtores.csv;12;fazenda ignorada
+produtores.csv;Produtor cadastrado sem nenhuma avaliacao valida;45;fora da classificacao (listado a parte)

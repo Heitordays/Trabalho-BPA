@@ -1,0 +1,25 @@
+criterio;posicao;produtor_id;nome;nivel_atual;distancia;custo_correcao;payback_meses
+mais_perto;1;P0003;Bruno Lopes Vieira;padrao;1;160.00;0.11
+mais_perto;2;P0454;Marcelo Martins Souza;reprovado;1;160.00;0.11
+mais_perto;3;P0093;Marcos Lopes Martins;reprovado;1;160.00;0.11
+mais_perto;4;P0062;Carlos Martins Lopes;reprovado;1;160.00;0.11
+mais_perto;5;P0281;Vera Santos Santos;reprovado;1;160.00;0.12
+mais_perto;6;P0381;Marlene Pereira Oliveira;reprovado;1;160.00;0.12
+mais_perto;7;P0503;Gabriel Costa Oliveira;reprovado;1;160.00;0.15
+mais_perto;8;P0477;Ana Martins Fernandes;reprovado;1;160.00;0.15
+mais_perto;9;P0133;Rodrigo Soares Lima;reprovado;1;160.00;0.16
+mais_perto;10;P0237;Marcelo Ribeiro Soares;reprovado;1;160.00;0.16
+mais_perto;11;P0169;Felipe Ferreira Santos;reprovado;1;160.00;0.17
+mais_perto;12;P0695;Gabriel Silva Souza;padrao;1;160.00;0.17
+paga_mais_rapido;1;P0696;Francisco Costa Ferreira;reprovado;1;160.00;0.19
+paga_mais_rapido;2;P0546;Felipe Soares Martins;reprovado;1;160.00;0.19
+paga_mais_rapido;3;P0188;Ana Fernandes Almeida;padrao;1;250.00;0.19
+paga_mais_rapido;4;P0220;Rafael Martins Costa;reprovado;1;160.00;0.21
+paga_mais_rapido;5;P0318;Jose Martins Ferreira;reprovado;1;160.00;0.21
+paga_mais_rapido;6;P0690;Paulo Pereira Barbosa;padrao;1;340.00;0.22
+paga_mais_rapido;7;P0459;Sandra Vieira Almeida;reprovado;1;250.00;0.23
+paga_mais_rapido;8;P0750;Cleuza Costa Barbosa;padrao;1;340.00;0.23
+paga_mais_rapido;9;P0692;Vera Ribeiro Almeida;padrao;1;340.00;0.23
+paga_mais_rapido;10;P0290;Paulo Lopes Ribeiro;reprovado;1;250.00;0.23
+paga_mais_rapido;11;P0547;Eduardo Fernandes Alves;reprovado;1;380.00;0.24
+paga_mais_rapido;12;P0229;Felipe Alves Almeida;reprovado;1;250.00;0.24

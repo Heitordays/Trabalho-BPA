@@ -1,0 +1,846 @@
+produtor_id;nome;municipio;situacao
+P0001;Marcelo Alves Silva;Betim;ativo
+P0002;Antonio Martins Lopes;Sao Joaquim de Bicas;ativo
+P0003;Bruno Lopes Vieira;Mateus Leme;ativo
+P0004;Marcelo Lima Silva;Sao Joaquim de Bicas;ativo
+P0005;Rafael Ribeiro Carvalho;Itauna;ativo
+P0006;Marcos Soares Almeida;Betim;ativo
+P0007;Paulo Alves Lima;Esmeraldas;ativo
+P0008;Carlos Costa Rodrigues;Pitangui;ativo
+P0009;Marcos Martins Lopes;Esmeraldas;ativo
+P0010;Cleuza Silva Carvalho;Mateus Leme;ativo
+P0011;Marcelo Martins Ribeiro;Pitangui;ativo
+P0012;Eduardo Santos Almeida;Pitangui;ativo
+P0013;Ana Soares Lima;Pitangui;ativo
+P0014;Bruno Lopes Vieira;Itauna;ativo
+P0015;Lucas Fernandes Oliveira;Florestal;ativo
+P0016;Bruno Rodrigues Fernandes;Sao Joaquim de Bicas;ativo
+P0017;Rafael Soares Souza;Betim;ativo
+P0018;Marcelo Martins Lopes;Florestal;ativo
+P0019;Antonio Vieira Costa;Para de Minas;ativo
+P0020;Maria S. B.;Itauna;ativo
+P0021;Sandra F. A.;Juatuba;ativo
+P0022;Pedro Vieira Lopes;Esmeraldas;ativo
+P0023;Maria Fernandes Gomes;Mateus Leme;ativo
+P0024;Joao Martins Silva;Mateus Leme;ativo
+P0025;Joao Pereira Gomes;Mateus Leme;ativo
+P0026;Vera Barbosa Vieira;Betim;ativo
+P0027;Marcos Ribeiro Gomes;Betim;ativo
+P0028;Luiz Lopes Lima;Para de Minas;ativo
+P0029;Antonio Souza Almeida;Esmeraldas;ativo
+P0030;Ana S. V.;Florestal;ativo
+P0031;Marcos Lopes Santos;Sao Joaquim de Bicas;ativo
+P0032;Cleuza Soares Silva;Betim;ativo
+P0033;Rafael Carvalho Gomes;Mateus Leme;ativo
+P0034;Rafael S. R.;Florestal;ativo
+P0035;Sandra C. A.;Itauna;ativo
+P0036;Joao Alves Soares;Esmeraldas;ativo
+P0037;Ana Lima Fernandes;Florestal;ativo
+P0038;Jose Santos Lima;Itauna;ativo
+P0039;Marcos Fernandes Soares;Betim;ativo
+P0040;Ana Fernandes Gomes;Sao Joaquim de Bicas;ativo
+P0041;Rafael Gomes Oliveira;Igarape;ativo
+P0042;Francisco Ribeiro Lima;Mateus Leme;ativo
+P0043;Marlene Gomes Souza;Sao Joaquim de Bicas;ativo
+P0044;Marcos Rodrigues Pereira;Juatuba;ativo
+P0045;Paulo Pereira Pereira;Betim;ativo
+P0046;Cleuza Alves Costa;Juatuba;ativo
+P0047;Luiz Alves Barbosa;Betim;ativo
+P0048;Daniel Lopes Ferreira;Mateus Leme;ativo
+P0049;Francisco Almeida Martins;Mateus Leme;ativo
+P0050;Rafael Vieira Almeida;Betim;ativo
+P0051;Rafael Lopes Souza;Juatuba;ativo
+P0052;Marlene Costa Gomes;Igarape;ativo
+P0053;Luiz Lima Alves;Igarape;ativo
+P0054;Bruno Fernandes Silva;Itauna;ativo
+P0055;Gabriel Martins Fernandes;Esmeraldas;ativo
+P0056;Cleuza Rodrigues Carvalho;Florestal;ativo
+P0057;Rafael Almeida Gomes;Pitangui;ativo
+P0058;Paulo Vieira Alves;Itauna;ativo
+P0059;Carlos Martins Lopes;Sao Joaquim de Bicas;ativo
+P0060;Gabriel Lima Carvalho;Mateus Leme;ativo
+P0061;Vera Santos Ferreira;Pitangui;ativo
+P0062;Carlos Martins Lopes;Itauna;ativo
+P0063;Felipe Ferreira Carvalho;Itauna;ativo
+P0064;Jose Vieira Martins;Itauna;ativo
+P0065;Rodrigo Lima Oliveira;Juatuba;ativo
+P0066;Antonio Barbosa Martins;Para de Minas;ativo
+P0067;Paulo Santos Soares;Sao Joaquim de Bicas;ativo
+P0068;Sandra Barbosa Lopes;Florestal;ativo
+P0069;Antonio Oliveira Soares;Igarape;ativo
+P0070;Daniel Oliveira Souza;Betim;ativo
+P0071;Marcos Silva Almeida;Pitangui;ativo
+P0072;Daniel Alves Santos;Juatuba;ativo
+P0073;Pedro Fernandes Pereira;Esmeraldas;ativo
+P0074;Paulo Silva Martins;Betim;ativo
+P0075;Luiz Oliveira Almeida;Florestal;ativo
+P0076;Joao Alves Ribeiro;Betim;ativo
+P0077;Marlene Lima Ribeiro;Itauna;ativo
+P0078;Vera Martins Fernandes;Itauna;ativo
+P0079;Marlene Santos Silva;Esmeraldas;ativo
+P0080;Cleuza Soares Soares;Florestal;ativo
+P0081;Eduardo Martins Barbosa;Florestal;ativo
+P0082;Vera Carvalho Alves;Igarape;ativo
+P0083;Rafael Martins Soares;Pitangui;ativo
+P0084;Rodrigo Pereira Alves;Para de Minas;ativo
+P0085;Ana Rodrigues Soares;Igarape;ativo
+P0086;Marcos Gomes Oliveira;Igarape;ativo
+P0087;Luiz Soares Lopes;Mateus Leme;ativo
+P0088;Carlos Silva Ferreira;Juatuba;ativo
+P0089;Sandra C. S.;Igarape;ativo
+P0090;Vera Santos Carvalho;Mateus Leme;ativo
+P0091;Luiz Ferreira Martins;Florestal;ativo
+P0092;Joao Almeida Martins;Sao Joaquim de Bicas;ativo
+P0093;Marcos Lopes Martins;Juatuba;ativo
+P0094;Vera Fernandes Souza;Esmeraldas;ativo
+P0095;Lucas Vieira Lopes;Sao Joaquim de Bicas;ativo
+P0096;Jose Souza Pereira;Mateus Leme;ativo
+P0097;Pedro Vieira Fernandes;Para de Minas;ativo
+P0098;Eduardo Alves Gomes;Esmeraldas;ativo
+P0099;Maria Fernandes Silva;Igarape;ativo
+P0100;Vera Lima Martins;Pitangui;ativo
+P0101;Joao Santos Pereira;Para de Minas;ativo
+P0102;Marcelo Lima Gomes;Pitangui;ativo
+P0103;Felipe Vieira Martins;Betim;ativo
+P0104;Pedro Ferreira Lopes;Betim;ativo
+P0105;Felipe Carvalho Lima;Sao Joaquim de Bicas;ativo
+P0106;Paulo Almeida Carvalho;Juatuba;ativo
+P0107;Antonio Lima Lopes;Pitangui;ativo
+P0108;Vera Lopes Barbosa;Igarape;ativo
+P0109;Marcos Alves Alves;Florestal;ativo
+P0110;Joao Barbosa Lopes;Para de Minas;ativo
+P0111;Francisco Alves Soares;Sao Joaquim de Bicas;ativo
+P0112;Jose Costa Carvalho;Para de Minas;ativo
+P0113;Gabriel O. G.;Esmeraldas;ativo
+P0114;Maria Santos Rodrigues;Igarape;ativo
+P0115;Carlos Fernandes Vieira;Betim;ativo
+P0116;Francisco A. S.;Juatuba;ativo
+P0117;Sandra Pereira Gomes;Sao Joaquim de Bicas;ativo
+P0118;Lucas Soares Souza;Igarape;ativo
+P0119;Marlene Silva Barbosa;Juatuba;ativo
+P0120;Cleuza B. A.;Esmeraldas;ativo
+P0121;Ana Souza Lopes;Mateus Leme;ativo
+P0122;Vera Vieira Almeida;Betim;ativo
+P0123;Paulo Gomes Vieira;Betim;ativo
+P0124;Paulo Almeida Oliveira;Mateus Leme;ativo
+P0125;Gabriel Fernandes Rodrigues;Florestal;ativo
+P0126;Francisco Ribeiro Souza;Sao Joaquim de Bicas;ativo
+P0127;Felipe Ribeiro Ferreira;Sao Joaquim de Bicas;ativo
+P0128;Ana Silva Martins;Juatuba;ativo
+P0129;Daniel Gomes Ribeiro;Sao Joaquim de Bicas;ativo
+P0130;Gabriel Lima Lima;Florestal;ativo
+P0131;Rodrigo P. R.;Itauna;ativo
+P0132;Cleuza Lopes Martins;Juatuba;ativo
+P0133;Rodrigo Soares Lima;Juatuba;ativo
+P0134;Paulo Martins Costa;Betim;ativo
+P0135;Gabriel Lima Carvalho;Pitangui;ativo
+P0136;Joao Oliveira Martins;Juatuba;ativo
+P0137;Pedro Soares Rodrigues;Betim;ativo
+P0138;Vera Martins Gomes;Florestal;ativo
+P0139;Antonio Alves Santos;Para de Minas;ativo
+P0140;Gabriel Fernandes Costa;Pitangui;ativo
+P0141;Ana Gomes Ribeiro;Juatuba;ativo
+P0142;Luiz Lopes Alves;Para de Minas;ativo
+P0143;Daniel Ferreira Almeida;Pitangui;ativo
+P0144;Antonio Alves Lima;Itauna;ativo
+P0145;Marcelo Carvalho Carvalho;Itauna;ativo
+P0146;Pedro Barbosa Gomes;Pitangui;ativo
+P0147;Gabriel Ferreira Costa;Juatuba;ativo
+P0148;Gabriel Soares Oliveira;Esmeraldas;ativo
+P0149;Ana Souza Costa;Itauna;ativo
+P0150;Pedro Oliveira Almeida;Juatuba;ativo
+P0151;Cleuza Ferreira Santos;Para de Minas;ativo
+P0152;Bruno Ribeiro Ferreira;Sao Joaquim de Bicas;ativo
+P0153;Rodrigo P. S.;Sao Joaquim de Bicas;ativo
+P0154;Pedro Lima Lopes;Esmeraldas;ativo
+P0155;Rafael Fernandes Rodrigues;Pitangui;ativo
+P0156;Antonio Ribeiro Martins;Para de Minas;ativo
+P0157;Marcos Barbosa Fernandes;Para de Minas;ativo
+P0158;Ana Santos Almeida;Betim;ativo
+P0159;Gabriel Fernandes Barbosa;Itauna;ativo
+P0160;Ana Fernandes Fernandes;Itauna;ativo
+P0161;Daniel Silva Almeida;Itauna;ativo
+P0162;Paulo Alves Carvalho;Betim;ativo
+P0163;Ana Gomes Oliveira;Para de Minas;ativo
+P0164;Paulo Rodrigues Rodrigues;Juatuba;ativo
+P0165;Marlene Alves Vieira;Esmeraldas;ativo
+P0166;Jose Fernandes Pereira;Betim;ativo
+P0167;Pedro Ferreira Vieira;Florestal;ativo
+P0168;Eduardo Gomes Costa;Igarape;ativo
+P0169;Felipe Ferreira Santos;Itauna;ativo
+P0170;Marlene Gomes Ferreira;Mateus Leme;ativo
+P0171;Paulo Ferreira Vieira;Igarape;ativo
+P0172;Lucas Ribeiro Santos;Itauna;ativo
+P0173;Francisco F. R.;Sao Joaquim de Bicas;ativo
+P0174;Eduardo Martins Almeida;Esmeraldas;ativo
+P0175;Maria Fernandes Fernandes;Betim;ativo
+P0176;Bruno Lima Rodrigues;Itauna;ativo
+P0177;Carlos Rodrigues Martins;Itauna;ativo
+P0178;Marcelo Costa Rodrigues;Para de Minas;ativo
+P0179;Bruno Martins Oliveira;Igarape;ativo
+P0180;Sandra Fernandes Silva;Pitangui;ativo
+P0181;Lucas Soares Souza;Mateus Leme;ativo
+P0182;Maria Almeida Souza;Juatuba;ativo
+P0183;Felipe Gomes Ferreira;Igarape;ativo
+P0184;Felipe Rodrigues Martins;Igarape;ativo
+P0185;Rafael Rodrigues Silva;Juatuba;ativo
+P0186;Carlos Santos Lima;Mateus Leme;ativo
+P0187;Daniel Lima Gomes;Florestal;ativo
+P0188;Ana Fernandes Almeida;Mateus Leme;ativo
+P0189;Antonio Rodrigues Lopes;Betim;ativo
+P0190;Antonio M. R.;Florestal;ativo
+P0191;Marlene R. V.;Mateus Leme;ativo
+P0192;Ana Gomes Vieira;Para de Minas;ativo
+P0193;Antonio Rodrigues Carvalho;Itauna;ativo
+P0194;Joao Souza Almeida;Florestal;ativo
+P0195;Luiz Rodrigues Costa;Juatuba;ativo
+P0196;Sandra Soares Almeida;Igarape;ativo
+P0197;Maria Gomes Carvalho;Florestal;ativo
+P0198;Eduardo Oliveira Lopes;Para de Minas;ativo
+P0199;Francisco Alves Oliveira;Itauna;ativo
+P0200;Lucas Soares Souza;Itauna;ativo
+P0201;Marcelo M. B.;Mateus Leme;ativo
+P0202;Antonio Santos Vieira;Sao Joaquim de Bicas;ativo
+P0203;Marcelo Soares Souza;Itauna;ativo
+P0204;Jose Oliveira Oliveira;Para de Minas;ativo
+P0205;Vera S. F.;Sao Joaquim de Bicas;ativo
+P0206;Joao Ribeiro Souza;Sao Joaquim de Bicas;ativo
+P0207;Antonio Alves Lima;Para de Minas;ativo
+P0208;Jose Rodrigues Rodrigues;Para de Minas;ativo
+P0209;Eduardo Lima Fernandes;Esmeraldas;ativo
+P0210;Vera F. S.;Itauna;ativo
+P0211;Marlene Vieira Oliveira;Juatuba;ativo
+P0212;Jose Costa Santos;Mateus Leme;ativo
+P0213;Sandra Rodrigues Almeida;Betim;ativo
+P0214;Pedro Martins Gomes;Florestal;ativo
+P0215;Rafael Rodrigues Fernandes;Itauna;ativo
+P0216;Cleuza Gomes Souza;Igarape;ativo
+P0217;Marcos Ferreira Carvalho;Pitangui;ativo
+P0218;Ana Barbosa Almeida;Juatuba;ativo
+P0219;Cleuza Vieira Ferreira;Florestal;ativo
+P0220;Rafael Martins Costa;Pitangui;ativo
+P0221;Ana Alves Silva;Para de Minas;ativo
+P0222;Jose Soares Rodrigues;Betim;ativo
+P0223;Carlos Rodrigues Souza;Sao Joaquim de Bicas;ativo
+P0224;Sandra Carvalho Soares;Itauna;ativo
+P0225;Gabriel Soares Pereira;Sao Joaquim de Bicas;ativo
+P0226;Marcelo Gomes Ribeiro;Itauna;ativo
+P0227;Paulo Soares Lima;Betim;ativo
+P0228;Vera Ribeiro Ferreira;Juatuba;ativo
+P0229;Felipe Alves Almeida;Para de Minas;ativo
+P0230;Rodrigo O. V.;Florestal;ativo
+P0231;Lucas Silva Silva;Betim;ativo
+P0232;Marlene Costa Oliveira;Florestal;ativo
+P0233;Gabriel Vieira Gomes;Esmeraldas;ativo
+P0234;Luiz Soares Gomes;Pitangui;ativo
+P0235;Marcelo Santos Lima;Betim;ativo
+P0236;Francisco Fernandes Oliveira;Igarape;ativo
+P0237;Marcelo Ribeiro Soares;Mateus Leme;ativo
+P0238;Eduardo Vieira Lima;Pitangui;ativo
+P0239;Rafael Lopes Fernandes;Juatuba;ativo
+P0240;Joao Pereira Vieira;Mateus Leme;ativo
+P0241;Daniel Carvalho Alves;Sao Joaquim de Bicas;ativo
+P0242;Ana Lima Costa;Mateus Leme;ativo
+P0243;Rafael Ribeiro Silva;Igarape;ativo
+P0244;Cleuza Vieira Martins;Igarape;ativo
+P0245;Antonio Martins Lopes;Mateus Leme;ativo
+P0246;Marcos Lopes Alves;Itauna;ativo
+P0247;Lucas Martins Alves;Sao Joaquim de Bicas;ativo
+P0248;Paulo Gomes Lopes;Itauna;ativo
+P0249;Marlene Oliveira Lima;Pitangui;ativo
+P0250;Maria Souza Souza;Sao Joaquim de Bicas;ativo
+P0251;Marcos Costa Gomes;Igarape;ativo
+P0252;Vera Silva Silva;Pitangui;ativo
+P0253;Rafael Santos Costa;Betim;ativo
+P0254;Rodrigo Lopes Lima;Sao Joaquim de Bicas;ativo
+P0255;Antonio Martins Almeida;Itauna;ativo
+P0256;Daniel Carvalho Vieira;Esmeraldas;ativo
+P0257;Vera Soares Souza;Betim;ativo
+P0258;Eduardo Ribeiro Barbosa;Esmeraldas;ativo
+P0259;Vera Rodrigues Lopes;Pitangui;ativo
+P0260;Marcelo Ribeiro Soares;Mateus Leme;ativo
+P0261;Ana Almeida Vieira;Juatuba;ativo
+P0262;Daniel Soares Soares;Esmeraldas;ativo
+P0263;Antonio A. A.;Para de Minas;ativo
+P0264;Gabriel Alves Oliveira;Mateus Leme;ativo
+P0265;Vera Martins Fernandes;Juatuba;ativo
+P0266;Maria Ribeiro Soares;Betim;ativo
+P0267;Vera Santos Ribeiro;Mateus Leme;ativo
+P0268;Carlos Almeida Soares;Pitangui;ativo
+P0269;Bruno Barbosa Lopes;Mateus Leme;ativo
+P0270;Carlos Gomes Alves;Mateus Leme;ativo
+P0271;Bruno Fernandes Lopes;Itauna;ativo
+P0272;Jose Costa Costa;Mateus Leme;ativo
+P0273;Joao Rodrigues Alves;Mateus Leme;ativo
+P0274;Luiz Soares Barbosa;Para de Minas;ativo
+P0275;Vera Ferreira Lopes;Florestal;ativo
+P0276;Joao Lima Vieira;Igarape;ativo
+P0277;Felipe Souza Fernandes;Sao Joaquim de Bicas;ativo
+P0278;Eduardo Rodrigues Ferreira;Igarape;ativo
+P0279;Rodrigo Silva Martins;Para de Minas;ativo
+P0280;Gabriel Vieira Costa;Florestal;ativo
+P0281;Vera Santos Santos;Juatuba;ativo
+P0282;Francisco Gomes Almeida;Esmeraldas;ativo
+P0283;Rafael Almeida Lopes;Para de Minas;ativo
+P0284;Cleuza Fernandes Silva;Esmeraldas;ativo
+P0285;Gabriel Pereira Ferreira;Esmeraldas;ativo
+P0286;Francisco Alves Pereira;Pitangui;ativo
+P0287;Paulo Ferreira Barbosa;Igarape;ativo
+P0288;Antonio Ferreira Vieira;Betim;ativo
+P0289;Vera S. R.;Igarape;ativo
+P0290;Paulo Lopes Ribeiro;Juatuba;ativo
+P0291;Cleuza Carvalho Lopes;Para de Minas;ativo
+P0292;Bruno Soares Ferreira;Mateus Leme;ativo
+P0293;Bruno Fernandes Souza;Itauna;ativo
+P0294;Carlos Almeida Ferreira;Florestal;ativo
+P0295;Joao O. G.;Mateus Leme;ativo
+P0296;Rafael Oliveira Fernandes;Pitangui;ativo
+P0297;Francisco Carvalho Rodrigues;Igarape;ativo
+P0298;Gabriel Vieira Fernandes;Betim;ativo
+P0299;Carlos Alves Barbosa;Sao Joaquim de Bicas;ativo
+P0300;Eduardo Rodrigues Rodrigues;Betim;ativo
+P0301;Daniel Ferreira Pereira;Betim;ativo
+P0302;Pedro Souza Martins;Betim;ativo
+P0303;Sandra Lima Lopes;Juatuba;ativo
+P0304;Paulo Silva Carvalho;Para de Minas;ativo
+P0305;Francisco Vieira Barbosa;Juatuba;ativo
+P0306;Marcos Carvalho Lopes;Betim;ativo
+P0307;Antonio Alves Gomes;Sao Joaquim de Bicas;ativo
+P0308;Gabriel Ribeiro Santos;Pitangui;ativo
+P0309;Cleuza Rodrigues Barbosa;Para de Minas;ativo
+P0310;Jose Santos Barbosa;Sao Joaquim de Bicas;ativo
+P0311;Joao Vieira Martins;Igarape;ativo
+P0312;Maria Vieira Ferreira;Itauna;ativo
+P0313;Daniel Alves Lima;Para de Minas;ativo
+P0314;Felipe Pereira Rodrigues;Betim;ativo
+P0315;Marlene Soares Rodrigues;Juatuba;ativo
+P0316;Cleuza Santos Costa;Florestal;ativo
+P0317;Maria Costa Rodrigues;Mateus Leme;ativo
+P0318;Jose Martins Ferreira;Betim;ativo
+P0319;Felipe Souza Almeida;Para de Minas;ativo
+P0320;Rafael Oliveira Ferreira;Para de Minas;ativo
+P0321;Joao Santos Rodrigues;Pitangui;ativo
+P0322;Carlos Souza Gomes;Mateus Leme;ativo
+P0323;Rodrigo Alves Souza;Esmeraldas;ativo
+P0324;Rafael Rodrigues Martins;Florestal;ativo
+P0325;Marcos Rodrigues Alves;Para de Minas;ativo
+P0326;Rafael Ferreira Martins;Itauna;ativo
+P0327;Vera Gomes Oliveira;Juatuba;ativo
+P0328;Bruno Fernandes Pereira;Pitangui;ativo
+P0329;Francisco C. L.;Betim;ativo
+P0330;Luiz Alves Soares;Pitangui;ativo
+P0331;Ana Lima Fernandes;Itauna;ativo
+P0332;Rafael Gomes Santos;Juatuba;ativo
+P0333;Daniel Martins Fernandes;Florestal;ativo
+P0334;Luiz Carvalho Oliveira;Sao Joaquim de Bicas;ativo
+P0335;Eduardo Almeida Souza;Para de Minas;ativo
+P0336;Maria Silva Barbosa;Pitangui;ativo
+P0337;Marlene Pereira Almeida;Sao Joaquim de Bicas;ativo
+P0338;Paulo Lima Pereira;Igarape;ativo
+P0339;Lucas Lima Pereira;Igarape;ativo
+P0340;Luiz Lima Vieira;Sao Joaquim de Bicas;ativo
+P0341;Cleuza Oliveira Silva;Para de Minas;ativo
+P0342;Gabriel Martins Oliveira;Esmeraldas;ativo
+P0343;Vera Alves Pereira;Florestal;ativo
+P0344;Vera Oliveira Rodrigues;Pitangui;ativo
+P0345;Marcelo Martins Ribeiro;Pitangui;ativo
+P0346;Rodrigo Rodrigues Alves;Esmeraldas;ativo
+P0347;Ana Ferreira Rodrigues;Igarape;ativo
+P0348;Lucas Oliveira Barbosa;Pitangui;ativo
+P0349;Pedro Soares Soares;Sao Joaquim de Bicas;ativo
+P0350;Carlos Ribeiro Alves;Esmeraldas;ativo
+P0351;Bruno Barbosa Barbosa;Para de Minas;ativo
+P0352;Francisco Fernandes Gomes;Juatuba;ativo
+P0353;Pedro Almeida Costa;Itauna;ativo
+P0354;Carlos Ribeiro Gomes;Esmeraldas;ativo
+P0355;Antonio Alves Alves;Juatuba;ativo
+P0356;Marlene Rodrigues Vieira;Itauna;ativo
+P0357;Luiz Martins Almeida;Esmeraldas;ativo
+P0358;Rodrigo V. V.;Betim;ativo
+P0359;Sandra Gomes Vieira;Mateus Leme;ativo
+P0360;Marcelo Alves Souza;Juatuba;ativo
+P0361;Lucas Silva Lima;Juatuba;ativo
+P0362;Vera Costa Carvalho;Para de Minas;ativo
+P0363;Jose Ribeiro Ferreira;Para de Minas;ativo
+P0364;Gabriel Souza Carvalho;Esmeraldas;ativo
+P0365;Carlos Souza Carvalho;Florestal;ativo
+P0366;Maria Lima Soares;Itauna;ativo
+P0367;Ana Pereira Pereira;Pitangui;ativo
+P0368;Rodrigo Silva Soares;Florestal;ativo
+P0369;Luiz Oliveira Fernandes;Juatuba;ativo
+P0370;Lucas Souza Ferreira;Mateus Leme;ativo
+P0371;Maria Lopes Alves;Igarape;ativo
+P0372;Sandra Souza Lima;Sao Joaquim de Bicas;ativo
+P0373;Bruno Pereira Costa;Mateus Leme;ativo
+P0374;Luiz Ribeiro Lopes;Juatuba;ativo
+P0375;Gabriel Lima Lima;Pitangui;ativo
+P0376;Marlene Soares Barbosa;Igarape;ativo
+P0377;Cleuza Soares Vieira;Igarape;ativo
+P0378;Ana Lima Martins;Itauna;ativo
+P0379;Paulo Alves Silva;Pitangui;ativo
+P0380;Luiz Oliveira Carvalho;Para de Minas;ativo
+P0381;Marlene Pereira Oliveira;Itauna;ativo
+P0382;Francisco Carvalho Fernandes;Pitangui;ativo
+P0383;Carlos G. R.;Mateus Leme;ativo
+P0384;Marcos Gomes Gomes;Itauna;ativo
+P0385;Pedro Fernandes Alves;Igarape;ativo
+P0386;Joao Pereira Pereira;Esmeraldas;ativo
+P0387;Marlene Oliveira Lima;Esmeraldas;ativo
+P0388;Eduardo F. S.;Igarape;ativo
+P0389;Maria Santos Santos;Igarape;ativo
+P0390;Luiz Silva Souza;Esmeraldas;ativo
+P0391;Cleuza Ferreira Almeida;Mateus Leme;ativo
+P0392;Ana Silva Silva;Pitangui;ativo
+P0393;Rodrigo S. C.;Florestal;ativo
+P0394;Paulo Oliveira Lima;Para de Minas;ativo
+P0395;Cleuza Silva Lopes;Betim;ativo
+P0396;Marcelo Silva Fernandes;Betim;ativo
+P0397;Paulo Vieira Santos;Igarape;ativo
+P0398;Gabriel V. O.;Mateus Leme;ativo
+P0399;Rafael Lopes Gomes;Pitangui;ativo
+P0400;Rodrigo Carvalho Soares;Pitangui;ativo
+P0401;Francisco Souza Barbosa;Betim;ativo
+P0402;Bruno Souza Alves;Pitangui;ativo
+P0403;Jose P. S.;Itauna;ativo
+P0404;Eduardo Martins Lopes;Sao Joaquim de Bicas;ativo
+P0405;Vera Lopes Silva;Mateus Leme;ativo
+P0406;Marcelo Carvalho Santos;Betim;ativo
+P0407;Ana Rodrigues Barbosa;Mateus Leme;ativo
+P0408;Luiz Martins Ferreira;Pitangui;ativo
+P0409;Jose Soares Carvalho;Florestal;ativo
+P0410;Daniel Soares Ribeiro;Sao Joaquim de Bicas;ativo
+P0411;Sandra Oliveira Lima;Igarape;ativo
+P0412;Marcos Lopes Pereira;Florestal;ativo
+P0413;Paulo Pereira Alves;Mateus Leme;ativo
+P0414;Marcos Almeida Fernandes;Juatuba;ativo
+P0415;Francisco Carvalho Pereira;Sao Joaquim de Bicas;ativo
+P0416;Luiz Oliveira Fernandes;Para de Minas;ativo
+P0417;Bruno Almeida Oliveira;Betim;ativo
+P0418;Jose Almeida Costa;Mateus Leme;ativo
+P0419;Antonio Oliveira Martins;Juatuba;ativo
+P0420;Gabriel Carvalho Lopes;Igarape;ativo
+P0421;Gabriel Lopes Silva;Mateus Leme;ativo
+P0422;Carlos Ferreira Souza;Esmeraldas;ativo
+P0423;Marlene Souza Gomes;Florestal;ativo
+P0424;Felipe Pereira Ribeiro;Mateus Leme;ativo
+P0425;Daniel Pereira Silva;Florestal;ativo
+P0426;Vera Santos Costa;Igarape;ativo
+P0427;Ana Alves Vieira;Juatuba;ativo
+P0428;Marcos Barbosa Oliveira;Mateus Leme;ativo
+P0429;Marcelo Vieira Martins;Juatuba;ativo
+P0430;Eduardo Soares Silva;Betim;ativo
+P0431;Carlos Almeida Martins;Para de Minas;ativo
+P0432;Marcelo Ribeiro Vieira;Mateus Leme;ativo
+P0433;Eduardo Barbosa Oliveira;Pitangui;ativo
+P0434;Sandra Fernandes Vieira;Para de Minas;ativo
+P0435;Marcos Alves Silva;Esmeraldas;ativo
+P0436;Eduardo Costa Vieira;Pitangui;ativo
+P0437;Cleuza Santos Costa;Igarape;ativo
+P0438;Paulo Barbosa Rodrigues;Para de Minas;ativo
+P0439;Maria Fernandes Ribeiro;Para de Minas;ativo
+P0440;Marlene Soares Oliveira;Pitangui;ativo
+P0441;Marcos Santos Alves;Florestal;ativo
+P0442;Marcos F. A.;Esmeraldas;ativo
+P0443;Rodrigo Costa Vieira;Betim;ativo
+P0444;Luiz Oliveira Silva;Juatuba;ativo
+P0445;Rafael Lopes Almeida;Itauna;ativo
+P0446;Sandra Lima Martins;Betim;ativo
+P0447;Cleuza Silva Alves;Para de Minas;ativo
+P0448;Gabriel Lopes Vieira;Sao Joaquim de Bicas;ativo
+P0449;Antonio Santos Vieira;Pitangui;ativo
+P0450;Daniel Silva Silva;Igarape;ativo
+P0451;Eduardo Alves Vieira;Juatuba;ativo
+P0452;Paulo Silva Pereira;Sao Joaquim de Bicas;ativo
+P0453;Eduardo Oliveira Fernandes;Sao Joaquim de Bicas;ativo
+P0454;Marcelo Martins Souza;Mateus Leme;ativo
+P0455;Carlos C. A.;Igarape;ativo
+P0456;Luiz Pereira Alves;Betim;ativo
+P0457;Cleuza Vieira Barbosa;Betim;ativo
+P0458;Marlene Ribeiro Lima;Sao Joaquim de Bicas;ativo
+P0459;Sandra Vieira Almeida;Sao Joaquim de Bicas;ativo
+P0460;Jose Lopes Costa;Mateus Leme;ativo
+P0461;Gabriel Fernandes Soares;Mateus Leme;ativo
+P0462;Jose Martins Fernandes;Betim;ativo
+P0463;Bruno Alves Souza;Florestal;ativo
+P0464;Luiz Soares Gomes;Sao Joaquim de Bicas;ativo
+P0465;Daniel Alves Carvalho;Pitangui;ativo
+P0466;Joao Gomes Ferreira;Mateus Leme;ativo
+P0467;Bruno Vieira Lima;Itauna;ativo
+P0468;Marcelo Soares Alves;Pitangui;ativo
+P0469;Francisco Costa Carvalho;Juatuba;ativo
+P0470;Lucas Fernandes Silva;Sao Joaquim de Bicas;ativo
+P0471;Felipe Gomes Lopes;Esmeraldas;ativo
+P0472;Vera Silva Ferreira;Mateus Leme;ativo
+P0473;Maria Pereira Fernandes;Igarape;ativo
+P0474;Paulo Santos Pereira;Florestal;ativo
+P0475;Vera Ribeiro Soares;Florestal;ativo
+P0476;Francisco Gomes Ferreira;Igarape;ativo
+P0477;Ana Martins Fernandes;Para de Minas;ativo
+P0478;Antonio Silva Carvalho;Betim;ativo
+P0479;Marlene Carvalho Fernandes;Esmeraldas;ativo
+P0480;Eduardo Ribeiro Rodrigues;Para de Minas;ativo
+P0481;Joao Gomes Souza;Florestal;ativo
+P0482;Maria Carvalho Rodrigues;Igarape;ativo
+P0483;Marcos Carvalho Carvalho;Mateus Leme;ativo
+P0484;Felipe C. V.;Sao Joaquim de Bicas;ativo
+P0485;Jose Lopes Vieira;Esmeraldas;ativo
+P0486;Cleuza Costa Lima;Esmeraldas;ativo
+P0487;Cleuza Barbosa Santos;Igarape;ativo
+P0488;Ana Souza Ferreira;Betim;ativo
+P0489;Ana Pereira Oliveira;Esmeraldas;ativo
+P0490;Gabriel Souza Oliveira;Juatuba;ativo
+P0491;Luiz Lopes Soares;Juatuba;ativo
+P0492;Marcos Gomes Souza;Sao Joaquim de Bicas;ativo
+P0493;Francisco Vieira Ferreira;Igarape;ativo
+P0494;Antonio Oliveira Soares;Betim;ativo
+P0495;Marlene Alves Martins;Igarape;ativo
+P0496;Luiz Soares Rodrigues;Sao Joaquim de Bicas;ativo
+P0497;Bruno Almeida Ferreira;Itauna;ativo
+P0498;Sandra Costa Fernandes;Igarape;ativo
+P0499;Luiz Barbosa Soares;Florestal;ativo
+P0500;Carlos Souza Gomes;Itauna;ativo
+P0501;Paulo Oliveira Almeida;Sao Joaquim de Bicas;ativo
+P0502;Eduardo Oliveira Silva;Esmeraldas;ativo
+P0503;Gabriel Costa Oliveira;Itauna;ativo
+P0504;Sandra Barbosa Lopes;Mateus Leme;ativo
+P0505;Ana Alves Almeida;Esmeraldas;ativo
+P0506;Maria Soares Alves;Betim;ativo
+P0507;Maria Carvalho Pereira;Para de Minas;ativo
+P0508;Joao Silva Pereira;Itauna;ativo
+P0509;Marcelo Ferreira Lopes;Pitangui;ativo
+P0510;Cleuza Martins Costa;Betim;ativo
+P0511;Carlos Alves Barbosa;Pitangui;ativo
+P0512;Gabriel Ribeiro Fernandes;Igarape;ativo
+P0513;Maria Vieira Barbosa;Florestal;ativo
+P0514;Joao Pereira Barbosa;Florestal;ativo
+P0515;Francisco Silva Alves;Esmeraldas;ativo
+P0516;Bruno C. B.;Juatuba;ativo
+P0517;Felipe Almeida Souza;Betim;ativo
+P0518;Pedro Silva Almeida;Betim;ativo
+P0519;Sandra Martins Almeida;Mateus Leme;ativo
+P0520;Maria Vieira Ferreira;Para de Minas;ativo
+P0521;Vera Oliveira Lopes;Mateus Leme;ativo
+P0522;Gabriel Gomes Lopes;Igarape;ativo
+P0523;Paulo Soares Souza;Itauna;ativo
+P0524;Carlos Vieira Barbosa;Sao Joaquim de Bicas;ativo
+P0525;Rafael Gomes Costa;Sao Joaquim de Bicas;ativo
+P0526;Marcelo Alves Pereira;Sao Joaquim de Bicas;ativo
+P0527;Maria Barbosa Costa;Para de Minas;ativo
+P0528;Paulo Oliveira Silva;Sao Joaquim de Bicas;ativo
+P0529;Francisco Silva Lopes;Betim;ativo
+P0530;Paulo Fernandes Lima;Para de Minas;ativo
+P0531;Eduardo Lima Lopes;Pitangui;ativo
+P0532;Antonio Fernandes Oliveira;Sao Joaquim de Bicas;ativo
+P0533;Maria Barbosa Almeida;Betim;ativo
+P0534;Maria Soares Soares;Sao Joaquim de Bicas;ativo
+P0535;Francisco Ferreira Rodrigues;Florestal;ativo
+P0536;Marcos Souza Lopes;Juatuba;ativo
+P0537;Paulo Pereira Costa;Igarape;ativo
+P0538;Marcelo Almeida Barbosa;Juatuba;ativo
+P0539;Rodrigo Ferreira Rodrigues;Juatuba;ativo
+P0540;Marlene Costa Santos;Sao Joaquim de Bicas;ativo
+P0541;Lucas Silva Carvalho;Florestal;ativo
+P0542;Jose Barbosa Barbosa;Florestal;ativo
+P0543;Rodrigo Costa Pereira;Igarape;ativo
+P0544;Rafael Vieira Lopes;Pitangui;ativo
+P0545;Gabriel Rodrigues Vieira;Esmeraldas;ativo
+P0546;Felipe Soares Martins;Betim;ativo
+P0547;Eduardo Fernandes Alves;Itauna;ativo
+P0548;Carlos Pereira Lopes;Mateus Leme;ativo
+P0549;Gabriel Souza Costa;Para de Minas;ativo
+P0550;Luiz Ribeiro Souza;Betim;ativo
+P0551;Luiz Souza Ribeiro;Pitangui;ativo
+P0552;Paulo Oliveira Oliveira;Pitangui;ativo
+P0553;Bruno Pereira Carvalho;Betim;ativo
+P0554;Ana Silva Silva;Juatuba;ativo
+P0555;Sandra Ferreira Ribeiro;Esmeraldas;ativo
+P0556;Cleuza Rodrigues Ribeiro;Juatuba;ativo
+P0557;Eduardo Almeida Oliveira;Juatuba;ativo
+P0558;Rodrigo Barbosa Oliveira;Sao Joaquim de Bicas;ativo
+P0559;Paulo S. S.;Para de Minas;ativo
+P0560;Joao Fernandes Barbosa;Esmeraldas;ativo
+P0561;Maria Vieira Ribeiro;Mateus Leme;ativo
+P0562;Vera S. P.;Juatuba;ativo
+P0563;Vera Rodrigues Carvalho;Mateus Leme;ativo
+P0564;Lucas Costa Barbosa;Igarape;ativo
+P0565;Ana Souza Fernandes;Pitangui;ativo
+P0566;Cleuza Costa Lopes;Sao Joaquim de Bicas;ativo
+P0567;Marcelo Martins Barbosa;Betim;ativo
+P0568;Rodrigo Ferreira Carvalho;Sao Joaquim de Bicas;ativo
+P0569;Sandra Vieira Costa;Itauna;ativo
+P0570;Marlene Pereira Ferreira;Betim;ativo
+P0571;Rodrigo Ribeiro Soares;Igarape;ativo
+P0572;Ana Ferreira Santos;Mateus Leme;ativo
+P0573;Vera Alves Martins;Igarape;ativo
+P0574;Luiz Ribeiro Pereira;Juatuba;ativo
+P0575;Bruno Soares Oliveira;Itauna;ativo
+P0576;Joao Barbosa Fernandes;Betim;ativo
+P0577;Eduardo Rodrigues Soares;Para de Minas;ativo
+P0578;Rafael Alves Ribeiro;Pitangui;ativo
+P0579;Marlene Souza Lopes;Esmeraldas;ativo
+P0580;Sandra Gomes Gomes;Sao Joaquim de Bicas;ativo
+P0581;Eduardo Silva Carvalho;Betim;ativo
+P0582;Joao Soares Souza;Betim;ativo
+P0583;Rodrigo Vieira Lopes;Sao Joaquim de Bicas;ativo
+P0584;Maria Lima Santos;Mateus Leme;ativo
+P0585;Cleuza Silva Alves;Igarape;ativo
+P0586;Joao Silva Oliveira;Itauna;ativo
+P0587;Joao Souza Pereira;Florestal;ativo
+P0588;Lucas G. A.;Mateus Leme;ativo
+P0589;Cleuza Silva Alves;Para de Minas;ativo
+P0590;Antonio Souza Almeida;Juatuba;ativo
+P0591;Luiz Fernandes Alves;Para de Minas;ativo
+P0592;Marcelo Barbosa Oliveira;Florestal;ativo
+P0593;Maria C. V.;Igarape;ativo
+P0594;Maria Carvalho Almeida;Betim;ativo
+P0595;Marcelo Rodrigues Vieira;Pitangui;ativo
+P0596;Marlene Fernandes Silva;Igarape;ativo
+P0597;Lucas Ferreira Pereira;Esmeraldas;ativo
+P0598;Maria Fernandes Santos;Para de Minas;ativo
+P0599;Daniel Soares Pereira;Juatuba;ativo
+P0600;Vera Barbosa Silva;Sao Joaquim de Bicas;ativo
+P0601;Cleuza Ribeiro Oliveira;Mateus Leme;ativo
+P0602;Paulo Oliveira Rodrigues;Juatuba;ativo
+P0603;Joao Rodrigues Oliveira;Pitangui;ativo
+P0604;Marcelo Pereira Lima;Sao Joaquim de Bicas;ativo
+P0605;Carlos Rodrigues Ferreira;Mateus Leme;ativo
+P0606;Felipe S. O.;Sao Joaquim de Bicas;ativo
+P0607;Felipe Santos Barbosa;Juatuba;ativo
+P0608;Eduardo Almeida Ferreira;Juatuba;ativo
+P0609;Marcelo Souza Lopes;Para de Minas;ativo
+P0610;Carlos Alves Alves;Itauna;ativo
+P0611;Marcelo Rodrigues Barbosa;Betim;ativo
+P0612;Ana Costa Silva;Juatuba;ativo
+P0613;Rodrigo Soares Almeida;Mateus Leme;ativo
+P0614;Maria Soares Ferreira;Igarape;ativo
+P0615;Lucas Costa Lopes;Para de Minas;ativo
+P0616;Jose Lima Rodrigues;Sao Joaquim de Bicas;ativo
+P0617;Marlene Alves Martins;Sao Joaquim de Bicas;ativo
+P0618;Cleuza Lima Santos;Sao Joaquim de Bicas;ativo
+P0619;Cleuza Gomes Lima;Sao Joaquim de Bicas;ativo
+P0620;Marcelo Oliveira Ferreira;Pitangui;ativo
+P0621;Felipe Gomes Soares;Florestal;ativo
+P0622;Lucas Fernandes Ferreira;Esmeraldas;ativo
+P0623;Felipe Gomes Pereira;Para de Minas;ativo
+P0624;Maria Pereira Pereira;Igarape;ativo
+P0625;Gabriel Martins Lima;Mateus Leme;ativo
+P0626;Eduardo Fernandes Lima;Mateus Leme;ativo
+P0627;Ana Oliveira Carvalho;Igarape;ativo
+P0628;Luiz A. S.;Pitangui;ativo
+P0629;Gabriel Almeida Ribeiro;Sao Joaquim de Bicas;ativo
+P0630;Carlos Soares Oliveira;Itauna;ativo
+P0631;Vera C. G.;Pitangui;ativo
+P0632;Vera Souza Alves;Esmeraldas;ativo
+P0633;Felipe Ferreira Carvalho;Mateus Leme;ativo
+P0634;Cleuza Ribeiro Souza;Pitangui;ativo
+P0635;Carlos Silva Fernandes;Sao Joaquim de Bicas;ativo
+P0636;Rodrigo Alves Vieira;Itauna;ativo
+P0637;Ana Lima Carvalho;Juatuba;ativo
+P0638;Felipe L. B.;Pitangui;ativo
+P0639;Joao Ferreira Vieira;Para de Minas;ativo
+P0640;Felipe Ribeiro Rodrigues;Igarape;ativo
+P0641;Cleuza Carvalho Carvalho;Esmeraldas;ativo
+P0642;Pedro Ferreira Oliveira;Itauna;ativo
+P0643;Rafael Carvalho Martins;Para de Minas;ativo
+P0644;Marlene Lima Oliveira;Para de Minas;ativo
+P0645;Ana Barbosa Silva;Betim;ativo
+P0646;Jose Soares Oliveira;Juatuba;ativo
+P0647;Rodrigo Martins Soares;Esmeraldas;ativo
+P0648;Rafael Carvalho Costa;Juatuba;ativo
+P0649;Vera Santos Ferreira;Mateus Leme;ativo
+P0650;Gabriel Soares Martins;Mateus Leme;ativo
+P0651;Gabriel Soares Pereira;Igarape;ativo
+P0652;Marcos Oliveira Rodrigues;Itauna;ativo
+P0653;Marlene Fernandes Souza;Mateus Leme;ativo
+P0654;Luiz Santos Rodrigues;Igarape;ativo
+P0655;Jose Santos Rodrigues;Florestal;ativo
+P0656;Cleuza Fernandes Barbosa;Mateus Leme;ativo
+P0657;Rafael Pereira Almeida;Igarape;ativo
+P0658;Antonio Fernandes Alves;Igarape;ativo
+P0659;Sandra Ferreira Barbosa;Florestal;ativo
+P0660;Luiz Vieira Barbosa;Sao Joaquim de Bicas;ativo
+P0661;Jose S. F.;Sao Joaquim de Bicas;ativo
+P0662;Antonio Santos Gomes;Florestal;ativo
+P0663;Ana Alves Santos;Itauna;ativo
+P0664;Vera Vieira Costa;Para de Minas;ativo
+P0665;Marcos F. O.;Mateus Leme;ativo
+P0666;Rodrigo Carvalho Lopes;Betim;ativo
+P0667;Marcelo Ferreira Pereira;Para de Minas;ativo
+P0668;Rafael Souza Lopes;Esmeraldas;ativo
+P0669;Marcos Fernandes Lima;Juatuba;ativo
+P0670;Marlene Souza Barbosa;Betim;ativo
+P0671;Sandra Gomes Barbosa;Juatuba;ativo
+P0672;Rafael Lopes Gomes;Sao Joaquim de Bicas;ativo
+P0673;Ana Ribeiro Ferreira;Florestal;ativo
+P0674;Marcos Lopes Souza;Igarape;ativo
+P0675;Gabriel Ribeiro Rodrigues;Sao Joaquim de Bicas;ativo
+P0676;Ana Soares Silva;Itauna;ativo
+P0677;Antonio Rodrigues Ferreira;Juatuba;ativo
+P0678;Antonio Souza Lima;Betim;ativo
+P0679;Rodrigo Almeida Costa;Juatuba;ativo
+P0680;Gabriel Oliveira Silva;Esmeraldas;ativo
+P0681;Bruno Alves Silva;Betim;ativo
+P0682;Jose Ribeiro Santos;Esmeraldas;ativo
+P0683;Joao Gomes Oliveira;Florestal;ativo
+P0684;Joao Vieira Ferreira;Mateus Leme;ativo
+P0685;Daniel Ferreira Alves;Para de Minas;ativo
+P0686;Joao Ribeiro Gomes;Igarape;ativo
+P0687;Cleuza Almeida Pereira;Betim;ativo
+P0688;Ana Santos Fernandes;Betim;ativo
+P0689;Rafael Martins Carvalho;Betim;ativo
+P0690;Paulo Pereira Barbosa;Mateus Leme;ativo
+P0691;Maria Martins Oliveira;Florestal;ativo
+P0692;Vera Ribeiro Almeida;Juatuba;ativo
+P0693;Cleuza Souza Carvalho;Mateus Leme;ativo
+P0694;Paulo Ferreira Oliveira;Florestal;ativo
+P0695;Gabriel Silva Souza;Mateus Leme;ativo
+P0696;Francisco Costa Ferreira;Para de Minas;ativo
+P0697;Jose Gomes Oliveira;Pitangui;ativo
+P0698;Rodrigo Souza Lopes;Mateus Leme;ativo
+P0699;Rodrigo Souza Oliveira;Para de Minas;ativo
+P0700;Rodrigo Gomes Oliveira;Betim;ativo
+P0701;Marcos Pereira Soares;Esmeraldas;ativo
+P0702;Rafael S. L.;Juatuba;ativo
+P0703;Rodrigo Souza Oliveira;Para de Minas;ativo
+P0704;Antonio Almeida Lima;Igarape;ativo
+P0705;Marcos Costa Martins;Pitangui;ativo
+P0706;Jose Fernandes Lima;Betim;ativo
+P0707;Marcelo Carvalho Vieira;Juatuba;ativo
+P0708;Marcelo Alves Ribeiro;Igarape;ativo
+P0709;Cleuza Vieira Silva;Sao Joaquim de Bicas;ativo
+P0710;Paulo Oliveira Fernandes;Juatuba;ativo
+P0711;Gabriel Barbosa Costa;Betim;ativo
+P0712;Lucas Silva Souza;Florestal;ativo
+P0713;Eduardo Soares Martins;Pitangui;ativo
+P0714;Daniel Barbosa Ferreira;Sao Joaquim de Bicas;ativo
+P0715;Marcos Lima Ferreira;Para de Minas;ativo
+P0716;Bruno Lopes Lima;Sao Joaquim de Bicas;ativo
+P0717;Vera Rodrigues Gomes;Esmeraldas;ativo
+P0718;Daniel Fernandes Lopes;Florestal;ativo
+P0719;Bruno Rodrigues Silva;Pitangui;ativo
+P0720;Rodrigo Fernandes Pereira;Mateus Leme;ativo
+P0721;Antonio Soares Pereira;Florestal;ativo
+P0722;Francisco Silva Carvalho;Sao Joaquim de Bicas;ativo
+P0723;Antonio Lima Rodrigues;Igarape;ativo
+P0724;Francisco Santos Fernandes;Pitangui;ativo
+P0725;Francisco Silva Carvalho;Florestal;ativo
+P0726;Marlene Lima Santos;Para de Minas;ativo
+P0727;Marcos Lopes Souza;Betim;ativo
+P0728;Gabriel Pereira Lopes;Pitangui;ativo
+P0729;Rafael Martins Barbosa;Igarape;ativo
+P0730;Joao Pereira Lopes;Betim;ativo
+P0731;Vera Barbosa Santos;Pitangui;ativo
+P0732;Jose Carvalho Carvalho;Esmeraldas;ativo
+P0733;Rodrigo Ferreira Rodrigues;Igarape;ativo
+P0734;Eduardo Ribeiro Gomes;Betim;ativo
+P0735;Gabriel Souza Costa;Esmeraldas;ativo
+P0736;Marcos Oliveira Fernandes;Igarape;ativo
+P0737;Sandra Barbosa Costa;Sao Joaquim de Bicas;ativo
+P0738;Felipe Barbosa Silva;Pitangui;ativo
+P0739;Gabriel Lima Silva;Itauna;ativo
+P0740;Eduardo Soares Souza;Igarape;ativo
+P0741;Marcelo Soares Carvalho;Betim;ativo
+P0742;Maria Vieira Martins;Itauna;ativo
+P0743;Cleuza Fernandes Fernandes;Para de Minas;ativo
+P0744;Pedro Alves Vieira;Pitangui;ativo
+P0745;Lucas Lopes Rodrigues;Florestal;ativo
+P0746;Joao Ribeiro Silva;Igarape;ativo
+P0747;Lucas Lima Vieira;Mateus Leme;ativo
+P0748;Ana Rodrigues Ribeiro;Pitangui;ativo
+P0749;Vera Costa Vieira;Mateus Leme;ativo
+P0750;Cleuza Costa Barbosa;Igarape;ativo
+P0751;Eduardo Barbosa Carvalho;Mateus Leme;ativo
+P0752;Gabriel Pereira Lopes;Itauna;ativo
+P0753;Antonio Ferreira Vieira;Juatuba;ativo
+P0754;Marcelo Lima Ferreira;Sao Joaquim de Bicas;ativo
+P0755;Jose L. M.;Itauna;ativo
+P0756;Marlene Alves Soares;Esmeraldas;ativo
+P0757;Marlene Ribeiro Alves;Sao Joaquim de Bicas;ativo
+P0758;Antonio Costa Carvalho;Para de Minas;ativo
+P0759;Marcelo Silva Soares;Juatuba;ativo
+P0760;Felipe Alves Vieira;Sao Joaquim de Bicas;ativo
+P0761;Bruno Silva Costa;Esmeraldas;ativo
+P0762;Vera Silva Martins;Igarape;ativo
+P0763;Antonio Souza Ferreira;Igarape;ativo
+P0764;Rodrigo Ribeiro Fernandes;Florestal;ativo
+P0765;Pedro Carvalho Lima;Igarape;ativo
+P0766;Rodrigo Alves Oliveira;Juatuba;ativo
+P0767;Bruno Rodrigues Gomes;Para de Minas;ativo
+P0768;Bruno Carvalho Costa;Itauna;ativo
+P0769;Cleuza Vieira Soares;Igarape;ativo
+P0770;Paulo Barbosa Barbosa;Pitangui;ativo
+P0771;Pedro Souza Vieira;Igarape;ativo
+P0772;Marlene Martins Costa;Juatuba;ativo
+P0773;Ana Martins Alves;Itauna;ativo
+P0774;Jose Lopes Oliveira;Esmeraldas;ativo
+P0775;Paulo Lopes Gomes;Igarape;ativo
+P0776;Marcelo Alves Costa;Esmeraldas;ativo
+P0777;Daniel Silva Oliveira;Florestal;ativo
+P0778;Marcos Gomes Lopes;Para de Minas;ativo
+P0779;Paulo Soares Martins;Betim;ativo
+P0780;Pedro Silva Souza;Igarape;ativo
+P0781;Cleuza Gomes Ferreira;Esmeraldas;ativo
+P0782;Maria Souza Lopes;Florestal;ativo
+P0783;Daniel Rodrigues Fernandes;Esmeraldas;ativo
+P0784;Eduardo Gomes Gomes;Juatuba;ativo
+P0785;Carlos Carvalho Pereira;Pitangui;ativo
+P0786;Sandra Souza Silva;Betim;ativo
+P0787;Daniel Carvalho Martins;Betim;ativo
+P0788;Vera Martins Costa;Juatuba;ativo
+P0789;Sandra Ribeiro Rodrigues;Florestal;ativo
+P0790;Marlene Lopes Silva;Para de Minas;ativo
+P0791;Eduardo Costa Pereira;Para de Minas;ativo
+P0792;Bruno Carvalho Costa;Sao Joaquim de Bicas;ativo
+P0793;Marcelo Soares Lima;Pitangui;ativo
+P0794;Gabriel Pereira Alves;Mateus Leme;ativo
+P0795;Daniel Soares Santos;Igarape;ativo
+P0796;Marlene Costa Martins;Florestal;ativo
+P0797;Pedro Ribeiro Almeida;Sao Joaquim de Bicas;ativo
+P0798;Maria Silva Fernandes;Esmeraldas;ativo
+P0799;Marcos V. P.;Pitangui;ativo
+P0800;Jose Fernandes Ribeiro;Pitangui;ativo
+P8001;Luiz Carvalho Martins;Pitangui;inativo
+P8002;Paulo Pereira Oliveira;Betim;inativo
+P8003;Sandra Pereira Barbosa;Pitangui;inativo
+P8004;Ana Ribeiro Rodrigues;Esmeraldas;inativo
+P8005;Jose Oliveira Alves;Itauna;inativo
+P8006;Felipe Almeida Almeida;Betim;inativo
+P8007;Cleuza Alves Alves;Juatuba;inativo
+P8008;Gabriel Fernandes Lopes;Betim;inativo
+P8009;Luiz Pereira Carvalho;Sao Joaquim de Bicas;inativo
+P8010;Gabriel Pereira Carvalho;Pitangui;inativo
+P8011;Bruno Ribeiro Soares;Sao Joaquim de Bicas;inativo
+P8012;Eduardo Carvalho Rodrigues;Pitangui;inativo
+P8013;Luiz Ribeiro Carvalho;Mateus Leme;inativo
+P8014;Joao Pereira Rodrigues;Esmeraldas;inativo
+P8015;Felipe Barbosa Costa;Juatuba;inativo
+P8016;Marcelo Martins Carvalho;Betim;inativo
+P8017;Jose Fernandes Martins;Betim;inativo
+P8018;Joao Ferreira Lopes;Florestal;inativo
+P8019;Jose Barbosa Ferreira;Esmeraldas;inativo
+P8020;Rodrigo Costa Rodrigues;Para de Minas;inativo
+P8021;Bruno Fernandes Lima;Itauna;inativo
+P8022;Marlene Santos Lima;Para de Minas;inativo
+P8023;Antonio Costa Soares;Betim;inativo
+P8024;Marlene Santos Vieira;Mateus Leme;inativo
+P8025;Ana Santos Ferreira;Esmeraldas;inativo
+P8026;Bruno Pereira Silva;Pitangui;inativo
+P8027;Antonio Soares Ferreira;Igarape;inativo
+P8028;Joao Lopes Barbosa;Pitangui;inativo
+P8029;Antonio Ribeiro Barbosa;Igarape;inativo
+P8030;Luiz Pereira Alves;Betim;inativo
+P9001;Vera F. S.;Itauna;ativo
+P9002;Sandra Martins Almeida;Mateus Leme;ativo
+P9003;Felipe Alves Vieira;Sao Joaquim de Bicas;ativo
+P9004;Felipe Gomes Soares;Florestal;ativo
+P9005;Rodrigo F. R.;Igarape;ativo
+P9006;Jose Martins Ferreira;Betim;ativo
+P9007;Rodrigo Carvalho Soares;Pitangui;ativo
+P9008;Marlene Souza Lopes;Esmeraldas;ativo
+P9009;Gabriel Oliveira Gomes;Esmeraldas;ativo
+P9010;Eduardo Gomes Gomes;Juatuba;ativo
+P9011;Marcos Fernandes Almeida;Esmeraldas;ativo
+P9012;Pedro Soares Rodrigues;Betim;ativo
+P9013;Cleuza G. L.;Sao Joaquim de Bicas;ativo
+P9014;Vera Carvalho Gomes;Pitangui;ativo
+P9015;Ana Rodrigues Soares;Igarape;ativo

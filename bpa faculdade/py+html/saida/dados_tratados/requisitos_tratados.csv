@@ -1,0 +1,36 @@
+requisito_id;nivel;pilar;descricao;custo_correcao_reais
+R01;OURO;Bem-estar;Limpeza dos bebedouros;590.0
+R02;OURO;Bem-estar;Procedimento de descorna (anestesia/analgesia);800.0
+R03;OURO;Bem-estar;Registro de descorna;1010.0
+R04;PADRAO;Bem-estar;Acesso dos animais a comida e agua;380.0
+R05;PADRAO;Bem-estar;Calendario sanitario;590.0
+R06;PADRAO;Bem-estar;Fonte de alimentos confiaveis;800.0
+R07;PADRAO;Bem-estar;Livre de maus tratos animais;1010.0
+R08;OURO;Gestao;Assistencia tecnica;160.0
+R09;OURO;Gestao;Cadastro Ambiental Rural;250.0
+R10;OURO;Gestao;Captacao e correto destino de efluentes;340.0
+R11;OURO;Gestao;Manutencao e regulagem do tanque e equipamento de ordenha;430.0
+R12;PADRAO;Gestao;Fixacao dos procedimentos;160.0
+R13;PADRAO;Gestao;Identificacao do animal;250.0
+R14;PADRAO;Gestao;Leis trabalhistas;340.0
+R15;PADRAO;Gestao;Registros de tratamentos;430.0
+R16;PADRAO;Gestao;Registros de trocas de partes de borrachas da ordenhadeira/tanque;160.0
+R17;OURO;Infraestrutura;Armazenamento de agroquimicos;2430.0
+R18;OURO;Infraestrutura;Gerador eletrico;3410.0
+R19;OURO;Infraestrutura;Sala de espera/Sala de ordenha;4390.0
+R20;OURO;Infraestrutura;Sala do leite (nivel 2);1450.0
+R21;PADRAO;Infraestrutura;Armazenamento de medicamentos;2430.0
+R22;PADRAO;Infraestrutura;Patio de manobra em boas condicoes;3410.0
+R23;PADRAO;Infraestrutura;Sala de alimentos;4390.0
+R24;PADRAO;Infraestrutura;Sala do leite;1450.0
+R25;PADRAO;Infraestrutura;Sala de ordenha/Sala de espera/Agua quente;2430.0
+R26;PADRAO;Infraestrutura;Separacao de lixo veterinario;3410.0
+R27;OURO;Qualidade do leite;Analise de agua;1420.0
+R28;OURO;Qualidade do leite;CCS menor que 400 mil cel/ml;520.0
+R29;OURO;Qualidade do leite;CPP menor que 50 mil ufc/ml;820.0
+R30;PADRAO;Qualidade do leite;CPP menor que 300 mil ufc/ml;1120.0
+R31;PADRAO;Qualidade do leite;Deteccao de mastite;1420.0
+R32;PADRAO;Qualidade do leite;Marcacao de animais tratados;520.0
+R33;PADRAO;Qualidade do leite;Sanitizacao dos tetos pre e pos ordenha;820.0
+R34;PADRAO;Qualidade do leite;Tanque de refrigeracao e ordenhadeira (limpeza);1120.0
+R35;PADRAO;Qualidade do leite;Termometro;1420.0

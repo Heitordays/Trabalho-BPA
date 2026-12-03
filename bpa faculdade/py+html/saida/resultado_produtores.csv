@@ -1,0 +1,801 @@
+produtor_id;nome;municipio;data_visita;erros_padrao;erros_ouro;erros_Bem-estar;erros_Gestao;erros_Infraestrutura;erros_Qualidade do leite;nivel_atual;proximo_nivel;distancia;faixa;pendencias_a_corrigir;escolhas_possiveis;custo_correcao;volume_dia_litros;bonus_extra_mes;payback_meses
+P0001;Marcelo Alves Silva;Betim;2026-03-22;1;4;1;0;0;0;padrao;ouro;4;4+;R04 R28 R29 R18;corrigir 3 de [R28, R29, R18, R19] (Ouro);5130.00;940.0;1692.00;3.03
+P0002;Antonio Martins Lopes;Sao Joaquim de Bicas;2026-04-30;1;2;0;1;0;0;padrao;ouro;2;2;R16 R10;corrigir 1 de [R10, R29] (Ouro);500.00;447.0;804.60;0.62
+P0003;Bruno Lopes Vieira;Mateus Leme;2026-05-08;1;0;0;1;0;0;padrao;ouro;1;1;R16;;160.00;819.0;1474.20;0.11
+P0004;Marcelo Lima Silva;Sao Joaquim de Bicas;2026-03-13;4;5;2;2;0;0;reprovado;padrao;2;2;R04 R16;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R16, R14] (Gestao);540.00;91.0;109.20;4.95
+P0005;Rafael Ribeiro Carvalho;Itauna;2026-05-07;4;3;2;0;0;2;reprovado;padrao;2;2;R04 R34;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R34, R35] (Qualidade do leite);1500.00;854.0;1024.80;1.46
+P0006;Marcos Soares Almeida;Betim;2026-06-09;1;0;1;0;0;0;padrao;ouro;1;1;R05;;590.00;747.0;1344.60;0.44
+P0007;Paulo Alves Lima;Esmeraldas;2026-05-29;5;5;1;1;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R22] (Infraestrutura);1450.00;148.0;177.60;8.16
+P0008;Carlos Costa Rodrigues;Pitangui;2026-04-21;1;1;0;0;0;1;padrao;ouro;1;1;R31;;1420.00;1138.0;2048.40;0.69
+P0009;Marcos Martins Lopes;Esmeraldas;2026-03-22;5;2;2;1;1;1;reprovado;padrao;1;1;R05;corrigir 1 de [R05, R07] (Bem-estar);590.00;321.0;385.20;1.53
+P0010;Cleuza Silva Carvalho;Mateus Leme;2026-04-26;3;5;0;1;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R26] (Infraestrutura);1450.00;168.0;201.60;7.19
+P0011;Marcelo Martins Ribeiro;Pitangui;2026-03-29;1;3;0;0;1;0;padrao;ouro;3;3;R24 R28 R29;corrigir 2 de [R28, R29, R17] (Ouro);2790.00;294.0;529.20;5.27
+P0012;Eduardo Santos Almeida;Pitangui;2026-04-26;6;4;0;3;1;2;reprovado;padrao;3;3;R12 R16 R30;corrigir 2 de [R12, R16, R15] (Gestao) | corrigir 1 de [R30, R34] (Qualidade do leite);1440.00;154.0;184.80;7.79
+P0013;Ana Soares Lima;Pitangui;2026-05-25;5;3;3;1;1;0;reprovado;padrao;2;2;R04 R05;corrigir 2 de [R04, R05, R07] (Bem-estar);970.00;393.0;471.60;2.06
+P0014;Bruno Lopes Vieira;Itauna;2026-04-23;2;2;1;0;0;1;padrao;ouro;3;3;R04 R31 R02;corrigir 1 de [R02, R29] (Ouro);2600.00;669.0;1204.20;2.16
+P0015;Lucas Fernandes Oliveira;Florestal;2026-03-29;1;3;0;0;0;1;padrao;ouro;3;3;R32 R29 R20;corrigir 2 de [R29, R20, R18] (Ouro);2790.00;654.0;1177.20;2.37
+P0016;Bruno Rodrigues Fernandes;Sao Joaquim de Bicas;2026-04-03;3;3;0;3;0;0;reprovado;padrao;2;2;R13 R14;corrigir 2 de [R13, R14, R15] (Gestao);590.00;846.0;1015.20;0.58
+P0017;Rafael Soares Souza;Betim;2026-05-31;2;5;0;1;1;0;padrao;ouro;6;4+;R13 R22 R28 R29 R20 R17;corrigir 4 de [R28, R29, R20, R17, R19] (Ouro);8880.00;512.0;921.60;9.64
+P0018;Marcelo Martins Lopes;Florestal;2026-05-19;1;3;0;0;0;1;padrao;ouro;3;3;R31 R03 R17;corrigir 2 de [R03, R17, R19] (Ouro);4860.00;493.0;887.40;5.48
+P0019;Antonio Vieira Costa;Para de Minas;2026-05-24;4;4;1;1;1;1;padrao;ouro;7;4+;R14 R05 R33 R24 R10 R28 R29;corrigir 3 de [R10, R28, R29, R18] (Ouro);4880.00;562.0;1011.60;4.82
+P0020;Maria S. B.;Itauna;2026-05-09;6;4;0;1;2;3;reprovado;padrao;3;3;R21 R30 R31;corrigir 1 de [R21, R22] (Infraestrutura) | corrigir 2 de [R30, R31, R35] (Qualidade do leite);4970.00;709.0;850.80;5.84
+P0021;Sandra F. A.;Juatuba;2026-04-26;1;4;0;1;0;0;padrao;ouro;4;4+;R15 R09 R11 R28;corrigir 3 de [R09, R11, R28, R29] (Ouro);1630.00;671.0;1207.80;1.35
+P0022;Pedro Vieira Lopes;Esmeraldas;2026-03-19;0;1;0;0;0;0;ouro;;0;0;;;0.00;366.0;;
+P0023;Maria Fernandes Gomes;Mateus Leme;2026-04-13;1;2;0;1;0;0;padrao;ouro;2;2;R16 R09;corrigir 1 de [R09, R20] (Ouro);410.00;271.0;487.80;0.84
+P0024;Joao Martins Silva;Mateus Leme;2026-06-02;2;4;0;1;1;0;padrao;ouro;5;4+;R14 R25 R09 R28 R29;corrigir 3 de [R09, R28, R29, R20] (Ouro);4360.00;588.0;1058.40;4.12
+P0025;Joao Pereira Gomes;Mateus Leme;2026-03-15;1;3;0;0;1;0;padrao;ouro;3;3;R22 R08 R09;corrigir 2 de [R08, R09, R29] (Ouro);3820.00;531.0;955.80;4.00
+P0026;Vera Barbosa Vieira;Betim;2026-05-02;2;4;0;0;1;1;padrao;ouro;5;4+;R30 R23 R08 R28 R29;corrigir 3 de [R08, R28, R29, R20] (Ouro);7010.00;764.0;1375.20;5.10
+P0027;Marcos Ribeiro Gomes;Betim;2026-06-07;2;1;0;1;1;0;padrao;ouro;2;2;R12 R24;;1610.00;233.0;419.40;3.84
+P0028;Luiz Lopes Lima;Para de Minas;2026-04-12;7;9;1;3;1;2;reprovado;padrao;3;3;R12 R16 R32;corrigir 2 de [R12, R16, R14] (Gestao) | corrigir 1 de [R32, R30] (Qualidade do leite);840.00;203.0;243.60;3.45
+P0029;Antonio Souza Almeida;Esmeraldas;2026-04-01;0;4;0;0;0;0;padrao;ouro;3;3;R28 R29 R27;corrigir 3 de [R28, R29, R27, R20] (Ouro);2760.00;93.0;167.40;16.49
+P0030;Ana S. V.;Florestal;2026-05-12;6;3;1;1;1;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R31] (Qualidade do leite);1940.00;826.0;991.20;1.96
+P0031;Marcos Lopes Santos;Sao Joaquim de Bicas;2026-04-23;2;5;0;1;0;1;padrao;ouro;6;4+;R12 R34 R11 R28 R29 R03;corrigir 4 de [R11, R28, R29, R03, R18] (Ouro);4060.00;290.0;522.00;7.78
+P0032;Cleuza Soares Silva;Betim;2026-06-03;2;2;0;1;1;0;padrao;ouro;3;3;R16 R21 R29;corrigir 1 de [R29, R19] (Ouro);3410.00;389.0;700.20;4.87
+P0033;Rafael Carvalho Gomes;Mateus Leme;2026-04-13;1;4;1;0;0;0;padrao;ouro;4;4+;R07 R28 R29 R17;corrigir 3 de [R28, R29, R17, R18] (Ouro);4780.00;1530.0;2754.00;1.74
+P0034;Rafael S. R.;Florestal;2026-04-05;2;5;0;1;0;1;padrao;ouro;6;4+;R13 R30 R28 R02 R29 R03;corrigir 4 de [R28, R02, R29, R03, R17] (Ouro);4520.00;793.0;1427.40;3.17
+P0035;Sandra C. A.;Itauna;2026-03-29;1;4;1;0;0;0;padrao;ouro;4;4+;R07 R11 R29 R03;corrigir 3 de [R11, R29, R03, R17] (Ouro);3270.00;318.0;572.40;5.71
+P0036;Joao Alves Soares;Esmeraldas;2026-05-10;0;3;0;0;0;0;padrao;ouro;2;2;R10 R02;corrigir 2 de [R10, R02, R27] (Ouro);1140.00;283.0;509.40;2.24
+P0037;Ana Lima Fernandes;Florestal;2026-04-08;2;1;0;0;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R26] (Infraestrutura);1450.00;484.0;580.80;2.50
+P0038;Jose Santos Lima;Itauna;2026-04-13;3;3;0;0;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R30] (Qualidade do leite);520.00;686.0;823.20;0.63
+P0039;Marcos Fernandes Soares;Betim;2026-03-21;1;1;0;0;1;0;padrao;ouro;1;1;R25;;2430.00;656.0;1180.80;2.06
+P0040;Ana Fernandes Gomes;Sao Joaquim de Bicas;2026-03-16;7;5;1;0;2;4;reprovado;padrao;4;4+;R24 R33 R30 R34;corrigir 1 de [R24, R21] (Infraestrutura) | corrigir 3 de [R33, R30, R34, R31] (Qualidade do leite);4510.00;587.0;704.40;6.40
+P0041;Rafael Gomes Oliveira;Igarape;2026-05-23;5;4;1;0;2;2;reprovado;padrao;2;2;R21 R33;corrigir 1 de [R21, R25] (Infraestrutura) | corrigir 1 de [R33, R34] (Qualidade do leite);3250.00;700.0;840.00;3.87
+P0042;Francisco Ribeiro Lima;Mateus Leme;2026-04-24;3;1;0;1;1;1;padrao;ouro;3;3;R12 R35 R25;;4010.00;411.0;739.80;5.42
+P0043;Marlene Gomes Souza;Sao Joaquim de Bicas;2026-03-23;1;2;1;0;0;0;padrao;ouro;2;2;R06 R08;corrigir 1 de [R08, R29] (Ouro);960.00;137.0;246.60;3.89
+P0044;Marcos Rodrigues Pereira;Juatuba;2026-05-22;5;3;1;0;2;2;reprovado;padrao;2;2;R21 R32;corrigir 1 de [R21, R23] (Infraestrutura) | corrigir 1 de [R32, R30] (Qualidade do leite);2950.00;159.0;190.80;15.46
+P0045;Paulo Pereira Pereira;Betim;2026-03-14;1;1;0;1;0;0;padrao;ouro;1;1;R15;;430.00;490.0;882.00;0.49
+P0046;Cleuza Alves Costa;Juatuba;2026-03-26;5;6;2;1;2;0;reprovado;padrao;2;2;R05 R24;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 1 de [R24, R22] (Infraestrutura);2040.00;407.0;488.40;4.18
+P0047;Luiz Alves Barbosa;Betim;2026-06-06;6;6;0;2;1;3;reprovado;padrao;3;3;R12 R30 R34;corrigir 1 de [R12, R15] (Gestao) | corrigir 2 de [R30, R34, R31] (Qualidade do leite);2400.00;891.0;1069.20;2.24
+P0048;Daniel Lopes Ferreira;Mateus Leme;2026-04-16;2;5;1;0;1;0;padrao;ouro;6;4+;R04 R23 R11 R28 R02 R29;corrigir 4 de [R11, R28, R02, R29, R17] (Ouro);7340.00;389.0;700.20;10.48
+P0049;Francisco Almeida Martins;Mateus Leme;2026-05-27;1;1;0;1;0;0;padrao;ouro;1;1;R12;;160.00;210.0;378.00;0.42
+P0050;Rafael Vieira Almeida;Betim;2026-04-28;0;4;0;0;0;0;padrao;ouro;3;3;R28 R02 R29;corrigir 3 de [R28, R02, R29, R19] (Ouro);2140.00;1433.0;2579.40;0.83
+P0051;Rafael Lopes Souza;Juatuba;2026-06-04;4;5;1;0;0;3;reprovado;padrao;2;2;R30 R34;corrigir 2 de [R30, R34, R31] (Qualidade do leite);2240.00;739.0;886.80;2.53
+P0052;Marlene Costa Gomes;Igarape;2026-05-21;3;4;1;0;1;1;padrao;ouro;6;4+;R32 R06 R23 R11 R01 R29;corrigir 3 de [R11, R01, R29, R27] (Ouro);7550.00;657.0;1182.60;6.38
+P0053;Luiz Lima Alves;Igarape;2026-05-04;7;3;0;1;3;3;reprovado;padrao;4;4+;R24 R21 R32 R33;corrigir 2 de [R24, R21, R22] (Infraestrutura) | corrigir 2 de [R32, R33, R35] (Qualidade do leite);5220.00;177.0;212.40;24.58
+P0054;Bruno Fernandes Silva;Itauna;2026-03-31;3;1;1;1;0;1;padrao;ouro;3;3;R12 R06 R34;;2080.00;885.0;1593.00;1.31
+P0055;Gabriel Martins Fernandes;Esmeraldas;2026-04-05;1;2;1;0;0;0;padrao;ouro;2;2;R05 R08;corrigir 1 de [R08, R29] (Ouro);750.00;410.0;738.00;1.02
+P0056;Cleuza Rodrigues Carvalho;Florestal;2026-05-19;5;2;0;2;3;0;reprovado;padrao;3;3;R14 R21 R26;corrigir 1 de [R14, R15] (Gestao) | corrigir 2 de [R21, R26, R23] (Infraestrutura);6180.00;557.0;668.40;9.25
+P0057;Rafael Almeida Gomes;Pitangui;2026-05-31;1;2;0;1;0;0;padrao;ouro;2;2;R12 R08;corrigir 1 de [R08, R02] (Ouro);320.00;572.0;1029.60;0.31
+P0058;Paulo Vieira Alves;Itauna;2026-05-29;1;1;0;0;0;1;padrao;ouro;1;1;R35;;1420.00;751.0;1351.80;1.05
+P0059;Carlos Martins Lopes;Sao Joaquim de Bicas;2026-05-28;6;4;0;1;2;3;reprovado;padrao;3;3;R26 R30 R34;corrigir 1 de [R26, R23] (Infraestrutura) | corrigir 2 de [R30, R34, R31] (Qualidade do leite);5650.00;895.0;1074.00;5.26
+P0060;Gabriel Lima Carvalho;Mateus Leme;2026-04-19;2;2;1;1;0;0;padrao;ouro;3;3;R12 R05 R29;corrigir 1 de [R29, R27] (Ouro);1570.00;861.0;1549.80;1.01
+P0061;Vera Santos Ferreira;Pitangui;2026-05-22;3;1;1;1;0;1;padrao;ouro;3;3;R13 R32 R05;;1360.00;884.0;1591.20;0.85
+P0062;Carlos Martins Lopes;Itauna;2026-04-24;2;2;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;1172.0;1406.40;0.11
+P0063;Felipe Ferreira Carvalho;Itauna;2026-05-16;6;5;0;2;1;3;reprovado;padrao;3;3;R12 R32 R33;corrigir 1 de [R12, R14] (Gestao) | corrigir 2 de [R32, R33, R30] (Qualidade do leite);1500.00;563.0;675.60;2.22
+P0064;Jose Vieira Martins;Itauna;2026-05-19;1;2;0;0;0;1;padrao;ouro;2;2;R34 R11;corrigir 1 de [R11, R29] (Ouro);1550.00;255.0;459.00;3.38
+P0065;Rodrigo Lima Oliveira;Juatuba;2026-05-10;4;2;2;0;2;0;reprovado;padrao;2;2;R05 R24;corrigir 1 de [R05, R06] (Bem-estar) | corrigir 1 de [R24, R25] (Infraestrutura);2040.00;443.0;531.60;3.84
+P0066;Antonio Barbosa Martins;Para de Minas;2026-05-09;5;2;0;2;2;1;reprovado;padrao;2;2;R13 R21;corrigir 1 de [R13, R14] (Gestao) | corrigir 1 de [R21, R23] (Infraestrutura);2680.00;132.0;158.40;16.92
+P0067;Paulo Santos Soares;Sao Joaquim de Bicas;2026-06-02;5;4;1;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;312.0;374.40;2.19
+P0068;Sandra Barbosa Lopes;Florestal;2026-04-29;3;3;1;0;1;1;padrao;ouro;5;4+;R33 R07 R22 R08 R28;corrigir 2 de [R08, R28, R29] (Ouro);5920.00;223.0;401.40;14.75
+P0069;Antonio Oliveira Soares;Igarape;2026-03-16;3;3;0;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;695.0;834.00;2.91
+P0070;Daniel Oliveira Souza;Betim;2026-03-29;2;2;1;0;1;0;padrao;ouro;3;3;R05 R21 R29;corrigir 1 de [R29, R19] (Ouro);3840.00;1036.0;1864.80;2.06
+P0071;Marcos Silva Almeida;Pitangui;2026-05-12;5;4;1;1;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R31] (Qualidade do leite);1120.00;81.0;97.20;11.52
+P0072;Daniel Alves Santos;Juatuba;2026-06-07;2;3;1;0;0;1;padrao;ouro;4;4+;R04 R32 R10 R29;corrigir 2 de [R10, R29, R19] (Ouro);2060.00;322.0;579.60;3.55
+P0073;Pedro Fernandes Pereira;Esmeraldas;2026-05-12;5;6;1;2;0;2;reprovado;padrao;2;2;R13 R30;corrigir 1 de [R13, R14] (Gestao) | corrigir 1 de [R30, R31] (Qualidade do leite);1370.00;891.0;1069.20;1.28
+P0074;Paulo Silva Martins;Betim;2026-03-16;2;1;0;1;1;0;padrao;ouro;2;2;R16 R25;;2590.00;1604.0;2887.20;0.90
+P0075;Luiz Oliveira Almeida;Florestal;2026-05-04;0;2;0;0;0;0;padrao;ouro;1;1;R29;corrigir 1 de [R29, R20] (Ouro);820.00;563.0;1013.40;0.81
+P0076;Joao Alves Ribeiro;Betim;2026-05-10;3;3;1;2;0;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;67.0;80.40;1.99
+P0077;Marlene Lima Ribeiro;Itauna;2026-04-13;1;2;0;0;0;1;padrao;ouro;2;2;R34 R09;corrigir 1 de [R09, R29] (Ouro);1370.00;700.0;1260.00;1.09
+P0078;Vera Martins Fernandes;Itauna;2026-03-21;2;4;0;1;1;0;padrao;ouro;5;4+;R16 R22 R11 R01 R29;corrigir 3 de [R11, R01, R29, R03] (Ouro);5410.00;151.0;271.80;19.90
+P0079;Marlene Santos Silva;Esmeraldas;2026-04-08;0;1;0;0;0;0;ouro;;0;0;;;0.00;806.0;;
+P0080;Cleuza Soares Soares;Florestal;2026-04-05;2;1;1;0;1;0;padrao;ouro;2;2;R07 R26;;4420.00;165.0;297.00;14.88
+P0081;Eduardo Martins Barbosa;Florestal;2026-05-11;7;8;0;2;4;1;reprovado;padrao;4;4+;R16 R21 R25 R22;corrigir 1 de [R16, R15] (Gestao) | corrigir 3 de [R21, R25, R22, R26] (Infraestrutura);8430.00;840.0;1008.00;8.36
+P0082;Vera Carvalho Alves;Igarape;2026-04-09;0;0;0;0;0;0;ouro;;0;0;;;0.00;183.0;;
+P0083;Rafael Martins Soares;Pitangui;2026-04-06;4;4;1;1;1;1;padrao;ouro;7;4+;R16 R04 R31 R23 R08 R09 R28;corrigir 3 de [R08, R09, R28, R29] (Ouro);7280.00;764.0;1375.20;5.29
+P0084;Rodrigo Pereira Alves;Para de Minas;2026-04-20;4;3;1;1;1;1;padrao;ouro;6;4+;R16 R06 R35 R23 R10 R02;corrigir 2 de [R10, R02, R29] (Ouro);7910.00;795.0;1431.00;5.53
+P0085;Ana Rodrigues Soares;Igarape;2026-05-21;2;2;1;0;1;0;padrao;ouro;3;3;R05 R21 R10;corrigir 1 de [R10, R29] (Ouro);3360.00;509.0;916.20;3.67
+P0086;Marcos Gomes Oliveira;Igarape;2026-04-08;1;3;0;0;1;0;padrao;ouro;3;3;R22 R09 R28;corrigir 2 de [R09, R28, R29] (Ouro);4180.00;1054.0;1897.20;2.20
+P0087;Luiz Soares Lopes;Mateus Leme;2026-03-29;2;0;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;307.0;368.40;1.03
+P0088;Carlos Silva Ferreira;Juatuba;2026-03-15;1;2;0;0;1;0;padrao;ouro;2;2;R25 R11;corrigir 1 de [R11, R29] (Ouro);2860.00;635.0;1143.00;2.50
+P0089;Sandra C. S.;Igarape;2026-05-30;5;7;1;1;0;3;reprovado;padrao;2;2;R30 R34;corrigir 2 de [R30, R34, R31] (Qualidade do leite);2240.00;710.0;852.00;2.63
+P0090;Vera Santos Carvalho;Mateus Leme;2026-04-24;2;3;0;0;1;1;padrao;ouro;4;4+;R35 R23 R11 R01;corrigir 2 de [R11, R01, R19] (Ouro);6830.00;519.0;934.20;7.31
+P0091;Luiz Ferreira Martins;Florestal;2026-06-06;1;3;0;1;0;0;padrao;ouro;3;3;R16 R01 R02;corrigir 2 de [R01, R02, R29] (Ouro);1550.00;707.0;1272.60;1.22
+P0092;Joao Almeida Martins;Sao Joaquim de Bicas;2026-03-21;2;0;0;0;1;1;padrao;ouro;2;2;R33 R22;;4230.00;166.0;298.80;14.16
+P0093;Marcos Lopes Martins;Juatuba;2026-03-15;5;5;1;2;1;1;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R14] (Gestao);160.00;1173.0;1407.60;0.11
+P0094;Vera Fernandes Souza;Esmeraldas;2026-04-16;3;7;2;0;1;0;reprovado;padrao;1;1;R06;corrigir 1 de [R06, R07] (Bem-estar);800.00;305.0;366.00;2.19
+P0095;Lucas Vieira Lopes;Sao Joaquim de Bicas;2026-06-02;2;6;0;1;0;1;padrao;ouro;7;4+;R14 R30 R10 R28 R01 R29 R20;corrigir 5 de [R10, R28, R01, R29, R20, R17] (Ouro);5180.00;216.0;388.80;13.32
+P0096;Jose Souza Pereira;Mateus Leme;2026-04-12;3;7;0;0;0;3;reprovado;padrao;2;2;R32 R30;corrigir 2 de [R32, R30, R31] (Qualidade do leite);1640.00;828.0;993.60;1.65
+P0097;Pedro Vieira Fernandes;Para de Minas;2026-03-30;2;2;0;1;1;0;padrao;ouro;3;3;R15 R24 R28;corrigir 1 de [R28, R29] (Ouro);2400.00;186.0;334.80;7.17
+P0098;Eduardo Alves Gomes;Esmeraldas;2026-05-04;7;2;1;3;1;2;reprovado;padrao;3;3;R12 R16 R34;corrigir 2 de [R12, R16, R15] (Gestao) | corrigir 1 de [R34, R35] (Qualidade do leite);1440.00;850.0;1020.00;1.41
+P0099;Maria Fernandes Silva;Igarape;2026-04-25;7;5;0;3;1;3;reprovado;padrao;4;4+;R12 R13 R32 R30;corrigir 2 de [R12, R13, R15] (Gestao) | corrigir 2 de [R32, R30, R31] (Qualidade do leite);2050.00;357.0;428.40;4.79
+P0100;Vera Lima Martins;Pitangui;2026-05-08;4;7;0;1;0;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R35] (Qualidade do leite);1940.00;478.0;573.60;3.38
+P0101;Joao Santos Pereira;Para de Minas;2026-04-08;3;3;1;1;0;1;padrao;ouro;5;4+;R12 R06 R31 R10 R29;corrigir 2 de [R10, R29, R19] (Ouro);3540.00;591.0;1063.80;3.33
+P0102;Marcelo Lima Gomes;Pitangui;2026-05-08;0;0;0;0;0;0;ouro;;0;0;;;0.00;507.0;;
+P0103;Felipe Vieira Martins;Betim;2026-05-12;3;5;1;1;1;0;padrao;ouro;7;4+;R12 R05 R21 R08 R28 R29 R03;corrigir 4 de [R08, R28, R29, R03, R19] (Ouro);5690.00;821.0;1477.80;3.85
+P0104;Pedro Ferreira Lopes;Betim;2026-04-25;5;6;0;1;2;2;reprovado;padrao;2;2;R25 R30;corrigir 1 de [R25, R22] (Infraestrutura) | corrigir 1 de [R30, R31] (Qualidade do leite);3550.00;250.0;300.00;11.83
+P0105;Felipe Carvalho Lima;Sao Joaquim de Bicas;2026-04-07;3;2;1;1;0;1;padrao;ouro;4;4+;R12 R07 R31 R02;corrigir 1 de [R02, R29] (Ouro);3390.00;132.0;237.60;14.27
+P0106;Paulo Almeida Carvalho;Juatuba;2026-05-01;5;3;2;1;1;1;reprovado;padrao;1;1;R05;corrigir 1 de [R05, R06] (Bem-estar);590.00;612.0;734.40;0.80
+P0107;Antonio Lima Lopes;Pitangui;2026-03-30;3;2;1;1;1;0;padrao;ouro;4;4+;R13 R07 R26 R27;corrigir 1 de [R27, R17] (Ouro);6090.00;602.0;1083.60;5.62
+P0108;Vera Lopes Barbosa;Igarape;2026-03-17;4;4;0;2;2;0;reprovado;padrao;2;2;R16 R21;corrigir 1 de [R16, R13] (Gestao) | corrigir 1 de [R21, R23] (Infraestrutura);2590.00;665.0;798.00;3.25
+P0109;Marcos Alves Alves;Florestal;2026-03-23;2;0;0;0;1;1;padrao;ouro;2;2;R32 R21;;2950.00;489.0;880.20;3.35
+P0110;Joao Barbosa Lopes;Para de Minas;2026-03-18;0;1;0;0;0;0;ouro;;0;0;;;0.00;689.0;;
+P0111;Francisco Alves Soares;Sao Joaquim de Bicas;2026-05-10;2;1;1;1;0;0;padrao;ouro;2;2;R16 R06;;960.00;560.0;1008.00;0.95
+P0112;Jose Costa Carvalho;Para de Minas;2026-04-14;5;9;3;0;0;2;reprovado;padrao;3;3;R04 R05 R32;corrigir 2 de [R04, R05, R07] (Bem-estar) | corrigir 1 de [R32, R31] (Qualidade do leite);1490.00;771.0;925.20;1.61
+P0113;Gabriel O. G.;Esmeraldas;2026-04-19;1;4;0;1;0;0;padrao;ouro;4;4+;R16 R11 R29 R03;corrigir 3 de [R11, R29, R03, R20] (Ouro);2420.00;603.0;1085.40;2.23
+P0114;Maria Santos Rodrigues;Igarape;2026-05-23;4;1;1;0;1;2;reprovado;padrao;1;1;R34;corrigir 1 de [R34, R35] (Qualidade do leite);1120.00;291.0;349.20;3.21
+P0115;Carlos Fernandes Vieira;Betim;2026-04-08;5;2;0;1;2;2;reprovado;padrao;2;2;R24 R30;corrigir 1 de [R24, R21] (Infraestrutura) | corrigir 1 de [R30, R34] (Qualidade do leite);2570.00;617.0;740.40;3.47
+P0116;Francisco A. S.;Juatuba;2026-05-02;3;2;0;2;0;1;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R15] (Gestao);160.00;461.0;553.20;0.29
+P0117;Sandra Pereira Gomes;Sao Joaquim de Bicas;2026-06-06;3;3;0;1;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;801.0;961.20;0.85
+P0118;Lucas Soares Souza;Igarape;2026-04-07;8;6;2;1;2;3;reprovado;padrao;4;4+;R05 R24 R33 R30;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 1 de [R24, R23] (Infraestrutura) | corrigir 2 de [R33, R30, R31] (Qualidade do leite);3980.00;874.0;1048.80;3.79
+P0119;Marlene Silva Barbosa;Juatuba;2026-04-12;2;6;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;615.0;738.00;1.11
+P0120;Cleuza B. A.;Esmeraldas;2026-05-30;3;4;0;0;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R31] (Qualidade do leite);1120.00;818.0;981.60;1.14
+P0121;Ana Souza Lopes;Mateus Leme;2026-04-22;3;2;0;1;1;1;padrao;ouro;4;4+;R14 R35 R25 R09;corrigir 1 de [R09, R29] (Ouro);4440.00;618.0;1112.40;3.99
+P0122;Vera Vieira Almeida;Betim;2026-06-08;3;0;0;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R23] (Infraestrutura);2430.00;413.0;495.60;4.90
+P0123;Paulo Gomes Vieira;Betim;2026-04-10;1;1;1;0;0;0;padrao;ouro;1;1;R05;;590.00;577.0;1038.60;0.57
+P0124;Paulo Almeida Oliveira;Mateus Leme;2026-05-18;1;2;0;0;1;0;padrao;ouro;2;2;R26 R02;corrigir 1 de [R02, R29] (Ouro);4210.00;191.0;343.80;12.25
+P0125;Gabriel Fernandes Rodrigues;Florestal;2026-05-09;2;6;0;0;0;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R35] (Qualidade do leite);1120.00;163.0;195.60;5.73
+P0126;Francisco Ribeiro Souza;Sao Joaquim de Bicas;2026-06-08;2;0;0;1;1;0;padrao;ouro;2;2;R16 R21;;2590.00;586.0;1054.80;2.46
+P0127;Felipe Ribeiro Ferreira;Sao Joaquim de Bicas;2026-04-27;5;4;1;1;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R34] (Qualidade do leite);1120.00;285.0;342.00;3.27
+P0128;Ana Silva Martins;Juatuba;2026-06-03;3;5;1;0;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R23] (Infraestrutura);1450.00;789.0;946.80;1.53
+P0129;Daniel Gomes Ribeiro;Sao Joaquim de Bicas;2026-04-25;6;8;0;1;1;4;reprovado;padrao;3;3;R33 R30 R34;corrigir 3 de [R33, R30, R34, R31] (Qualidade do leite);3060.00;142.0;170.40;17.96
+P0130;Gabriel Lima Lima;Florestal;2026-04-19;0;6;0;0;0;0;padrao;ouro;5;4+;R09 R10 R28 R02 R29;corrigir 5 de [R09, R10, R28, R02, R29, R20] (Ouro);2730.00;188.0;338.40;8.07
+P0131;Rodrigo P. R.;Itauna;2026-04-11;5;6;0;0;3;2;reprovado;padrao;3;3;R24 R25 R30;corrigir 2 de [R24, R25, R23] (Infraestrutura) | corrigir 1 de [R30, R34] (Qualidade do leite);5000.00;702.0;842.40;5.94
+P0132;Cleuza Lopes Martins;Juatuba;2026-03-11;4;1;1;2;0;1;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;591.0;709.20;0.48
+P0133;Rodrigo Soares Lima;Juatuba;2026-04-09;2;4;0;2;0;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;844.0;1012.80;0.16
+P0134;Paulo Martins Costa;Betim;2026-05-27;6;3;1;3;2;0;reprovado;padrao;3;3;R13 R14 R24;corrigir 2 de [R13, R14, R15] (Gestao) | corrigir 1 de [R24, R25] (Infraestrutura);2040.00;359.0;430.80;4.74
+P0135;Gabriel Lima Carvalho;Pitangui;2026-03-11;1;0;0;0;1;0;padrao;ouro;1;1;R24;;1450.00;457.0;822.60;1.76
+P0136;Joao Oliveira Martins;Juatuba;2026-06-07;4;2;1;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R22] (Infraestrutura);1450.00;656.0;787.20;1.84
+P0137;Pedro Soares Rodrigues;Betim;2026-05-22;3;2;1;0;1;1;padrao;ouro;4;4+;R05 R34 R23 R28;corrigir 1 de [R28, R29] (Ouro);6620.00;108.0;194.40;34.05
+P0138;Vera Martins Gomes;Florestal;2026-05-26;4;1;1;0;0;3;reprovado;padrao;2;2;R33 R31;corrigir 2 de [R33, R31, R35] (Qualidade do leite);2240.00;414.0;496.80;4.51
+P0139;Antonio Alves Santos;Para de Minas;2026-03-26;6;5;1;2;1;2;reprovado;padrao;2;2;R16 R32;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R32, R30] (Qualidade do leite);680.00;377.0;452.40;1.50
+P0140;Gabriel Fernandes Costa;Pitangui;2026-04-01;6;4;2;2;1;1;reprovado;padrao;2;2;R04 R12;corrigir 1 de [R04, R06] (Bem-estar) | corrigir 1 de [R12, R14] (Gestao);540.00;396.0;475.20;1.14
+P0141;Ana Gomes Ribeiro;Juatuba;2026-04-01;4;4;0;1;0;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R34] (Qualidade do leite);1940.00;62.0;74.40;26.08
+P0142;Luiz Lopes Alves;Para de Minas;2026-04-15;3;3;1;0;1;1;padrao;ouro;5;4+;R04 R35 R26 R09 R29;corrigir 2 de [R09, R29, R17] (Ouro);6280.00;891.0;1603.80;3.92
+P0143;Daniel Ferreira Almeida;Pitangui;2026-05-27;6;5;1;0;2;3;reprovado;padrao;3;3;R21 R33 R30;corrigir 1 de [R21, R26] (Infraestrutura) | corrigir 2 de [R33, R30, R35] (Qualidade do leite);4370.00;824.0;988.80;4.42
+P0144;Antonio Alves Lima;Itauna;2026-04-20;2;4;0;0;1;1;padrao;ouro;5;4+;R30 R22 R11 R28 R02;corrigir 3 de [R11, R28, R02, R29] (Ouro);6280.00;510.0;918.00;6.84
+P0145;Marcelo Carvalho Carvalho;Itauna;2026-05-15;8;4;2;1;1;4;reprovado;padrao;4;4+;R06 R32 R33 R34;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 3 de [R32, R33, R34, R35] (Qualidade do leite);3260.00;704.0;844.80;3.86
+P0146;Pedro Barbosa Gomes;Pitangui;2026-03-27;1;6;1;0;0;0;padrao;ouro;6;4+;R06 R11 R28 R01 R29 R03;corrigir 5 de [R11, R28, R01, R29, R03, R17] (Ouro);4170.00;493.0;887.40;4.70
+P0147;Gabriel Ferreira Costa;Juatuba;2026-03-27;2;1;0;1;1;0;padrao;ouro;2;2;R15 R24;;1880.00;1392.0;2505.60;0.75
+P0148;Gabriel Soares Oliveira;Esmeraldas;2026-03-23;1;0;0;0;1;0;padrao;ouro;1;1;R26;;3410.00;879.0;1582.20;2.16
+P0149;Ana Souza Costa;Itauna;2026-05-18;1;0;0;1;0;0;padrao;ouro;1;1;R13;;250.00;507.0;912.60;0.27
+P0150;Pedro Oliveira Almeida;Juatuba;2026-04-16;1;1;0;0;0;1;padrao;ouro;1;1;R31;;1420.00;162.0;291.60;4.87
+P0151;Cleuza Ferreira Santos;Para de Minas;2026-04-10;2;3;1;1;0;0;padrao;ouro;4;4+;R12 R04 R28 R01;corrigir 2 de [R28, R01, R29] (Ouro);1650.00;1466.0;2638.80;0.63
+P0152;Bruno Ribeiro Ferreira;Sao Joaquim de Bicas;2026-04-07;4;4;1;1;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;932.0;1118.40;0.73
+P0153;Rodrigo P. S.;Sao Joaquim de Bicas;2026-03-12;4;5;0;0;2;2;reprovado;padrao;2;2;R25 R33;corrigir 1 de [R25, R23] (Infraestrutura) | corrigir 1 de [R33, R31] (Qualidade do leite);3250.00;811.0;973.20;3.34
+P0154;Pedro Lima Lopes;Esmeraldas;2026-05-16;1;6;0;1;0;0;padrao;ouro;6;4+;R14 R09 R28 R29 R03 R20;corrigir 5 de [R09, R28, R29, R03, R20, R17] (Ouro);4390.00;306.0;550.80;7.97
+P0155;Rafael Fernandes Rodrigues;Pitangui;2026-05-11;1;6;0;1;0;0;padrao;ouro;6;4+;R13 R09 R10 R28 R01 R29;corrigir 5 de [R09, R10, R28, R01, R29, R27] (Ouro);2770.00;686.0;1234.80;2.24
+P0156;Antonio Ribeiro Martins;Para de Minas;2026-03-13;2;2;1;0;1;0;padrao;ouro;3;3;R07 R24 R01;corrigir 1 de [R01, R29] (Ouro);3050.00;695.0;1251.00;2.44
+P0157;Marcos Barbosa Fernandes;Para de Minas;2026-05-29;2;2;0;1;1;0;padrao;ouro;3;3;R16 R24 R02;corrigir 1 de [R02, R29] (Ouro);2410.00;785.0;1413.00;1.71
+P0158;Ana Santos Almeida;Betim;2026-05-20;1;3;0;1;0;0;padrao;ouro;3;3;R16 R10 R11;corrigir 2 de [R10, R11, R29] (Ouro);930.00;794.0;1429.20;0.65
+P0159;Gabriel Fernandes Barbosa;Itauna;2026-06-03;4;5;0;1;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R25] (Infraestrutura);1450.00;101.0;121.20;11.96
+P0160;Ana Fernandes Fernandes;Itauna;2026-06-05;1;0;1;0;0;0;padrao;ouro;1;1;R06;;800.00;879.0;1582.20;0.51
+P0161;Daniel Silva Almeida;Itauna;2026-04-01;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;451.0;811.80;0.42
+P0162;Paulo Alves Carvalho;Betim;2026-05-16;2;1;1;0;1;0;padrao;ouro;2;2;R06 R23;;5190.00;663.0;1193.40;4.35
+P0163;Ana Gomes Oliveira;Para de Minas;2026-06-08;3;9;0;2;0;1;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R15] (Gestao);160.00;215.0;258.00;0.62
+P0164;Paulo Rodrigues Rodrigues;Juatuba;2026-05-22;5;3;2;0;2;1;reprovado;padrao;2;2;R05 R25;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 1 de [R25, R23] (Infraestrutura);3020.00;722.0;866.40;3.49
+P0165;Marlene Alves Vieira;Esmeraldas;2026-03-12;5;2;0;1;2;2;reprovado;padrao;2;2;R24 R34;corrigir 1 de [R24, R25] (Infraestrutura) | corrigir 1 de [R34, R35] (Qualidade do leite);2570.00;719.0;862.80;2.98
+P0166;Jose Fernandes Pereira;Betim;2026-05-03;0;1;0;0;0;0;ouro;;0;0;;;0.00;193.0;;
+P0167;Pedro Ferreira Vieira;Florestal;2026-03-31;0;0;0;0;0;0;ouro;;0;0;;;0.00;436.0;;
+P0168;Eduardo Gomes Costa;Igarape;2026-03-16;1;2;0;0;1;0;padrao;ouro;2;2;R24 R29;corrigir 1 de [R29, R03] (Ouro);2270.00;134.0;241.20;9.41
+P0169;Felipe Ferreira Santos;Itauna;2026-04-11;2;0;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R13] (Gestao);160.00;781.0;937.20;0.17
+P0170;Marlene Gomes Ferreira;Mateus Leme;2026-04-29;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;343.0;617.40;0.55
+P0171;Paulo Ferreira Vieira;Igarape;2026-04-24;5;7;0;2;2;1;reprovado;padrao;2;2;R12 R25;corrigir 1 de [R12, R13] (Gestao) | corrigir 1 de [R25, R26] (Infraestrutura);2590.00;347.0;416.40;6.22
+P0172;Lucas Ribeiro Santos;Itauna;2026-06-07;5;7;0;1;2;2;reprovado;padrao;2;2;R24 R33;corrigir 1 de [R24, R21] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);2270.00;455.0;546.00;4.16
+P0173;Francisco F. R.;Sao Joaquim de Bicas;2026-06-09;2;3;0;1;1;0;padrao;ouro;4;4+;R15 R21 R10 R28;corrigir 2 de [R10, R28, R29] (Ouro);3720.00;612.0;1101.60;3.38
+P0174;Eduardo Martins Almeida;Esmeraldas;2026-06-04;3;1;0;1;1;1;padrao;ouro;3;3;R15 R34 R22;;4960.00;511.0;919.80;5.39
+P0175;Maria Fernandes Fernandes;Betim;2026-04-01;4;2;1;1;1;1;padrao;ouro;5;4+;R13 R04 R33 R26 R02;corrigir 1 de [R02, R29] (Ouro);5660.00;625.0;1125.00;5.03
+P0176;Bruno Lima Rodrigues;Itauna;2026-04-20;1;2;0;1;0;0;padrao;ouro;2;2;R12 R11;corrigir 1 de [R11, R19] (Ouro);590.00;710.0;1278.00;0.46
+P0177;Carlos Rodrigues Martins;Itauna;2026-04-11;2;2;1;0;1;0;padrao;ouro;3;3;R06 R26 R29;corrigir 1 de [R29, R19] (Ouro);5030.00;375.0;675.00;7.45
+P0178;Marcelo Costa Rodrigues;Para de Minas;2026-04-30;3;6;0;0;0;3;reprovado;padrao;2;2;R34 R31;corrigir 2 de [R34, R31, R35] (Qualidade do leite);2540.00;1095.0;1314.00;1.93
+P0179;Bruno Martins Oliveira;Igarape;2026-05-01;3;4;2;0;0;1;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;229.0;274.80;1.38
+P0180;Sandra Fernandes Silva;Pitangui;2026-03-14;3;4;0;2;0;1;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;425.0;510.00;0.67
+P0181;Lucas Soares Souza;Mateus Leme;2026-04-23;8;7;2;1;2;3;reprovado;padrao;4;4+;R05 R25 R30 R31;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 1 de [R25, R22] (Infraestrutura) | corrigir 2 de [R30, R31, R35] (Qualidade do leite);5560.00;577.0;692.40;8.03
+P0182;Maria Almeida Souza;Juatuba;2026-05-23;2;0;0;1;1;0;padrao;ouro;2;2;R13 R22;;3660.00;297.0;534.60;6.85
+P0183;Felipe Gomes Ferreira;Igarape;2026-03-20;1;2;0;0;0;1;padrao;ouro;2;2;R35 R11;corrigir 1 de [R11, R29] (Ouro);1850.00;657.0;1182.60;1.56
+P0184;Felipe Rodrigues Martins;Igarape;2026-04-20;2;5;0;1;1;0;padrao;ouro;6;4+;R14 R21 R28 R01 R02 R29;corrigir 4 de [R28, R01, R02, R29, R17] (Ouro);5500.00;80.0;144.00;38.19
+P0185;Rafael Rodrigues Silva;Juatuba;2026-05-27;1;5;0;0;1;0;padrao;ouro;5;4+;R26 R11 R28 R01 R29;corrigir 4 de [R11, R28, R01, R29, R18] (Ouro);5770.00;680.0;1224.00;4.71
+P0186;Carlos Santos Lima;Mateus Leme;2026-03-16;6;4;1;1;1;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R34] (Qualidade do leite);1940.00;679.0;814.80;2.38
+P0187;Daniel Lima Gomes;Florestal;2026-04-14;2;2;0;1;1;0;padrao;ouro;3;3;R13 R26 R20;corrigir 1 de [R20, R19] (Ouro);5110.00;317.0;570.60;8.96
+P0188;Ana Fernandes Almeida;Mateus Leme;2026-04-13;1;1;0;1;0;0;padrao;ouro;1;1;R13;;250.00;720.0;1296.00;0.19
+P0189;Antonio Rodrigues Lopes;Betim;2026-04-10;1;3;0;0;1;0;padrao;ouro;3;3;R21 R28 R29;corrigir 2 de [R28, R29, R27] (Ouro);3770.00;826.0;1486.80;2.54
+P0190;Antonio M. R.;Florestal;2026-03-31;1;2;0;0;1;0;padrao;ouro;2;2;R21 R01;corrigir 1 de [R01, R29] (Ouro);3020.00;737.0;1326.60;2.28
+P0191;Marlene R. V.;Mateus Leme;2026-06-05;7;5;1;2;1;3;reprovado;padrao;3;3;R12 R32 R30;corrigir 1 de [R12, R14] (Gestao) | corrigir 2 de [R32, R30, R35] (Qualidade do leite);1800.00;399.0;478.80;3.76
+P0192;Ana Gomes Vieira;Para de Minas;2026-03-27;0;4;0;0;0;0;padrao;ouro;3;3;R29 R20 R18;corrigir 3 de [R29, R20, R18, R19] (Ouro);5680.00;847.0;1524.60;3.73
+P0193;Antonio Rodrigues Carvalho;Itauna;2026-04-18;1;2;1;0;0;0;padrao;ouro;2;2;R07 R09;corrigir 1 de [R09, R29] (Ouro);1260.00;565.0;1017.00;1.24
+P0194;Joao Souza Almeida;Florestal;2026-05-15;3;3;1;1;1;0;padrao;ouro;5;4+;R14 R06 R21 R02 R29;corrigir 2 de [R02, R29, R20] (Ouro);5190.00;81.0;145.80;35.60
+P0195;Luiz Rodrigues Costa;Juatuba;2026-06-05;0;0;0;0;0;0;ouro;;0;0;;;0.00;1036.0;;
+P0196;Sandra Soares Almeida;Igarape;2026-03-27;1;3;0;0;0;1;padrao;ouro;3;3;R34 R08 R10;corrigir 2 de [R08, R10, R29] (Ouro);1620.00;272.0;489.60;3.31
+P0197;Maria Gomes Carvalho;Florestal;2026-05-13;0;3;0;0;0;0;padrao;ouro;2;2;R10 R29;corrigir 2 de [R10, R29, R18] (Ouro);1160.00;183.0;329.40;3.52
+P0198;Eduardo Oliveira Lopes;Para de Minas;2026-03-14;3;5;1;1;0;1;padrao;ouro;7;4+;R15 R07 R34 R09 R10 R28 R29;corrigir 4 de [R09, R10, R28, R29, R18] (Ouro);4490.00;477.0;858.60;5.23
+P0199;Francisco Alves Oliveira;Itauna;2026-04-13;3;4;0;0;2;1;reprovado;padrao;1;1;R22;corrigir 1 de [R22, R23] (Infraestrutura);3410.00;898.0;1077.60;3.16
+P0200;Lucas Soares Souza;Itauna;2026-04-29;2;2;0;0;1;1;padrao;ouro;3;3;R32 R24 R02;corrigir 1 de [R02, R29] (Ouro);2770.00;700.0;1260.00;2.20
+P0201;Marcelo M. B.;Mateus Leme;2026-04-13;1;3;0;0;0;1;padrao;ouro;3;3;R32 R28 R02;corrigir 2 de [R28, R02, R29] (Ouro);1840.00;71.0;127.80;14.40
+P0202;Antonio Santos Vieira;Sao Joaquim de Bicas;2026-05-27;0;0;0;0;0;0;ouro;;0;0;;;0.00;459.0;;
+P0203;Marcelo Soares Souza;Itauna;2026-04-20;8;6;2;2;3;1;reprovado;padrao;4;4+;R06 R13 R24 R25;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 1 de [R13, R15] (Gestao) | corrigir 2 de [R24, R25, R23] (Infraestrutura);4930.00;1306.0;1567.20;3.15
+P0204;Jose Oliveira Oliveira;Para de Minas;2026-06-09;3;2;0;1;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R31] (Qualidade do leite);520.00;722.0;866.40;0.60
+P0205;Vera S. F.;Sao Joaquim de Bicas;2026-03-23;2;3;0;1;1;0;padrao;ouro;4;4+;R15 R24 R09 R28;corrigir 2 de [R09, R28, R29] (Ouro);2650.00;1486.0;2674.80;0.99
+P0206;Joao Ribeiro Souza;Sao Joaquim de Bicas;2026-04-24;1;0;0;0;0;1;padrao;ouro;1;1;R33;;820.00;109.0;196.20;4.18
+P0207;Antonio Alves Lima;Para de Minas;2026-03-23;0;1;0;0;0;0;ouro;;0;0;;;0.00;687.0;;
+P0208;Jose Rodrigues Rodrigues;Para de Minas;2026-03-25;0;0;0;0;0;0;ouro;;0;0;;;0.00;555.0;;
+P0209;Eduardo Lima Fernandes;Esmeraldas;2026-06-05;5;5;2;1;1;1;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;1049.0;1258.80;0.30
+P0210;Vera F. S.;Itauna;2026-03-20;2;0;0;0;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R22] (Infraestrutura);1450.00;212.0;254.40;5.70
+P0211;Marlene Vieira Oliveira;Juatuba;2026-05-15;2;3;2;0;0;0;reprovado;padrao;1;1;R06;corrigir 1 de [R06, R07] (Bem-estar);800.00;878.0;1053.60;0.76
+P0212;Jose Costa Santos;Mateus Leme;2026-03-14;2;2;1;0;1;0;padrao;ouro;3;3;R06 R25 R09;corrigir 1 de [R09, R29] (Ouro);3480.00;722.0;1299.60;2.68
+P0213;Sandra Rodrigues Almeida;Betim;2026-05-07;6;3;1;1;2;2;reprovado;padrao;2;2;R22 R30;corrigir 1 de [R22, R26] (Infraestrutura) | corrigir 1 de [R30, R35] (Qualidade do leite);4530.00;602.0;722.40;6.27
+P0214;Pedro Martins Gomes;Florestal;2026-03-20;2;2;1;0;0;1;padrao;ouro;3;3;R06 R35 R11;corrigir 1 de [R11, R29] (Ouro);2650.00;455.0;819.00;3.24
+P0215;Rafael Rodrigues Fernandes;Itauna;2026-05-18;4;3;1;0;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;602.0;722.40;3.36
+P0216;Cleuza Gomes Souza;Igarape;2026-06-03;4;5;0;0;3;1;reprovado;padrao;2;2;R24 R21;corrigir 2 de [R24, R21, R25] (Infraestrutura);3880.00;768.0;921.60;4.21
+P0217;Marcos Ferreira Carvalho;Pitangui;2026-03-14;2;3;0;2;0;0;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R14] (Gestao);250.00;194.0;232.80;1.07
+P0218;Ana Barbosa Almeida;Juatuba;2026-06-08;4;7;0;0;1;3;reprovado;padrao;2;2;R34 R31;corrigir 2 de [R34, R31, R35] (Qualidade do leite);2540.00;809.0;970.80;2.62
+P0219;Cleuza Vieira Ferreira;Florestal;2026-06-04;1;4;0;0;1;0;padrao;ouro;4;4+;R22 R08 R10 R29;corrigir 3 de [R08, R10, R29, R27] (Ouro);4730.00;1071.0;1927.80;2.45
+P0220;Rafael Martins Costa;Pitangui;2026-03-25;2;2;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R14] (Gestao);160.00;642.0;770.40;0.21
+P0221;Ana Alves Silva;Para de Minas;2026-05-01;2;5;0;0;1;1;padrao;ouro;6;4+;R32 R23 R01 R02 R29 R27;corrigir 4 de [R01, R02, R29, R27, R17] (Ouro);8540.00;157.0;282.60;30.22
+P0222;Jose Soares Rodrigues;Betim;2026-05-01;1;5;0;1;0;0;padrao;ouro;5;4+;R13 R08 R11 R29 R27;corrigir 4 de [R08, R11, R29, R27, R17] (Ouro);3080.00;295.0;531.00;5.80
+P0223;Carlos Rodrigues Souza;Sao Joaquim de Bicas;2026-04-19;3;4;0;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R22] (Infraestrutura);2430.00;617.0;740.40;3.28
+P0224;Sandra Carvalho Soares;Itauna;2026-04-15;1;3;0;0;1;0;padrao;ouro;3;3;R23 R02 R29;corrigir 2 de [R02, R29, R20] (Ouro);6010.00;526.0;946.80;6.35
+P0225;Gabriel Soares Pereira;Sao Joaquim de Bicas;2026-04-24;0;3;0;0;0;0;padrao;ouro;2;2;R01 R29;corrigir 2 de [R01, R29, R27] (Ouro);1410.00;1185.0;2133.00;0.66
+P0226;Marcelo Gomes Ribeiro;Itauna;2026-05-01;5;7;0;0;4;1;reprovado;padrao;3;3;R21 R25 R22;corrigir 3 de [R21, R25, R22, R26] (Infraestrutura);8270.00;130.0;156.00;53.01
+P0227;Paulo Soares Lima;Betim;2026-05-14;1;3;0;0;0;1;padrao;ouro;3;3;R33 R09 R29;corrigir 2 de [R09, R29, R17] (Ouro);1890.00;953.0;1715.40;1.10
+P0228;Vera Ribeiro Ferreira;Juatuba;2026-05-17;5;3;3;0;0;2;reprovado;padrao;3;3;R04 R06 R32;corrigir 2 de [R04, R06, R07] (Bem-estar) | corrigir 1 de [R32, R31] (Qualidade do leite);1700.00;1137.0;1364.40;1.25
+P0229;Felipe Alves Almeida;Para de Minas;2026-05-15;3;5;0;2;0;1;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;883.0;1059.60;0.24
+P0230;Rodrigo O. V.;Florestal;2026-05-20;3;2;0;0;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;1061.0;1273.20;1.91
+P0231;Lucas Silva Silva;Betim;2026-04-21;5;5;0;3;1;1;reprovado;padrao;2;2;R16 R14;corrigir 2 de [R16, R14, R15] (Gestao);500.00;134.0;160.80;3.11
+P0232;Marlene Costa Oliveira;Florestal;2026-04-13;1;1;0;1;0;0;padrao;ouro;1;1;R15;;430.00;489.0;880.20;0.49
+P0233;Gabriel Vieira Gomes;Esmeraldas;2026-04-28;5;3;1;1;0;3;reprovado;padrao;2;2;R30 R31;corrigir 2 de [R30, R31, R35] (Qualidade do leite);2540.00;64.0;76.80;33.07
+P0234;Luiz Soares Gomes;Pitangui;2026-05-04;2;4;0;1;1;0;padrao;ouro;5;4+;R15 R25 R08 R02 R29;corrigir 3 de [R08, R02, R29, R17] (Ouro);4640.00;397.0;714.60;6.49
+P0235;Marcelo Santos Lima;Betim;2026-03-24;3;3;0;0;2;1;reprovado;padrao;1;1;R26;corrigir 1 de [R26, R23] (Infraestrutura);3410.00;1196.0;1435.20;2.38
+P0236;Francisco Fernandes Oliveira;Igarape;2026-04-22;5;5;1;1;2;1;reprovado;padrao;1;1;R26;corrigir 1 de [R26, R23] (Infraestrutura);3410.00;665.0;798.00;4.27
+P0237;Marcelo Ribeiro Soares;Mateus Leme;2026-04-29;3;0;0;2;1;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;824.0;988.80;0.16
+P0238;Eduardo Vieira Lima;Pitangui;2026-04-02;4;4;1;1;1;1;padrao;ouro;7;4+;R15 R07 R31 R22 R28 R29 R27;corrigir 3 de [R28, R29, R27, R19] (Ouro);9030.00;68.0;122.40;73.77
+P0239;Rafael Lopes Fernandes;Juatuba;2026-05-19;0;1;0;0;0;0;ouro;;0;0;;;0.00;574.0;;
+P0240;Joao Pereira Vieira;Mateus Leme;2026-03-27;2;3;0;1;0;1;padrao;ouro;4;4+;R12 R35 R08 R01;corrigir 2 de [R08, R01, R29] (Ouro);2330.00;327.0;588.60;3.96
+P0241;Daniel Carvalho Alves;Sao Joaquim de Bicas;2026-04-02;2;2;0;1;0;1;padrao;ouro;3;3;R16 R31 R11;corrigir 1 de [R11, R19] (Ouro);2010.00;336.0;604.80;3.32
+P0242;Ana Lima Costa;Mateus Leme;2026-05-26;2;4;0;1;1;0;padrao;ouro;5;4+;R15 R23 R01 R29 R03;corrigir 3 de [R01, R29, R03, R17] (Ouro);7240.00;148.0;266.40;27.18
+P0243;Rafael Ribeiro Silva;Igarape;2026-04-28;5;3;1;1;0;3;reprovado;padrao;2;2;R34 R31;corrigir 2 de [R34, R31, R35] (Qualidade do leite);2540.00;130.0;156.00;16.28
+P0244;Cleuza Vieira Martins;Igarape;2026-05-24;1;3;0;0;0;1;padrao;ouro;3;3;R31 R10 R29;corrigir 2 de [R10, R29, R03] (Ouro);2580.00;399.0;718.20;3.59
+P0245;Antonio Martins Lopes;Mateus Leme;2026-04-29;4;1;0;3;0;1;reprovado;padrao;2;2;R12 R14;corrigir 2 de [R12, R14, R15] (Gestao);500.00;273.0;327.60;1.53
+P0246;Marcos Lopes Alves;Itauna;2026-04-09;0;4;0;0;0;0;padrao;ouro;3;3;R10 R11 R29;corrigir 3 de [R10, R11, R29, R27] (Ouro);1590.00;674.0;1213.20;1.31
+P0247;Lucas Martins Alves;Sao Joaquim de Bicas;2026-05-28;4;3;0;0;1;3;reprovado;padrao;2;2;R33 R31;corrigir 2 de [R33, R31, R35] (Qualidade do leite);2240.00;199.0;238.80;9.38
+P0248;Paulo Gomes Lopes;Itauna;2026-03-25;1;3;0;0;1;0;padrao;ouro;3;3;R24 R09 R29;corrigir 2 de [R09, R29, R19] (Ouro);2520.00;476.0;856.80;2.94
+P0249;Marlene Oliveira Lima;Pitangui;2026-03-23;5;4;1;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R31] (Qualidade do leite);820.00;180.0;216.00;3.80
+P0250;Maria Souza Souza;Sao Joaquim de Bicas;2026-04-14;0;1;0;0;0;0;ouro;;0;0;;;0.00;416.0;;
+P0251;Marcos Costa Gomes;Igarape;2026-04-11;6;1;2;1;2;1;reprovado;padrao;2;2;R04 R21;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R21, R25] (Infraestrutura);2810.00;405.0;486.00;5.78
+P0252;Vera Silva Silva;Pitangui;2026-05-01;6;7;1;0;2;3;reprovado;padrao;3;3;R22 R32 R30;corrigir 1 de [R22, R26] (Infraestrutura) | corrigir 2 de [R32, R30, R31] (Qualidade do leite);5050.00;116.0;139.20;36.28
+P0253;Rafael Santos Costa;Betim;2026-05-18;1;1;0;0;1;0;padrao;ouro;1;1;R21;;2430.00;819.0;1474.20;1.65
+P0254;Rodrigo Lopes Lima;Sao Joaquim de Bicas;2026-05-04;3;5;1;0;1;1;padrao;ouro;7;4+;R04 R31 R23 R09 R10 R02 R29;corrigir 4 de [R09, R10, R02, R29, R27] (Ouro);8400.00;737.0;1326.60;6.33
+P0255;Antonio Martins Almeida;Itauna;2026-04-11;4;2;0;0;3;1;reprovado;padrao;2;2;R25 R26;corrigir 2 de [R25, R26, R23] (Infraestrutura);5840.00;1252.0;1502.40;3.89
+P0256;Daniel Carvalho Vieira;Esmeraldas;2026-04-23;2;2;1;0;1;0;padrao;ouro;3;3;R07 R24 R29;corrigir 1 de [R29, R19] (Ouro);3280.00;1101.0;1981.80;1.66
+P0257;Vera Soares Souza;Betim;2026-05-13;0;1;0;0;0;0;ouro;;0;0;;;0.00;405.0;;
+P0258;Eduardo Ribeiro Barbosa;Esmeraldas;2026-04-24;8;8;1;2;2;3;reprovado;padrao;4;4+;R16 R26 R32 R30;corrigir 1 de [R16, R13] (Gestao) | corrigir 1 de [R26, R23] (Infraestrutura) | corrigir 2 de [R32, R30, R35] (Qualidade do leite);5210.00;138.0;165.60;31.46
+P0259;Vera Rodrigues Lopes;Pitangui;2026-06-03;1;1;0;1;0;0;padrao;ouro;1;1;R15;;430.00;488.0;878.40;0.49
+P0260;Marcelo Ribeiro Soares;Mateus Leme;2026-05-12;4;1;0;1;3;0;reprovado;padrao;2;2;R25 R26;corrigir 2 de [R25, R26, R23] (Infraestrutura);5840.00;858.0;1029.60;5.67
+P0261;Ana Almeida Vieira;Juatuba;2026-03-26;1;2;1;0;0;0;padrao;ouro;2;2;R06 R10;corrigir 1 de [R10, R20] (Ouro);1140.00;384.0;691.20;1.65
+P0262;Daniel Soares Soares;Esmeraldas;2026-05-24;1;2;1;0;0;0;padrao;ouro;2;2;R05 R29;corrigir 1 de [R29, R03] (Ouro);1410.00;704.0;1267.20;1.11
+P0263;Antonio A. A.;Para de Minas;2026-06-01;1;3;0;0;0;1;padrao;ouro;3;3;R35 R09 R01;corrigir 2 de [R09, R01, R29] (Ouro);2260.00;699.0;1258.20;1.80
+P0264;Gabriel Alves Oliveira;Mateus Leme;2026-05-17;2;1;1;0;0;1;padrao;ouro;2;2;R06 R31;;2220.00;592.0;1065.60;2.08
+P0265;Vera Martins Fernandes;Juatuba;2026-05-13;6;3;1;3;0;2;reprovado;padrao;3;3;R12 R13 R32;corrigir 2 de [R12, R13, R14] (Gestao) | corrigir 1 de [R32, R31] (Qualidade do leite);930.00;505.0;606.00;1.53
+P0266;Maria Ribeiro Soares;Betim;2026-05-02;6;5;3;0;1;2;reprovado;padrao;3;3;R04 R06 R30;corrigir 2 de [R04, R06, R07] (Bem-estar) | corrigir 1 de [R30, R34] (Qualidade do leite);2300.00;184.0;220.80;10.42
+P0267;Vera Santos Ribeiro;Mateus Leme;2026-04-03;2;3;0;0;1;1;padrao;ouro;4;4+;R34 R24 R29 R18;corrigir 2 de [R29, R18, R19] (Ouro);6800.00;71.0;127.80;53.21
+P0268;Carlos Almeida Soares;Pitangui;2026-03-11;5;4;1;1;2;1;reprovado;padrao;1;1;R26;corrigir 1 de [R26, R23] (Infraestrutura);3410.00;568.0;681.60;5.00
+P0269;Bruno Barbosa Lopes;Mateus Leme;2026-05-06;2;3;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R35] (Qualidade do leite);820.00;286.0;343.20;2.39
+P0270;Carlos Gomes Alves;Mateus Leme;2026-03-26;4;4;1;2;1;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;544.0;652.80;0.25
+P0271;Bruno Fernandes Lopes;Itauna;2026-04-05;2;4;0;1;1;0;padrao;ouro;5;4+;R14 R24 R11 R28 R29;corrigir 3 de [R11, R28, R29, R27] (Ouro);3560.00;99.0;178.20;19.98
+P0272;Jose Costa Costa;Mateus Leme;2026-04-23;0;1;0;0;0;0;ouro;;0;0;;;0.00;622.0;;
+P0273;Joao Rodrigues Alves;Mateus Leme;2026-03-20;5;7;0;2;0;3;reprovado;padrao;3;3;R12 R32 R30;corrigir 1 de [R12, R16] (Gestao) | corrigir 2 de [R32, R30, R35] (Qualidade do leite);1800.00;62.0;74.40;24.19
+P0274;Luiz Soares Barbosa;Para de Minas;2026-04-17;0;0;0;0;0;0;ouro;;0;0;;;0.00;217.0;;
+P0275;Vera Ferreira Lopes;Florestal;2026-04-20;2;7;0;0;1;1;padrao;ouro;8;4+;R32 R24 R09 R11 R01 R02 R29 R18;corrigir 6 de [R09, R11, R01, R02, R29, R18, R19] (Ouro);8270.00;280.0;504.00;16.41
+P0276;Joao Lima Vieira;Igarape;2026-04-27;0;3;0;0;0;0;padrao;ouro;2;2;R10 R29;corrigir 2 de [R10, R29, R20] (Ouro);1160.00;354.0;637.20;1.82
+P0277;Felipe Souza Fernandes;Sao Joaquim de Bicas;2026-04-01;0;0;0;0;0;0;ouro;;0;0;;;0.00;881.0;;
+P0278;Eduardo Rodrigues Ferreira;Igarape;2026-05-11;1;1;0;0;1;0;padrao;ouro;1;1;R23;;4390.00;284.0;511.20;8.59
+P0279;Rodrigo Silva Martins;Para de Minas;2026-05-05;2;2;0;1;1;0;padrao;ouro;3;3;R14 R25 R29;corrigir 1 de [R29, R27] (Ouro);3590.00;335.0;603.00;5.95
+P0280;Gabriel Vieira Costa;Florestal;2026-03-16;3;5;0;1;1;1;padrao;ouro;7;4+;R16 R35 R23 R08 R28 R01 R29;corrigir 4 de [R08, R28, R01, R29, R18] (Ouro);8060.00;525.0;945.00;8.53
+P0281;Vera Santos Santos;Juatuba;2026-05-18;3;5;0;2;1;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;1104.0;1324.80;0.12
+P0282;Francisco Gomes Almeida;Esmeraldas;2026-04-24;2;4;0;0;1;1;padrao;ouro;5;4+;R35 R25 R10 R11 R28;corrigir 3 de [R10, R11, R28, R29] (Ouro);5140.00;856.0;1540.80;3.34
+P0283;Rafael Almeida Lopes;Para de Minas;2026-06-07;5;3;1;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R31] (Qualidade do leite);820.00;710.0;852.00;0.96
+P0284;Cleuza Fernandes Silva;Esmeraldas;2026-03-29;2;6;0;1;0;1;padrao;ouro;7;4+;R13 R30 R10 R28 R29 R03 R27;corrigir 5 de [R10, R28, R29, R03, R27, R20] (Ouro);5480.00;750.0;1350.00;4.06
+P0285;Gabriel Pereira Ferreira;Esmeraldas;2026-04-26;1;4;0;0;1;0;padrao;ouro;4;4+;R24 R11 R29 R03;corrigir 3 de [R11, R29, R03, R18] (Ouro);3710.00;478.0;860.40;4.31
+P0286;Francisco Alves Pereira;Pitangui;2026-05-24;4;4;1;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R23] (Infraestrutura);2430.00;752.0;902.40;2.69
+P0287;Paulo Ferreira Barbosa;Igarape;2026-03-12;5;2;1;1;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R22] (Infraestrutura);2430.00;411.0;493.20;4.93
+P0288;Antonio Ferreira Vieira;Betim;2026-03-18;3;3;1;1;1;0;padrao;ouro;5;4+;R12 R05 R21 R11 R28;corrigir 2 de [R11, R28, R29] (Ouro);4130.00;743.0;1337.40;3.09
+P0289;Vera S. R.;Igarape;2026-03-14;2;0;0;0;0;2;reprovado;padrao;1;1;R34;corrigir 1 de [R34, R31] (Qualidade do leite);1120.00;303.0;363.60;3.08
+P0290;Paulo Lopes Ribeiro;Juatuba;2026-03-19;3;3;0;2;1;0;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;897.0;1076.40;0.23
+P0291;Cleuza Carvalho Lopes;Para de Minas;2026-06-07;4;4;0;1;2;1;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R26] (Infraestrutura);2430.00;409.0;490.80;4.95
+P0292;Bruno Soares Ferreira;Mateus Leme;2026-04-21;0;2;0;0;0;0;padrao;ouro;1;1;R29;corrigir 1 de [R29, R20] (Ouro);820.00;431.0;775.80;1.06
+P0293;Bruno Fernandes Souza;Itauna;2026-03-13;6;3;1;1;1;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R34] (Qualidade do leite);1940.00;92.0;110.40;17.57
+P0294;Carlos Almeida Ferreira;Florestal;2026-05-18;2;2;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R13] (Gestao);160.00;426.0;511.20;0.31
+P0295;Joao O. G.;Mateus Leme;2026-05-29;1;5;0;0;0;1;padrao;ouro;5;4+;R30 R11 R28 R29 R18;corrigir 4 de [R11, R28, R29, R18, R19] (Ouro);6300.00;319.0;574.20;10.97
+P0296;Rafael Oliveira Fernandes;Pitangui;2026-04-11;3;2;0;1;1;1;padrao;ouro;4;4+;R13 R32 R22 R28;corrigir 1 de [R28, R29] (Ouro);4700.00;206.0;370.80;12.68
+P0297;Francisco Carvalho Rodrigues;Igarape;2026-03-22;0;1;0;0;0;0;ouro;;0;0;;;0.00;499.0;;
+P0298;Gabriel Vieira Fernandes;Betim;2026-05-21;3;6;0;1;1;1;padrao;ouro;8;4+;R14 R35 R24 R11 R28 R02 R29 R03;corrigir 5 de [R11, R28, R02, R29, R03, R17] (Ouro);6790.00;873.0;1571.40;4.32
+P0299;Carlos Alves Barbosa;Sao Joaquim de Bicas;2026-04-01;2;2;0;1;0;1;padrao;ouro;3;3;R16 R31 R09;corrigir 1 de [R09, R29] (Ouro);1830.00;97.0;174.60;10.48
+P0300;Eduardo Rodrigues Rodrigues;Betim;2026-06-05;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;403.0;725.40;0.47
+P0301;Daniel Ferreira Pereira;Betim;2026-04-13;6;4;1;1;2;2;reprovado;padrao;2;2;R24 R30;corrigir 1 de [R24, R23] (Infraestrutura) | corrigir 1 de [R30, R31] (Qualidade do leite);2570.00;836.0;1003.20;2.56
+P0302;Pedro Souza Martins;Betim;2026-04-15;4;3;1;0;3;0;reprovado;padrao;2;2;R24 R22;corrigir 2 de [R24, R22, R26] (Infraestrutura);4860.00;314.0;376.80;12.90
+P0303;Sandra Lima Lopes;Juatuba;2026-04-05;1;1;0;0;1;0;padrao;ouro;1;1;R26;;3410.00;880.0;1584.00;2.15
+P0304;Paulo Silva Carvalho;Para de Minas;2026-05-08;1;3;0;0;0;1;padrao;ouro;3;3;R34 R28 R01;corrigir 2 de [R28, R01, R29] (Ouro);2230.00;296.0;532.80;4.19
+P0305;Francisco Vieira Barbosa;Juatuba;2026-05-06;1;1;1;0;0;0;padrao;ouro;1;1;R06;;800.00;237.0;426.60;1.88
+P0306;Marcos Carvalho Lopes;Betim;2026-03-30;2;1;0;1;1;0;padrao;ouro;2;2;R13 R22;;3660.00;731.0;1315.80;2.78
+P0307;Antonio Alves Gomes;Sao Joaquim de Bicas;2026-05-04;2;4;0;0;1;1;padrao;ouro;5;4+;R35 R22 R11 R28 R29;corrigir 3 de [R11, R28, R29, R18] (Ouro);6600.00;608.0;1094.40;6.03
+P0308;Gabriel Ribeiro Santos;Pitangui;2026-05-20;6;5;2;1;1;2;reprovado;padrao;2;2;R05 R32;corrigir 1 de [R05, R06] (Bem-estar) | corrigir 1 de [R32, R30] (Qualidade do leite);1110.00;899.0;1078.80;1.03
+P0309;Cleuza Rodrigues Barbosa;Para de Minas;2026-04-02;6;7;1;2;0;3;reprovado;padrao;3;3;R14 R33 R30;corrigir 1 de [R14, R15] (Gestao) | corrigir 2 de [R33, R30, R35] (Qualidade do leite);2280.00;432.0;518.40;4.40
+P0310;Jose Santos Barbosa;Sao Joaquim de Bicas;2026-04-29;4;3;0;1;3;0;reprovado;padrao;2;2;R24 R22;corrigir 2 de [R24, R22, R26] (Infraestrutura);4860.00;92.0;110.40;44.02
+P0311;Joao Vieira Martins;Igarape;2026-03-13;4;3;0;2;1;1;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R14] (Gestao);160.00;560.0;672.00;0.24
+P0312;Maria Vieira Ferreira;Itauna;2026-04-07;2;2;1;0;1;0;padrao;ouro;3;3;R04 R23 R08;corrigir 1 de [R08, R10] (Ouro);4930.00;475.0;855.00;5.77
+P0313;Daniel Alves Lima;Para de Minas;2026-03-21;3;4;1;0;0;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R34] (Qualidade do leite);1120.00;505.0;606.00;1.85
+P0314;Felipe Pereira Rodrigues;Betim;2026-03-14;5;8;2;0;3;0;reprovado;padrao;3;3;R06 R25 R26;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 2 de [R25, R26, R23] (Infraestrutura);6640.00;730.0;876.00;7.58
+P0315;Marlene Soares Rodrigues;Juatuba;2026-05-22;1;3;0;1;0;0;padrao;ouro;3;3;R13 R09 R01;corrigir 2 de [R09, R01, R29] (Ouro);1090.00;172.0;309.60;3.52
+P0316;Cleuza Santos Costa;Florestal;2026-04-22;3;5;1;0;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R26] (Infraestrutura);1450.00;987.0;1184.40;1.22
+P0317;Maria Costa Rodrigues;Mateus Leme;2026-04-07;1;1;0;0;1;0;padrao;ouro;1;1;R25;;2430.00;385.0;693.00;3.51
+P0318;Jose Martins Ferreira;Betim;2026-04-18;5;3;1;2;1;1;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R13] (Gestao);160.00;635.0;762.00;0.21
+P0319;Felipe Souza Almeida;Para de Minas;2026-05-27;4;5;1;1;1;1;padrao;ouro;8;4+;R16 R05 R31 R26 R09 R10 R28 R29;corrigir 4 de [R09, R10, R28, R29, R18] (Ouro);7510.00;313.0;563.40;13.33
+P0320;Rafael Oliveira Ferreira;Para de Minas;2026-03-22;2;6;1;1;0;0;padrao;ouro;7;4+;R14 R06 R10 R28 R29 R03 R27;corrigir 5 de [R10, R28, R29, R03, R27, R19] (Ouro);5250.00;292.0;525.60;9.99
+P0321;Joao Santos Rodrigues;Pitangui;2026-05-07;2;4;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;398.0;477.60;1.72
+P0322;Carlos Souza Gomes;Mateus Leme;2026-05-31;4;4;0;1;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R30] (Qualidade do leite);520.00;386.0;463.20;1.12
+P0323;Rodrigo Alves Souza;Esmeraldas;2026-06-07;1;3;0;1;0;0;padrao;ouro;3;3;R15 R09 R01;corrigir 2 de [R09, R01, R29] (Ouro);1270.00;380.0;684.00;1.86
+P0324;Rafael Rodrigues Martins;Florestal;2026-03-29;4;6;1;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R25] (Infraestrutura);2430.00;788.0;945.60;2.57
+P0325;Marcos Rodrigues Alves;Para de Minas;2026-03-28;4;3;0;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;129.0;154.80;5.30
+P0326;Rafael Ferreira Martins;Itauna;2026-03-13;3;3;0;1;1;1;padrao;ouro;5;4+;R15 R33 R26 R10 R29;corrigir 2 de [R10, R29, R03] (Ouro);5820.00;746.0;1342.80;4.33
+P0327;Vera Gomes Oliveira;Juatuba;2026-04-12;4;3;0;1;2;1;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R26] (Infraestrutura);2430.00;737.0;884.40;2.75
+P0328;Bruno Fernandes Pereira;Pitangui;2026-04-30;4;5;2;2;0;0;reprovado;padrao;2;2;R04 R14;corrigir 1 de [R04, R07] (Bem-estar) | corrigir 1 de [R14, R15] (Gestao);720.00;661.0;793.20;0.91
+P0329;Francisco C. L.;Betim;2026-04-03;2;6;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;179.0;214.80;3.82
+P0330;Luiz Alves Soares;Pitangui;2026-05-05;2;1;0;2;0;0;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;132.0;158.40;2.15
+P0331;Ana Lima Fernandes;Itauna;2026-04-17;0;1;0;0;0;0;ouro;;0;0;;;0.00;856.0;;
+P0332;Rafael Gomes Santos;Juatuba;2026-06-02;4;6;1;2;1;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R15] (Gestao);160.00;294.0;352.80;0.45
+P0333;Daniel Martins Fernandes;Florestal;2026-05-24;4;8;0;1;1;2;reprovado;padrao;1;1;R31;corrigir 1 de [R31, R35] (Qualidade do leite);1420.00;1140.0;1368.00;1.04
+P0334;Luiz Carvalho Oliveira;Sao Joaquim de Bicas;2026-05-22;1;0;0;1;0;0;padrao;ouro;1;1;R16;;160.00;313.0;563.40;0.28
+P0335;Eduardo Almeida Souza;Para de Minas;2026-04-23;5;5;3;1;0;1;reprovado;padrao;2;2;R04 R05;corrigir 2 de [R04, R05, R07] (Bem-estar);970.00;152.0;182.40;5.32
+P0336;Maria Silva Barbosa;Pitangui;2026-04-19;1;3;0;0;0;1;padrao;ouro;3;3;R33 R28 R29;corrigir 2 de [R28, R29, R20] (Ouro);2160.00;1070.0;1926.00;1.12
+P0337;Marlene Pereira Almeida;Sao Joaquim de Bicas;2026-04-04;5;2;2;2;1;0;reprovado;padrao;2;2;R05 R16;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 1 de [R16, R15] (Gestao);750.00;778.0;933.60;0.80
+P0338;Paulo Lima Pereira;Igarape;2026-04-15;1;3;0;0;1;0;padrao;ouro;3;3;R26 R02 R29;corrigir 2 de [R02, R29, R20] (Ouro);5030.00;836.0;1504.80;3.34
+P0339;Lucas Lima Pereira;Igarape;2026-03-30;4;4;0;0;3;1;reprovado;padrao;2;2;R24 R22;corrigir 2 de [R24, R22, R23] (Infraestrutura);4860.00;594.0;712.80;6.82
+P0340;Luiz Lima Vieira;Sao Joaquim de Bicas;2026-03-24;3;4;1;1;1;0;padrao;ouro;6;4+;R16 R04 R24 R09 R02 R29;corrigir 3 de [R09, R02, R29, R27] (Ouro);3860.00;493.0;887.40;4.35
+P0341;Cleuza Oliveira Silva;Para de Minas;2026-03-20;1;3;0;1;0;0;padrao;ouro;3;3;R15 R29 R20;corrigir 2 de [R29, R20, R19] (Ouro);2700.00;136.0;244.80;11.03
+P0342;Gabriel Martins Oliveira;Esmeraldas;2026-05-01;2;1;0;0;1;1;padrao;ouro;2;2;R31 R23;;5810.00;1300.0;2340.00;2.48
+P0343;Vera Alves Pereira;Florestal;2026-04-12;3;2;0;0;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R35] (Qualidade do leite);520.00;359.0;430.80;1.21
+P0344;Vera Oliveira Rodrigues;Pitangui;2026-03-31;3;1;0;1;1;1;padrao;ouro;3;3;R12 R35 R26;;4990.00;327.0;588.60;8.48
+P0345;Marcelo Martins Ribeiro;Pitangui;2026-04-14;0;1;0;0;0;0;ouro;;0;0;;;0.00;524.0;;
+P0346;Rodrigo Rodrigues Alves;Esmeraldas;2026-05-20;3;4;0;1;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R35] (Qualidade do leite);520.00;677.0;812.40;0.64
+P0347;Ana Ferreira Rodrigues;Igarape;2026-05-31;0;0;0;0;0;0;ouro;;0;0;;;0.00;577.0;;
+P0348;Lucas Oliveira Barbosa;Pitangui;2026-06-04;2;1;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R35] (Qualidade do leite);820.00;1670.0;2004.00;0.41
+P0349;Pedro Soares Soares;Sao Joaquim de Bicas;2026-05-03;3;3;0;1;1;1;padrao;ouro;5;4+;R15 R31 R26 R09 R29;corrigir 2 de [R09, R29, R18] (Ouro);6330.00;1588.0;2858.40;2.21
+P0350;Carlos Ribeiro Alves;Esmeraldas;2026-05-03;4;6;0;1;0;3;reprovado;padrao;2;2;R32 R30;corrigir 2 de [R32, R30, R31] (Qualidade do leite);1640.00;89.0;106.80;15.36
+P0351;Bruno Barbosa Barbosa;Para de Minas;2026-04-27;4;5;2;1;1;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;360.0;432.00;0.88
+P0352;Francisco Fernandes Gomes;Juatuba;2026-04-02;2;3;2;0;0;0;reprovado;padrao;1;1;R06;corrigir 1 de [R06, R07] (Bem-estar);800.00;584.0;700.80;1.14
+P0353;Pedro Almeida Costa;Itauna;2026-05-22;4;7;2;0;1;1;reprovado;padrao;1;1;R05;corrigir 1 de [R05, R06] (Bem-estar);590.00;808.0;969.60;0.61
+P0354;Carlos Ribeiro Gomes;Esmeraldas;2026-05-31;1;1;0;0;0;1;padrao;ouro;1;1;R34;;1120.00;790.0;1422.00;0.79
+P0355;Antonio Alves Alves;Juatuba;2026-03-18;3;4;1;1;1;0;padrao;ouro;6;4+;R12 R04 R24 R10 R28 R02;corrigir 3 de [R10, R28, R02, R29] (Ouro);3650.00;359.0;646.20;5.65
+P0356;Marlene Rodrigues Vieira;Itauna;2026-05-28;2;2;1;0;1;0;padrao;ouro;3;3;R06 R22 R29;corrigir 1 de [R29, R18] (Ouro);5030.00;203.0;365.40;13.77
+P0357;Luiz Martins Almeida;Esmeraldas;2026-05-18;3;3;0;2;1;0;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;886.0;1063.20;0.32
+P0358;Rodrigo V. V.;Betim;2026-04-22;5;3;0;1;2;2;reprovado;padrao;2;2;R21 R33;corrigir 1 de [R21, R22] (Infraestrutura) | corrigir 1 de [R33, R35] (Qualidade do leite);3250.00;1016.0;1219.20;2.67
+P0359;Sandra Gomes Vieira;Mateus Leme;2026-04-23;2;3;0;1;1;0;padrao;ouro;4;4+;R13 R21 R01 R29;corrigir 2 de [R01, R29, R27] (Ouro);4090.00;170.0;306.00;13.37
+P0360;Marcelo Alves Souza;Juatuba;2026-03-15;2;3;1;0;0;1;padrao;ouro;4;4+;R33 R07 R28 R02;corrigir 2 de [R28, R02, R29] (Ouro);3150.00;889.0;1600.20;1.97
+P0361;Lucas Silva Lima;Juatuba;2026-04-05;5;4;0;1;4;0;reprovado;padrao;3;3;R21 R25 R26;corrigir 3 de [R21, R25, R26, R23] (Infraestrutura);8270.00;698.0;837.60;9.87
+P0362;Vera Costa Carvalho;Para de Minas;2026-05-25;0;2;0;0;0;0;padrao;ouro;1;1;R29;corrigir 1 de [R29, R19] (Ouro);820.00;744.0;1339.20;0.61
+P0363;Jose Ribeiro Ferreira;Para de Minas;2026-06-03;3;2;0;0;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R25] (Infraestrutura);2430.00;754.0;904.80;2.69
+P0364;Gabriel Souza Carvalho;Esmeraldas;2026-05-09;0;1;0;0;0;0;ouro;;0;0;;;0.00;271.0;;
+P0365;Carlos Souza Carvalho;Florestal;2026-05-07;4;4;0;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R35] (Qualidade do leite);820.00;734.0;880.80;0.93
+P0366;Maria Lima Soares;Itauna;2026-03-27;4;3;1;1;1;1;padrao;ouro;6;4+;R14 R06 R30 R22 R28 R01;corrigir 2 de [R28, R01, R29] (Ouro);6780.00;1602.0;2883.60;2.35
+P0367;Ana Pereira Pereira;Pitangui;2026-06-09;3;4;1;0;1;1;padrao;ouro;6;4+;R07 R35 R26 R10 R28 R29;corrigir 3 de [R10, R28, R29, R17] (Ouro);7520.00;168.0;302.40;24.87
+P0368;Rodrigo Silva Soares;Florestal;2026-05-18;4;6;0;0;3;1;reprovado;padrao;2;2;R24 R22;corrigir 2 de [R24, R22, R23] (Infraestrutura);4860.00;677.0;812.40;5.98
+P0369;Luiz Oliveira Fernandes;Juatuba;2026-04-04;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;615.0;1107.00;0.31
+P0370;Lucas Souza Ferreira;Mateus Leme;2026-05-24;5;4;3;1;0;1;reprovado;padrao;2;2;R04 R06;corrigir 2 de [R04, R06, R07] (Bem-estar);1180.00;889.0;1066.80;1.11
+P0371;Maria Lopes Alves;Igarape;2026-03-14;7;4;1;0;3;3;reprovado;padrao;4;4+;R24 R25 R33 R30;corrigir 2 de [R24, R25, R26] (Infraestrutura) | corrigir 2 de [R33, R30, R35] (Qualidade do leite);5820.00;886.0;1063.20;5.47
+P0372;Sandra Souza Lima;Sao Joaquim de Bicas;2026-04-22;0;3;0;0;0;0;padrao;ouro;2;2;R08 R02;corrigir 2 de [R08, R02, R29] (Ouro);960.00;91.0;163.80;5.86
+P0373;Bruno Pereira Costa;Mateus Leme;2026-04-15;2;2;1;0;0;1;padrao;ouro;3;3;R07 R35 R08;corrigir 1 de [R08, R29] (Ouro);2590.00;102.0;183.60;14.11
+P0374;Luiz Ribeiro Lopes;Juatuba;2026-05-12;2;2;0;0;1;1;padrao;ouro;3;3;R33 R21 R28;corrigir 1 de [R28, R29] (Ouro);3770.00;467.0;840.60;4.48
+P0375;Gabriel Lima Lima;Pitangui;2026-03-28;1;5;0;0;0;1;padrao;ouro;5;4+;R31 R28 R29 R20 R18;corrigir 4 de [R28, R29, R20, R18, R19] (Ouro);7620.00;455.0;819.00;9.30
+P0376;Marlene Soares Barbosa;Igarape;2026-04-05;2;6;0;1;0;1;padrao;ouro;7;4+;R12 R30 R09 R28 R02 R29 R03;corrigir 5 de [R09, R28, R02, R29, R03, R27] (Ouro);4680.00;393.0;707.40;6.62
+P0377;Cleuza Soares Vieira;Igarape;2026-04-12;3;3;0;1;1;1;padrao;ouro;5;4+;R16 R33 R24 R28 R29;corrigir 2 de [R28, R29, R20] (Ouro);3770.00;267.0;480.60;7.84
+P0378;Ana Lima Martins;Itauna;2026-04-03;1;1;0;0;0;1;padrao;ouro;1;1;R34;;1120.00;826.0;1486.80;0.75
+P0379;Paulo Alves Silva;Pitangui;2026-03-30;4;4;1;1;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R35] (Qualidade do leite);820.00;313.0;375.60;2.18
+P0380;Luiz Oliveira Carvalho;Para de Minas;2026-03-20;1;1;0;0;1;0;padrao;ouro;1;1;R26;;3410.00;819.0;1474.20;2.31
+P0381;Marlene Pereira Oliveira;Itauna;2026-04-18;3;4;0;2;1;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R15] (Gestao);160.00;1083.0;1299.60;0.12
+P0382;Francisco Carvalho Fernandes;Pitangui;2026-05-22;9;4;3;1;2;3;reprovado;padrao;5;4+;R05 R06 R24 R30 R34;corrigir 2 de [R05, R06, R07] (Bem-estar) | corrigir 1 de [R24, R21] (Infraestrutura) | corrigir 2 de [R30, R34, R35] (Qualidade do leite);5080.00;576.0;691.20;7.35
+P0383;Carlos G. R.;Mateus Leme;2026-05-08;1;2;0;1;0;0;padrao;ouro;2;2;R14 R11;corrigir 1 de [R11, R20] (Ouro);770.00;923.0;1661.40;0.46
+P0384;Marcos Gomes Gomes;Itauna;2026-04-08;3;5;1;1;1;0;padrao;ouro;7;4+;R13 R06 R26 R09 R10 R28 R29;corrigir 4 de [R09, R10, R28, R29, R03] (Ouro);6390.00;1081.0;1945.80;3.28
+P0385;Pedro Fernandes Alves;Igarape;2026-03-12;4;3;0;1;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R34] (Qualidade do leite);520.00;731.0;877.20;0.59
+P0386;Joao Pereira Pereira;Esmeraldas;2026-05-22;2;0;1;1;0;0;padrao;ouro;2;2;R04 R15;;810.00;732.0;1317.60;0.61
+P0387;Marlene Oliveira Lima;Esmeraldas;2026-06-03;2;5;0;0;1;1;padrao;ouro;6;4+;R30 R25 R09 R28 R01 R29;corrigir 4 de [R09, R28, R01, R29, R27] (Ouro);5730.00;869.0;1564.20;3.66
+P0388;Eduardo F. S.;Igarape;2026-03-23;3;5;0;0;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R33] (Qualidade do leite);520.00;759.0;910.80;0.57
+P0389;Maria Santos Santos;Igarape;2026-04-14;6;2;0;2;3;1;reprovado;padrao;3;3;R12 R21 R22;corrigir 1 de [R12, R13] (Gestao) | corrigir 2 de [R21, R22, R26] (Infraestrutura);6000.00;1338.0;1605.60;3.74
+P0390;Luiz Silva Souza;Esmeraldas;2026-03-27;2;5;0;0;1;1;padrao;ouro;6;4+;R31 R22 R09 R01 R29 R17;corrigir 4 de [R09, R01, R29, R17, R18] (Ouro);8920.00;419.0;754.20;11.83
+P0391;Cleuza Ferreira Almeida;Mateus Leme;2026-05-06;0;6;0;0;0;0;padrao;ouro;5;4+;R10 R28 R01 R02 R29;corrigir 5 de [R10, R28, R01, R02, R29, R03] (Ouro);3070.00;1571.0;2827.80;1.09
+P0392;Ana Silva Silva;Pitangui;2026-04-17;0;0;0;0;0;0;ouro;;0;0;;;0.00;787.0;;
+P0393;Rodrigo S. C.;Florestal;2026-04-14;0;1;0;0;0;0;ouro;;0;0;;;0.00;121.0;;
+P0394;Paulo Oliveira Lima;Para de Minas;2026-03-19;5;4;1;2;0;2;reprovado;padrao;2;2;R16 R30;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R30, R31] (Qualidade do leite);1280.00;783.0;939.60;1.36
+P0395;Cleuza Silva Lopes;Betim;2026-04-25;1;1;0;1;0;0;padrao;ouro;1;1;R13;;250.00;486.0;874.80;0.29
+P0396;Marcelo Silva Fernandes;Betim;2026-04-25;6;6;2;2;0;2;reprovado;padrao;3;3;R04 R12 R30;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R12, R16] (Gestao) | corrigir 1 de [R30, R34] (Qualidade do leite);1660.00;541.0;649.20;2.56
+P0397;Paulo Vieira Santos;Igarape;2026-04-21;3;3;0;1;1;1;padrao;ouro;5;4+;R14 R35 R21 R28 R29;corrigir 2 de [R28, R29, R03] (Ouro);5530.00;986.0;1774.80;3.12
+P0398;Gabriel V. O.;Mateus Leme;2026-04-03;2;0;0;1;1;0;padrao;ouro;2;2;R15 R24;;1880.00;440.0;792.00;2.37
+P0399;Rafael Lopes Gomes;Pitangui;2026-03-27;2;1;0;0;1;1;padrao;ouro;2;2;R34 R25;;3550.00;384.0;691.20;5.14
+P0400;Rodrigo Carvalho Soares;Pitangui;2026-04-15;1;3;1;0;0;0;padrao;ouro;3;3;R05 R08 R29;corrigir 2 de [R08, R29, R20] (Ouro);1570.00;121.0;217.80;7.21
+P0401;Francisco Souza Barbosa;Betim;2026-05-01;2;2;0;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;128.0;153.60;15.82
+P0402;Bruno Souza Alves;Pitangui;2026-03-19;1;2;0;0;1;0;padrao;ouro;2;2;R21 R09;corrigir 1 de [R09, R29] (Ouro);2680.00;772.0;1389.60;1.93
+P0403;Jose P. S.;Itauna;2026-03-11;5;7;0;2;1;2;reprovado;padrao;2;2;R14 R32;corrigir 1 de [R14, R15] (Gestao) | corrigir 1 de [R32, R30] (Qualidade do leite);860.00;770.0;924.00;0.93
+P0404;Eduardo Martins Lopes;Sao Joaquim de Bicas;2026-03-18;2;4;0;0;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R22] (Infraestrutura);2430.00;366.0;439.20;5.53
+P0405;Vera Lopes Silva;Mateus Leme;2026-05-09;7;7;0;2;3;2;reprovado;padrao;4;4+;R14 R25 R22 R30;corrigir 1 de [R14, R15] (Gestao) | corrigir 2 de [R25, R22, R23] (Infraestrutura) | corrigir 1 de [R30, R35] (Qualidade do leite);7300.00;466.0;559.20;13.05
+P0406;Marcelo Carvalho Santos;Betim;2026-04-20;3;4;0;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R25] (Infraestrutura);1450.00;604.0;724.80;2.00
+P0407;Ana Rodrigues Barbosa;Mateus Leme;2026-04-02;2;0;0;0;1;1;padrao;ouro;2;2;R32 R21;;2950.00;853.0;1535.40;1.92
+P0408;Luiz Martins Ferreira;Pitangui;2026-03-23;8;6;1;1;2;4;reprovado;padrao;4;4+;R24 R32 R33 R30;corrigir 1 de [R24, R21] (Infraestrutura) | corrigir 3 de [R32, R33, R30, R34] (Qualidade do leite);3910.00;402.0;482.40;8.11
+P0409;Jose Soares Carvalho;Florestal;2026-05-11;3;2;1;0;1;1;padrao;ouro;4;4+;R05 R35 R24 R29;corrigir 1 de [R29, R27] (Ouro);4280.00;816.0;1468.80;2.91
+P0410;Daniel Soares Ribeiro;Sao Joaquim de Bicas;2026-03-28;3;2;1;1;1;0;padrao;ouro;4;4+;R15 R06 R24 R29;corrigir 1 de [R29, R03] (Ouro);3500.00;440.0;792.00;4.42
+P0411;Sandra Oliveira Lima;Igarape;2026-04-13;2;3;0;1;0;1;padrao;ouro;4;4+;R13 R33 R08 R11;corrigir 2 de [R08, R11, R29] (Ouro);1660.00;834.0;1501.20;1.11
+P0412;Marcos Lopes Pereira;Florestal;2026-05-21;4;6;0;2;0;2;reprovado;padrao;2;2;R16 R30;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R30, R31] (Qualidade do leite);1280.00;789.0;946.80;1.35
+P0413;Paulo Pereira Alves;Mateus Leme;2026-05-29;0;3;0;0;0;0;padrao;ouro;2;2;R09 R29;corrigir 2 de [R09, R29, R27] (Ouro);1070.00;1334.0;2401.20;0.45
+P0414;Marcos Almeida Fernandes;Juatuba;2026-04-02;2;4;0;1;1;0;padrao;ouro;5;4+;R12 R23 R08 R09 R02;corrigir 3 de [R08, R09, R02, R29] (Ouro);5760.00;626.0;1126.80;5.11
+P0415;Francisco Carvalho Pereira;Sao Joaquim de Bicas;2026-03-21;6;5;2;1;2;1;reprovado;padrao;2;2;R06 R25;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 1 de [R25, R23] (Infraestrutura);3230.00;707.0;848.40;3.81
+P0416;Luiz Oliveira Fernandes;Para de Minas;2026-05-16;4;5;0;2;1;1;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;265.0;318.00;0.50
+P0417;Bruno Almeida Oliveira;Betim;2026-05-30;8;7;1;2;3;2;reprovado;padrao;4;4+;R12 R22 R26 R30;corrigir 1 de [R12, R16] (Gestao) | corrigir 2 de [R22, R26, R23] (Infraestrutura) | corrigir 1 de [R30, R31] (Qualidade do leite);8100.00;514.0;616.80;13.13
+P0418;Jose Almeida Costa;Mateus Leme;2026-06-07;3;4;1;0;1;1;padrao;ouro;6;4+;R32 R05 R22 R01 R27 R20;corrigir 3 de [R01, R27, R20, R17] (Ouro);7980.00;496.0;892.80;8.94
+P0419;Antonio Oliveira Martins;Juatuba;2026-05-23;1;1;0;0;1;0;padrao;ouro;1;1;R25;;2430.00;413.0;743.40;3.27
+P0420;Gabriel Carvalho Lopes;Igarape;2026-04-26;0;6;0;0;0;0;padrao;ouro;5;4+;R28 R29 R27 R17 R18;corrigir 5 de [R28, R29, R27, R17, R18, R19] (Ouro);8600.00;694.0;1249.20;6.88
+P0421;Gabriel Lopes Silva;Mateus Leme;2026-05-24;0;2;0;0;0;0;padrao;ouro;1;1;R10;corrigir 1 de [R10, R02] (Ouro);340.00;370.0;666.00;0.51
+P0422;Carlos Ferreira Souza;Esmeraldas;2026-06-07;2;3;0;0;1;1;padrao;ouro;4;4+;R34 R25 R11 R01;corrigir 2 de [R11, R01, R29] (Ouro);4570.00;641.0;1153.80;3.96
+P0423;Marlene Souza Gomes;Florestal;2026-05-19;2;0;0;1;1;0;padrao;ouro;2;2;R15 R24;;1880.00;666.0;1198.80;1.57
+P0424;Felipe Pereira Ribeiro;Mateus Leme;2026-06-02;3;3;0;1;1;1;padrao;ouro;5;4+;R16 R30 R21 R28 R29;corrigir 2 de [R28, R29, R03] (Ouro);5050.00;869.0;1564.20;3.23
+P0425;Daniel Pereira Silva;Florestal;2026-05-23;5;5;0;1;2;2;reprovado;padrao;2;2;R25 R30;corrigir 1 de [R25, R23] (Infraestrutura) | corrigir 1 de [R30, R35] (Qualidade do leite);3550.00;1055.0;1266.00;2.80
+P0426;Vera Santos Costa;Igarape;2026-05-28;2;0;1;0;0;1;padrao;ouro;2;2;R04 R33;;1200.00;601.0;1081.80;1.11
+P0427;Ana Alves Vieira;Juatuba;2026-04-08;3;5;0;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R22] (Infraestrutura);1450.00;156.0;187.20;7.75
+P0428;Marcos Barbosa Oliveira;Mateus Leme;2026-04-18;0;3;0;0;0;0;padrao;ouro;2;2;R08 R29;corrigir 2 de [R08, R29, R03] (Ouro);980.00;695.0;1251.00;0.78
+P0429;Marcelo Vieira Martins;Juatuba;2026-05-16;4;4;2;1;1;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;102.0;122.40;3.10
+P0430;Eduardo Soares Silva;Betim;2026-05-04;2;6;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;83.0;99.60;3.82
+P0431;Carlos Almeida Martins;Para de Minas;2026-05-27;3;5;0;1;1;1;padrao;ouro;7;4+;R16 R30 R23 R28 R01 R29 R18;corrigir 4 de [R28, R01, R29, R18, R19] (Ouro);11010.00;601.0;1081.80;10.18
+P0432;Marcelo Ribeiro Vieira;Mateus Leme;2026-04-23;4;4;0;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;455.0;546.00;1.50
+P0433;Eduardo Barbosa Oliveira;Pitangui;2026-05-01;3;4;1;1;1;0;padrao;ouro;6;4+;R15 R05 R21 R08 R28 R29;corrigir 3 de [R08, R28, R29, R19] (Ouro);4950.00;643.0;1157.40;4.28
+P0434;Sandra Fernandes Vieira;Para de Minas;2026-04-28;5;1;1;1;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R33] (Qualidade do leite);520.00;603.0;723.60;0.72
+P0435;Marcos Alves Silva;Esmeraldas;2026-04-20;4;7;1;1;1;1;padrao;ouro;10;4+;R14 R05 R31 R22 R09 R11 R28 R02 R29 R27;corrigir 6 de [R09, R11, R28, R02, R29, R27, R20] (Ouro);10000.00;167.0;300.60;33.27
+P0436;Eduardo Costa Vieira;Pitangui;2026-05-17;5;5;0;2;2;1;reprovado;padrao;2;2;R12 R21;corrigir 1 de [R12, R15] (Gestao) | corrigir 1 de [R21, R22] (Infraestrutura);2590.00;295.0;354.00;7.32
+P0437;Cleuza Santos Costa;Igarape;2026-04-15;3;4;0;1;1;1;padrao;ouro;6;4+;R15 R31 R24 R09 R11 R29;corrigir 3 de [R09, R11, R29, R17] (Ouro);4800.00;770.0;1386.00;3.46
+P0438;Paulo Barbosa Rodrigues;Para de Minas;2026-06-05;3;2;1;1;1;0;padrao;ouro;4;4+;R13 R06 R24 R29;corrigir 1 de [R29, R03] (Ouro);3320.00;897.0;1614.60;2.06
+P0439;Maria Fernandes Ribeiro;Para de Minas;2026-05-24;1;0;0;0;0;1;padrao;ouro;1;1;R35;;1420.00;678.0;1220.40;1.16
+P0440;Marlene Soares Oliveira;Pitangui;2026-06-04;3;3;0;1;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R30] (Qualidade do leite);520.00;1619.0;1942.80;0.27
+P0441;Marcos Santos Alves;Florestal;2026-04-17;0;0;0;0;0;0;ouro;;0;0;;;0.00;192.0;;
+P0442;Marcos F. A.;Esmeraldas;2026-04-20;0;3;0;0;0;0;padrao;ouro;2;2;R02 R29;corrigir 2 de [R02, R29, R18] (Ouro);1620.00;740.0;1332.00;1.22
+P0443;Rodrigo Costa Vieira;Betim;2026-04-19;6;7;2;1;1;2;reprovado;padrao;2;2;R05 R30;corrigir 1 de [R05, R06] (Bem-estar) | corrigir 1 de [R30, R34] (Qualidade do leite);1710.00;339.0;406.80;4.20
+P0444;Luiz Oliveira Silva;Juatuba;2026-06-08;1;1;1;0;0;0;padrao;ouro;1;1;R04;;380.00;80.0;144.00;2.64
+P0445;Rafael Lopes Almeida;Itauna;2026-05-21;1;1;0;0;0;1;padrao;ouro;1;1;R34;;1120.00;123.0;221.40;5.06
+P0446;Sandra Lima Martins;Betim;2026-04-26;4;4;1;1;1;1;padrao;ouro;7;4+;R12 R05 R31 R26 R29 R20 R18;corrigir 3 de [R29, R20, R18, R19] (Ouro);11260.00;1155.0;2079.00;5.42
+P0447;Cleuza Silva Alves;Para de Minas;2026-04-16;1;4;0;0;0;1;padrao;ouro;4;4+;R32 R28 R29 R17;corrigir 3 de [R28, R29, R17, R19] (Ouro);4290.00;1175.0;2115.00;2.03
+P0448;Gabriel Lopes Vieira;Sao Joaquim de Bicas;2026-05-21;7;5;0;1;2;4;reprovado;padrao;4;4+;R24 R32 R33 R34;corrigir 1 de [R24, R26] (Infraestrutura) | corrigir 3 de [R32, R33, R34, R31] (Qualidade do leite);3910.00;953.0;1143.60;3.42
+P0449;Antonio Santos Vieira;Pitangui;2026-05-13;3;2;0;3;0;0;reprovado;padrao;2;2;R16 R13;corrigir 2 de [R16, R13, R15] (Gestao);410.00;1343.0;1611.60;0.25
+P0450;Daniel Silva Silva;Igarape;2026-03-29;7;6;3;1;1;2;reprovado;padrao;3;3;R05 R06 R32;corrigir 2 de [R05, R06, R07] (Bem-estar) | corrigir 1 de [R32, R34] (Qualidade do leite);1910.00;899.0;1078.80;1.77
+P0451;Eduardo Alves Vieira;Juatuba;2026-04-18;3;6;0;1;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;154.0;184.80;4.44
+P0452;Paulo Silva Pereira;Sao Joaquim de Bicas;2026-03-12;0;2;0;0;0;0;padrao;ouro;1;1;R10;corrigir 1 de [R10, R29] (Ouro);340.00;584.0;1051.20;0.32
+P0453;Eduardo Oliveira Fernandes;Sao Joaquim de Bicas;2026-04-12;1;2;1;0;0;0;padrao;ouro;2;2;R04 R08;corrigir 1 de [R08, R29] (Ouro);540.00;547.0;984.60;0.55
+P0454;Marcelo Martins Souza;Mateus Leme;2026-05-09;3;3;0;2;1;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R13] (Gestao);160.00;1219.0;1462.80;0.11
+P0455;Carlos C. A.;Igarape;2026-03-22;3;5;1;0;1;1;padrao;ouro;7;4+;R32 R07 R25 R08 R28 R01 R29;corrigir 4 de [R08, R28, R01, R29, R27] (Ouro);6050.00;722.0;1299.60;4.66
+P0456;Luiz Pereira Alves;Betim;2026-05-26;3;1;0;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;558.0;669.60;3.63
+P0457;Cleuza Vieira Barbosa;Betim;2026-06-03;4;6;0;2;2;0;reprovado;padrao;2;2;R13 R21;corrigir 1 de [R13, R14] (Gestao) | corrigir 1 de [R21, R26] (Infraestrutura);2680.00;364.0;436.80;6.14
+P0458;Marlene Ribeiro Lima;Sao Joaquim de Bicas;2026-05-01;2;1;1;0;1;0;padrao;ouro;2;2;R07 R26;;4420.00;800.0;1440.00;3.07
+P0459;Sandra Vieira Almeida;Sao Joaquim de Bicas;2026-03-23;3;5;1;2;0;0;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;913.0;1095.60;0.23
+P0460;Jose Lopes Costa;Mateus Leme;2026-05-11;5;5;0;1;2;2;reprovado;padrao;2;2;R24 R34;corrigir 1 de [R24, R26] (Infraestrutura) | corrigir 1 de [R34, R35] (Qualidade do leite);2570.00;205.0;246.00;10.45
+P0461;Gabriel Fernandes Soares;Mateus Leme;2026-05-25;5;4;2;1;1;1;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R05] (Bem-estar);380.00;603.0;723.60;0.53
+P0462;Jose Martins Fernandes;Betim;2026-04-02;1;3;0;0;1;0;padrao;ouro;3;3;R22 R03 R17;corrigir 2 de [R03, R17, R18] (Ouro);6850.00;791.0;1423.80;4.81
+P0463;Bruno Alves Souza;Florestal;2026-06-07;3;0;0;1;1;1;padrao;ouro;3;3;R16 R31 R23;;5970.00;371.0;667.80;8.94
+P0464;Luiz Soares Gomes;Sao Joaquim de Bicas;2026-03-16;3;3;0;1;0;2;reprovado;padrao;1;1;R31;corrigir 1 de [R31, R35] (Qualidade do leite);1420.00;542.0;650.40;2.18
+P0465;Daniel Alves Carvalho;Pitangui;2026-04-12;3;3;1;1;0;1;padrao;ouro;5;4+;R16 R04 R34 R09 R28;corrigir 2 de [R09, R28, R29] (Ouro);2430.00;461.0;829.80;2.93
+P0466;Joao Gomes Ferreira;Mateus Leme;2026-05-21;0;0;0;0;0;0;ouro;;0;0;;;0.00;888.0;;
+P0467;Bruno Vieira Lima;Itauna;2026-05-24;3;4;0;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R25] (Infraestrutura);1450.00;725.0;870.00;1.67
+P0468;Marcelo Soares Alves;Pitangui;2026-05-22;2;5;1;0;0;1;padrao;ouro;6;4+;R04 R30 R08 R09 R28 R29;corrigir 4 de [R08, R09, R28, R29, R27] (Ouro);3250.00;761.0;1369.80;2.37
+P0469;Francisco Costa Carvalho;Juatuba;2026-05-30;3;0;0;3;0;0;reprovado;padrao;2;2;R12 R13;corrigir 2 de [R12, R13, R14] (Gestao);410.00;762.0;914.40;0.45
+P0470;Lucas Fernandes Silva;Sao Joaquim de Bicas;2026-04-02;2;3;0;1;1;0;padrao;ouro;4;4+;R16 R23 R09 R29;corrigir 2 de [R09, R29, R17] (Ouro);5620.00;861.0;1549.80;3.63
+P0471;Felipe Gomes Lopes;Esmeraldas;2026-05-01;6;9;0;2;1;3;reprovado;padrao;3;3;R13 R33 R34;corrigir 1 de [R13, R14] (Gestao) | corrigir 2 de [R33, R34, R31] (Qualidade do leite);2190.00;537.0;644.40;3.40
+P0472;Vera Silva Ferreira;Mateus Leme;2026-04-26;4;3;0;1;1;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;173.0;207.60;3.95
+P0473;Maria Pereira Fernandes;Igarape;2026-03-14;2;5;1;0;0;1;padrao;ouro;6;4+;R04 R34 R10 R28 R29 R20;corrigir 4 de [R10, R28, R29, R20, R19] (Ouro);4630.00;574.0;1033.20;4.48
+P0474;Paulo Santos Pereira;Florestal;2026-06-09;5;5;0;1;2;2;reprovado;padrao;2;2;R21 R33;corrigir 1 de [R21, R26] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);3250.00;265.0;318.00;10.22
+P0475;Vera Ribeiro Soares;Florestal;2026-05-11;7;3;1;1;3;2;reprovado;padrao;3;3;R24 R21 R32;corrigir 2 de [R24, R21, R25] (Infraestrutura) | corrigir 1 de [R32, R35] (Qualidade do leite);4400.00;323.0;387.60;11.35
+P0476;Francisco Gomes Ferreira;Igarape;2026-04-24;6;4;0;2;1;3;reprovado;padrao;3;3;R12 R32 R33;corrigir 1 de [R12, R15] (Gestao) | corrigir 2 de [R32, R33, R34] (Qualidade do leite);1500.00;770.0;924.00;1.62
+P0477;Ana Martins Fernandes;Para de Minas;2026-06-03;2;5;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;893.0;1071.60;0.15
+P0478;Antonio Silva Carvalho;Betim;2026-04-17;4;4;1;0;1;2;reprovado;padrao;1;1;R31;corrigir 1 de [R31, R35] (Qualidade do leite);1420.00;373.0;447.60;3.17
+P0479;Marlene Carvalho Fernandes;Esmeraldas;2026-05-18;2;2;0;1;0;1;padrao;ouro;3;3;R16 R34 R01;corrigir 1 de [R01, R20] (Ouro);1870.00;116.0;208.80;8.96
+P0480;Eduardo Ribeiro Rodrigues;Para de Minas;2026-05-24;5;6;1;1;0;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R31] (Qualidade do leite);1940.00;225.0;270.00;7.19
+P0481;Joao Gomes Souza;Florestal;2026-05-13;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;566.0;1018.80;0.33
+P0482;Maria Carvalho Rodrigues;Igarape;2026-03-13;7;8;1;0;3;3;reprovado;padrao;4;4+;R25 R22 R33 R30;corrigir 2 de [R25, R22, R23] (Infraestrutura) | corrigir 2 de [R33, R30, R34] (Qualidade do leite);7780.00;350.0;420.00;18.52
+P0483;Marcos Carvalho Carvalho;Mateus Leme;2026-05-03;6;5;0;1;2;3;reprovado;padrao;3;3;R25 R32 R33;corrigir 1 de [R25, R22] (Infraestrutura) | corrigir 2 de [R32, R33, R35] (Qualidade do leite);3770.00;588.0;705.60;5.34
+P0484;Felipe C. V.;Sao Joaquim de Bicas;2026-04-24;0;1;0;0;0;0;ouro;;0;0;;;0.00;538.0;;
+P0485;Jose Lopes Vieira;Esmeraldas;2026-03-26;1;4;0;1;0;0;padrao;ouro;4;4+;R13 R11 R28 R02;corrigir 3 de [R11, R28, R02, R29] (Ouro);2000.00;69.0;124.20;16.10
+P0486;Cleuza Costa Lima;Esmeraldas;2026-03-20;1;5;0;1;0;0;padrao;ouro;5;4+;R14 R09 R28 R02 R29;corrigir 4 de [R09, R28, R02, R29, R18] (Ouro);2730.00;986.0;1774.80;1.54
+P0487;Cleuza Barbosa Santos;Igarape;2026-03-15;4;6;1;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R23] (Infraestrutura);1450.00;1018.0;1221.60;1.19
+P0488;Ana Souza Ferreira;Betim;2026-03-29;0;3;0;0;0;0;padrao;ouro;2;2;R09 R29;corrigir 2 de [R09, R29, R27] (Ouro);1070.00;502.0;903.60;1.18
+P0489;Ana Pereira Oliveira;Esmeraldas;2026-04-06;1;1;0;0;0;1;padrao;ouro;1;1;R33;;820.00;840.0;1512.00;0.54
+P0490;Gabriel Souza Oliveira;Juatuba;2026-05-03;3;1;0;1;1;1;padrao;ouro;3;3;R13 R34 R26;;4780.00;521.0;937.80;5.10
+P0491;Luiz Lopes Soares;Juatuba;2026-05-01;4;3;0;1;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R31] (Qualidade do leite);520.00;989.0;1186.80;0.44
+P0492;Marcos Gomes Souza;Sao Joaquim de Bicas;2026-06-08;2;0;1;1;0;0;padrao;ouro;2;2;R04 R15;;810.00;685.0;1233.00;0.66
+P0493;Francisco Vieira Ferreira;Igarape;2026-04-12;4;3;0;1;1;2;reprovado;padrao;1;1;R34;corrigir 1 de [R34, R35] (Qualidade do leite);1120.00;297.0;356.40;3.14
+P0494;Antonio Oliveira Soares;Betim;2026-03-22;3;5;0;0;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R31] (Qualidade do leite);1120.00;571.0;685.20;1.63
+P0495;Marlene Alves Martins;Igarape;2026-06-03;2;4;0;0;1;1;padrao;ouro;5;4+;R35 R26 R28 R02 R29;corrigir 3 de [R28, R02, R29, R03] (Ouro);6970.00;421.0;757.80;9.20
+P0496;Luiz Soares Rodrigues;Sao Joaquim de Bicas;2026-04-01;1;1;1;0;0;0;padrao;ouro;1;1;R06;;800.00;1005.0;1809.00;0.44
+P0497;Bruno Almeida Ferreira;Itauna;2026-04-09;3;2;0;1;1;1;padrao;ouro;4;4+;R16 R31 R24 R29;corrigir 1 de [R29, R20] (Ouro);3850.00;780.0;1404.00;2.74
+P0498;Sandra Costa Fernandes;Igarape;2026-04-02;3;6;1;0;1;1;padrao;ouro;8;4+;R06 R30 R26 R11 R28 R29 R03 R27;corrigir 5 de [R11, R28, R29, R03, R27, R17] (Ouro);9530.00;444.0;799.20;11.92
+P0499;Luiz Barbosa Soares;Florestal;2026-03-17;3;4;0;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;1103.0;1323.60;1.84
+P0500;Carlos Souza Gomes;Itauna;2026-05-24;5;6;1;0;2;2;reprovado;padrao;2;2;R24 R33;corrigir 1 de [R24, R26] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);2270.00;131.0;157.20;14.44
+P0501;Paulo Oliveira Almeida;Sao Joaquim de Bicas;2026-03-28;5;4;0;1;0;4;reprovado;padrao;3;3;R32 R30 R34;corrigir 3 de [R32, R30, R34, R35] (Qualidade do leite);2760.00;791.0;949.20;2.91
+P0502;Eduardo Oliveira Silva;Esmeraldas;2026-04-30;1;0;0;0;1;0;padrao;ouro;1;1;R24;;1450.00;311.0;559.80;2.59
+P0503;Gabriel Costa Oliveira;Itauna;2026-05-06;3;3;0;2;0;1;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R13] (Gestao);160.00;896.0;1075.20;0.15
+P0504;Sandra Barbosa Lopes;Mateus Leme;2026-04-13;4;4;0;1;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R34] (Qualidade do leite);1120.00;1200.0;1440.00;0.78
+P0505;Ana Alves Almeida;Esmeraldas;2026-05-05;4;1;1;2;0;1;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;320.0;384.00;0.65
+P0506;Maria Soares Alves;Betim;2026-04-29;3;4;0;1;1;1;padrao;ouro;6;4+;R15 R31 R21 R28 R29 R03;corrigir 3 de [R28, R29, R03, R18] (Ouro);6630.00;421.0;757.80;8.75
+P0507;Maria Carvalho Pereira;Para de Minas;2026-03-15;6;5;2;0;1;3;reprovado;padrao;3;3;R06 R33 R30;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 2 de [R33, R30, R35] (Qualidade do leite);2740.00;458.0;549.60;4.99
+P0508;Joao Silva Pereira;Itauna;2026-05-07;6;8;1;0;3;2;reprovado;padrao;3;3;R24 R21 R33;corrigir 2 de [R24, R21, R26] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);4700.00;164.0;196.80;23.88
+P0509;Marcelo Ferreira Lopes;Pitangui;2026-04-18;3;7;1;0;1;1;padrao;ouro;9;4+;R32 R07 R25 R28 R02 R29 R20 R17 R18;corrigir 6 de [R28, R02, R29, R20, R17, R18, R19] (Ouro);13390.00;843.0;1517.40;8.82
+P0510;Cleuza Martins Costa;Betim;2026-04-30;4;1;1;0;3;0;reprovado;padrao;2;2;R25 R26;corrigir 2 de [R25, R26, R23] (Infraestrutura);5840.00;343.0;411.60;14.19
+P0511;Carlos Alves Barbosa;Pitangui;2026-04-08;1;0;0;0;1;0;padrao;ouro;1;1;R23;;4390.00;70.0;126.00;34.84
+P0512;Gabriel Ribeiro Fernandes;Igarape;2026-04-19;2;5;1;0;1;0;padrao;ouro;6;4+;R06 R22 R29 R03 R20 R17;corrigir 4 de [R29, R03, R20, R17, R19] (Ouro);9920.00;886.0;1594.80;6.22
+P0513;Maria Vieira Barbosa;Florestal;2026-04-03;6;3;2;2;1;1;reprovado;padrao;2;2;R04 R13;corrigir 1 de [R04, R06] (Bem-estar) | corrigir 1 de [R13, R14] (Gestao);630.00;879.0;1054.80;0.60
+P0514;Joao Pereira Barbosa;Florestal;2026-05-30;2;2;0;0;1;1;padrao;ouro;3;3;R33 R21 R10;corrigir 1 de [R10, R29] (Ouro);3590.00;1036.0;1864.80;1.93
+P0515;Francisco Silva Alves;Esmeraldas;2026-03-12;8;5;2;3;1;2;reprovado;padrao;4;4+;R06 R16 R13 R32;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 2 de [R16, R13, R14] (Gestao) | corrigir 1 de [R32, R35] (Qualidade do leite);1730.00;1037.0;1244.40;1.39
+P0516;Bruno C. B.;Juatuba;2026-04-27;1;2;0;0;1;0;padrao;ouro;2;2;R24 R29;corrigir 1 de [R29, R27] (Ouro);2270.00;524.0;943.20;2.41
+P0517;Felipe Almeida Souza;Betim;2026-03-25;4;3;1;1;1;1;padrao;ouro;6;4+;R14 R07 R35 R23 R11 R28;corrigir 2 de [R11, R28, R29] (Ouro);8110.00;804.0;1447.20;5.60
+P0518;Pedro Silva Almeida;Betim;2026-04-07;2;3;1;0;1;0;padrao;ouro;4;4+;R06 R23 R11 R28;corrigir 2 de [R11, R28, R29] (Ouro);6140.00;766.0;1378.80;4.45
+P0519;Sandra Martins Almeida;Mateus Leme;2026-05-08;6;6;1;1;2;2;reprovado;padrao;2;2;R24 R33;corrigir 1 de [R24, R22] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);2270.00;346.0;415.20;5.47
+P0520;Maria Vieira Ferreira;Para de Minas;2026-04-26;1;4;0;0;1;0;padrao;ouro;4;4+;R24 R10 R02 R29;corrigir 3 de [R10, R02, R29, R17] (Ouro);3410.00;815.0;1467.00;2.32
+P0521;Vera Oliveira Lopes;Mateus Leme;2026-05-26;4;3;2;1;1;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R05] (Bem-estar);380.00;65.0;78.00;4.87
+P0522;Gabriel Gomes Lopes;Igarape;2026-03-21;0;1;0;0;0;0;ouro;;0;0;;;0.00;1198.0;;
+P0523;Paulo Soares Souza;Itauna;2026-03-14;3;2;0;0;1;2;reprovado;padrao;1;1;R31;corrigir 1 de [R31, R35] (Qualidade do leite);1420.00;605.0;726.00;1.96
+P0524;Carlos Vieira Barbosa;Sao Joaquim de Bicas;2026-04-01;6;6;0;2;2;2;reprovado;padrao;3;3;R14 R21 R30;corrigir 1 de [R14, R15] (Gestao) | corrigir 1 de [R21, R23] (Infraestrutura) | corrigir 1 de [R30, R35] (Qualidade do leite);3890.00;536.0;643.20;6.05
+P0525;Rafael Gomes Costa;Sao Joaquim de Bicas;2026-04-15;1;5;1;0;0;0;padrao;ouro;5;4+;R07 R08 R28 R01 R02;corrigir 4 de [R08, R28, R01, R02, R29] (Ouro);3080.00;739.0;1330.20;2.32
+P0526;Marcelo Alves Pereira;Sao Joaquim de Bicas;2026-04-15;3;4;1;0;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R22] (Infraestrutura);1450.00;707.0;848.40;1.71
+P0527;Maria Barbosa Costa;Para de Minas;2026-04-17;1;4;0;0;1;0;padrao;ouro;4;4+;R25 R09 R28 R29;corrigir 3 de [R09, R28, R29, R27] (Ouro);4020.00;266.0;478.80;8.40
+P0528;Paulo Oliveira Silva;Sao Joaquim de Bicas;2026-05-19;2;2;0;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;676.0;811.20;3.00
+P0529;Francisco Silva Lopes;Betim;2026-05-21;7;3;2;1;3;1;reprovado;padrao;3;3;R05 R25 R26;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 2 de [R25, R26, R23] (Infraestrutura);6430.00;573.0;687.60;9.35
+P0530;Paulo Fernandes Lima;Para de Minas;2026-04-20;1;2;0;1;0;0;padrao;ouro;2;2;R13 R03;corrigir 1 de [R03, R19] (Ouro);1260.00;884.0;1591.20;0.79
+P0531;Eduardo Lima Lopes;Pitangui;2026-05-12;2;4;0;0;2;0;reprovado;padrao;1;1;R22;corrigir 1 de [R22, R26] (Infraestrutura);3410.00;555.0;666.00;5.12
+P0532;Antonio Fernandes Oliveira;Sao Joaquim de Bicas;2026-05-13;4;8;0;2;1;1;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R14] (Gestao);250.00;373.0;447.60;0.56
+P0533;Maria Barbosa Almeida;Betim;2026-03-14;1;3;0;0;1;0;padrao;ouro;3;3;R22 R28 R29;corrigir 2 de [R28, R29, R17] (Ouro);4750.00;255.0;459.00;10.35
+P0534;Maria Soares Soares;Sao Joaquim de Bicas;2026-04-01;2;6;0;1;0;1;padrao;ouro;7;4+;R16 R34 R11 R28 R29 R03 R18;corrigir 5 de [R11, R28, R29, R03, R18, R19] (Ouro);7470.00;560.0;1008.00;7.41
+P0535;Francisco Ferreira Rodrigues;Florestal;2026-04-27;0;3;0;0;0;0;padrao;ouro;2;2;R10 R02;corrigir 2 de [R10, R02, R27] (Ouro);1140.00;690.0;1242.00;0.92
+P0536;Marcos Souza Lopes;Juatuba;2026-05-06;3;1;1;0;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R26] (Infraestrutura);2430.00;529.0;634.80;3.83
+P0537;Paulo Pereira Costa;Igarape;2026-03-30;2;5;0;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R22] (Infraestrutura);2430.00;328.0;393.60;6.17
+P0538;Marcelo Almeida Barbosa;Juatuba;2026-06-06;4;2;1;0;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;638.0;765.60;3.17
+P0539;Rodrigo Ferreira Rodrigues;Juatuba;2026-03-25;3;3;0;1;2;0;reprovado;padrao;1;1;R22;corrigir 1 de [R22, R26] (Infraestrutura);3410.00;735.0;882.00;3.87
+P0540;Marlene Costa Santos;Sao Joaquim de Bicas;2026-05-27;0;2;0;0;0;0;padrao;ouro;1;1;R02;corrigir 1 de [R02, R29] (Ouro);800.00;1030.0;1854.00;0.43
+P0541;Lucas Silva Carvalho;Florestal;2026-03-28;5;5;2;1;0;2;reprovado;padrao;2;2;R05 R30;corrigir 1 de [R05, R06] (Bem-estar) | corrigir 1 de [R30, R35] (Qualidade do leite);1710.00;870.0;1044.00;1.64
+P0542;Jose Barbosa Barbosa;Florestal;2026-03-28;2;5;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;141.0;169.20;4.85
+P0543;Rodrigo Costa Pereira;Igarape;2026-05-13;3;4;0;1;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R25] (Infraestrutura);1450.00;1471.0;1765.20;0.82
+P0544;Rafael Vieira Lopes;Pitangui;2026-05-22;2;1;0;1;0;1;padrao;ouro;2;2;R16 R31;;1580.00;739.0;1330.20;1.19
+P0545;Gabriel Rodrigues Vieira;Esmeraldas;2026-04-18;2;3;1;0;0;1;padrao;ouro;4;4+;R05 R35 R09 R29;corrigir 2 de [R09, R29, R17] (Ouro);3080.00;825.0;1485.00;2.07
+P0546;Felipe Soares Martins;Betim;2026-03-28;2;8;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;705.0;846.00;0.19
+P0547;Eduardo Fernandes Alves;Itauna;2026-06-07;2;6;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;1345.0;1614.00;0.24
+P0548;Carlos Pereira Lopes;Mateus Leme;2026-03-23;6;7;0;1;3;2;reprovado;padrao;3;3;R21 R22 R30;corrigir 2 de [R21, R22, R26] (Infraestrutura) | corrigir 1 de [R30, R34] (Qualidade do leite);6960.00;162.0;194.40;35.80
+P0549;Gabriel Souza Costa;Para de Minas;2026-04-11;1;5;0;1;0;0;padrao;ouro;5;4+;R14 R09 R28 R02 R29;corrigir 4 de [R09, R28, R02, R29, R18] (Ouro);2730.00;1024.0;1843.20;1.48
+P0550;Luiz Ribeiro Souza;Betim;2026-04-10;0;0;0;0;0;0;ouro;;0;0;;;0.00;194.0;;
+P0551;Luiz Souza Ribeiro;Pitangui;2026-05-15;2;5;0;0;1;1;padrao;ouro;6;4+;R35 R24 R08 R29 R03 R27;corrigir 4 de [R08, R29, R03, R27, R17] (Ouro);6280.00;258.0;464.40;13.52
+P0552;Paulo Oliveira Oliveira;Pitangui;2026-03-13;0;0;0;0;0;0;ouro;;0;0;;;0.00;492.0;;
+P0553;Bruno Pereira Carvalho;Betim;2026-05-12;0;2;0;0;0;0;padrao;ouro;1;1;R11;corrigir 1 de [R11, R17] (Ouro);430.00;97.0;174.60;2.46
+P0554;Ana Silva Silva;Juatuba;2026-03-27;3;1;0;1;1;1;padrao;ouro;3;3;R16 R34 R21;;3710.00;161.0;289.80;12.80
+P0555;Sandra Ferreira Ribeiro;Esmeraldas;2026-04-25;3;5;1;1;0;1;padrao;ouro;7;4+;R13 R04 R32 R09 R11 R28 R29;corrigir 4 de [R09, R11, R28, R29, R20] (Ouro);3170.00;667.0;1200.60;2.64
+P0556;Cleuza Rodrigues Ribeiro;Juatuba;2026-06-09;2;3;0;0;1;1;padrao;ouro;4;4+;R32 R21 R28 R29;corrigir 2 de [R28, R29, R18] (Ouro);4290.00;823.0;1481.40;2.90
+P0557;Eduardo Almeida Oliveira;Juatuba;2026-05-16;1;2;0;1;0;0;padrao;ouro;2;2;R15 R08;corrigir 1 de [R08, R10] (Ouro);590.00;661.0;1189.80;0.50
+P0558;Rodrigo Barbosa Oliveira;Sao Joaquim de Bicas;2026-03-11;1;3;1;0;0;0;padrao;ouro;3;3;R04 R28 R29;corrigir 2 de [R28, R29, R18] (Ouro);1720.00;805.0;1449.00;1.19
+P0559;Paulo S. S.;Para de Minas;2026-03-21;4;5;1;2;0;1;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R14] (Gestao);160.00;240.0;288.00;0.56
+P0560;Joao Fernandes Barbosa;Esmeraldas;2026-04-15;0;0;0;0;0;0;ouro;;0;0;;;0.00;642.0;;
+P0561;Maria Vieira Ribeiro;Mateus Leme;2026-05-27;3;2;1;1;1;0;padrao;ouro;4;4+;R15 R07 R24 R29;corrigir 1 de [R29, R17] (Ouro);3710.00;665.0;1197.00;3.10
+P0562;Vera S. P.;Juatuba;2026-03-31;1;3;0;0;1;0;padrao;ouro;3;3;R26 R11 R29;corrigir 2 de [R11, R29, R17] (Ouro);4660.00;495.0;891.00;5.23
+P0563;Vera Rodrigues Carvalho;Mateus Leme;2026-04-15;2;2;1;0;0;1;padrao;ouro;3;3;R07 R31 R29;corrigir 1 de [R29, R19] (Ouro);3250.00;451.0;811.80;4.00
+P0564;Lucas Costa Barbosa;Igarape;2026-06-08;0;4;0;0;0;0;padrao;ouro;3;3;R28 R01 R29;corrigir 3 de [R28, R01, R29, R20] (Ouro);1930.00;750.0;1350.00;1.43
+P0565;Ana Souza Fernandes;Pitangui;2026-05-24;0;3;0;0;0;0;padrao;ouro;2;2;R28 R29;corrigir 2 de [R28, R29, R03] (Ouro);1340.00;676.0;1216.80;1.10
+P0566;Cleuza Costa Lopes;Sao Joaquim de Bicas;2026-03-18;2;4;0;0;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R34] (Qualidade do leite);520.00;141.0;169.20;3.07
+P0567;Marcelo Martins Barbosa;Betim;2026-06-03;2;3;0;1;0;1;padrao;ouro;4;4+;R16 R32 R28 R29;corrigir 2 de [R28, R29, R03] (Ouro);2020.00;287.0;516.60;3.91
+P0568;Rodrigo Ferreira Carvalho;Sao Joaquim de Bicas;2026-05-29;1;0;0;0;0;1;padrao;ouro;1;1;R34;;1120.00;405.0;729.00;1.54
+P0569;Sandra Vieira Costa;Itauna;2026-03-28;1;0;0;0;0;1;padrao;ouro;1;1;R35;;1420.00;640.0;1152.00;1.23
+P0570;Marlene Pereira Ferreira;Betim;2026-05-02;3;7;0;3;0;0;reprovado;padrao;2;2;R16 R13;corrigir 2 de [R16, R13, R15] (Gestao);410.00;382.0;458.40;0.89
+P0571;Rodrigo Ribeiro Soares;Igarape;2026-05-28;2;6;1;0;1;0;padrao;ouro;7;4+;R05 R21 R10 R28 R29 R03 R20;corrigir 5 de [R10, R28, R29, R03, R20, R19] (Ouro);7160.00;616.0;1108.80;6.46
+P0572;Ana Ferreira Santos;Mateus Leme;2026-05-16;0;1;0;0;0;0;ouro;;0;0;;;0.00;341.0;;
+P0573;Vera Alves Martins;Igarape;2026-04-14;2;0;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R05] (Bem-estar);380.00;622.0;746.40;0.51
+P0574;Luiz Ribeiro Pereira;Juatuba;2026-05-15;3;7;1;1;1;0;padrao;ouro;9;4+;R13 R06 R22 R09 R10 R28 R29 R03 R20;corrigir 6 de [R09, R10, R28, R29, R03, R20, R17] (Ouro);8850.00;683.0;1229.40;7.20
+P0575;Bruno Soares Oliveira;Itauna;2026-06-09;5;3;2;1;1;1;reprovado;padrao;1;1;R05;corrigir 1 de [R05, R07] (Bem-estar);590.00;654.0;784.80;0.75
+P0576;Joao Barbosa Fernandes;Betim;2026-04-15;5;8;1;2;1;1;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;391.0;469.20;0.53
+P0577;Eduardo Rodrigues Soares;Para de Minas;2026-04-07;1;3;0;0;0;1;padrao;ouro;3;3;R34 R02 R29;corrigir 2 de [R02, R29, R27] (Ouro);2740.00;408.0;734.40;3.73
+P0578;Rafael Alves Ribeiro;Pitangui;2026-05-25;2;1;1;1;0;0;padrao;ouro;2;2;R12 R06;;960.00;639.0;1150.20;0.83
+P0579;Marlene Souza Lopes;Esmeraldas;2026-06-05;6;7;0;0;4;2;reprovado;padrao;4;4+;R24 R21 R26 R30;corrigir 3 de [R24, R21, R26, R23] (Infraestrutura) | corrigir 1 de [R30, R31] (Qualidade do leite);8410.00;757.0;908.40;9.26
+P0580;Sandra Gomes Gomes;Sao Joaquim de Bicas;2026-03-14;8;5;2;3;0;3;reprovado;padrao;5;4+;R04 R16 R14 R30 R34;corrigir 1 de [R04, R06] (Bem-estar) | corrigir 2 de [R16, R14, R15] (Gestao) | corrigir 2 de [R30, R34, R31] (Qualidade do leite);3120.00;407.0;488.40;6.39
+P0581;Eduardo Silva Carvalho;Betim;2026-05-22;4;2;0;0;2;2;reprovado;padrao;2;2;R24 R31;corrigir 1 de [R24, R23] (Infraestrutura) | corrigir 1 de [R31, R35] (Qualidade do leite);2870.00;810.0;972.00;2.95
+P0582;Joao Soares Souza;Betim;2026-05-18;2;5;1;0;1;0;padrao;ouro;6;4+;R06 R21 R11 R28 R29 R03;corrigir 4 de [R11, R28, R29, R03, R18] (Ouro);6010.00;855.0;1539.00;3.91
+P0583;Rodrigo Vieira Lopes;Sao Joaquim de Bicas;2026-03-29;2;2;0;1;1;0;padrao;ouro;3;3;R13 R22 R08;corrigir 1 de [R08, R01] (Ouro);3820.00;376.0;676.80;5.64
+P0584;Maria Lima Santos;Mateus Leme;2026-04-04;6;6;2;0;1;3;reprovado;padrao;3;3;R05 R33 R30;corrigir 1 de [R05, R07] (Bem-estar) | corrigir 2 de [R33, R30, R35] (Qualidade do leite);2530.00;896.0;1075.20;2.35
+P0585;Cleuza Silva Alves;Igarape;2026-03-23;2;2;0;1;1;0;padrao;ouro;3;3;R14 R24 R11;corrigir 1 de [R11, R29] (Ouro);2220.00;812.0;1461.60;1.52
+P0586;Joao Silva Oliveira;Itauna;2026-05-13;5;6;0;2;2;1;reprovado;padrao;2;2;R16 R26;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R26, R23] (Infraestrutura);3570.00;445.0;534.00;6.69
+P0587;Joao Souza Pereira;Florestal;2026-05-28;2;0;1;0;0;1;padrao;ouro;2;2;R06 R33;;1620.00;113.0;203.40;7.96
+P0588;Lucas G. A.;Mateus Leme;2026-05-10;0;3;0;0;0;0;padrao;ouro;2;2;R09 R29;corrigir 2 de [R09, R29, R18] (Ouro);1070.00;259.0;466.20;2.30
+P0589;Cleuza Silva Alves;Para de Minas;2026-05-15;1;2;0;1;0;0;padrao;ouro;2;2;R12 R29;corrigir 1 de [R29, R18] (Ouro);980.00;312.0;561.60;1.75
+P0590;Antonio Souza Almeida;Juatuba;2026-03-17;2;3;0;1;1;0;padrao;ouro;4;4+;R14 R25 R11 R29;corrigir 2 de [R11, R29, R27] (Ouro);4020.00;210.0;378.00;10.63
+P0591;Luiz Fernandes Alves;Para de Minas;2026-05-22;1;2;0;0;0;1;padrao;ouro;2;2;R34 R28;corrigir 1 de [R28, R29] (Ouro);1640.00;254.0;457.20;3.59
+P0592;Marcelo Barbosa Oliveira;Florestal;2026-05-26;5;5;1;1;2;1;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R26] (Infraestrutura);2430.00;743.0;891.60;2.73
+P0593;Maria C. V.;Igarape;2026-05-17;8;8;0;3;3;2;reprovado;padrao;5;4+;R12 R16 R21 R22 R33;corrigir 2 de [R12, R16, R15] (Gestao) | corrigir 2 de [R21, R22, R23] (Infraestrutura) | corrigir 1 de [R33, R30] (Qualidade do leite);6980.00;875.0;1050.00;6.65
+P0594;Maria Carvalho Almeida;Betim;2026-05-21;0;2;0;0;0;0;padrao;ouro;1;1;R11;corrigir 1 de [R11, R20] (Ouro);430.00;94.0;169.20;2.54
+P0595;Marcelo Rodrigues Vieira;Pitangui;2026-03-18;2;3;0;1;0;1;padrao;ouro;4;4+;R16 R30 R11 R28;corrigir 2 de [R11, R28, R29] (Ouro);2230.00;614.0;1105.20;2.02
+P0596;Marlene Fernandes Silva;Igarape;2026-05-12;4;4;0;1;2;1;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R23] (Infraestrutura);2430.00;514.0;616.80;3.94
+P0597;Lucas Ferreira Pereira;Esmeraldas;2026-03-11;1;2;0;1;0;0;padrao;ouro;2;2;R13 R29;corrigir 1 de [R29, R27] (Ouro);1070.00;1295.0;2331.00;0.46
+P0598;Maria Fernandes Santos;Para de Minas;2026-03-12;1;4;0;0;1;0;padrao;ouro;4;4+;R24 R10 R28 R29;corrigir 3 de [R10, R28, R29, R03] (Ouro);3130.00;580.0;1044.00;3.00
+P0599;Daniel Soares Pereira;Juatuba;2026-03-18;3;3;1;1;0;1;padrao;ouro;5;4+;R14 R04 R34 R01 R29;corrigir 2 de [R01, R29, R19] (Ouro);3250.00;600.0;1080.00;3.01
+P0600;Vera Barbosa Silva;Sao Joaquim de Bicas;2026-04-19;1;2;0;1;0;0;padrao;ouro;2;2;R16 R08;corrigir 1 de [R08, R29] (Ouro);320.00;467.0;840.60;0.38
+P0601;Cleuza Ribeiro Oliveira;Mateus Leme;2026-03-11;2;2;0;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R23] (Infraestrutura);2430.00;688.0;825.60;2.94
+P0602;Paulo Oliveira Rodrigues;Juatuba;2026-05-13;1;0;0;0;1;0;padrao;ouro;1;1;R24;;1450.00;208.0;374.40;3.87
+P0603;Joao Rodrigues Oliveira;Pitangui;2026-05-23;1;2;0;1;0;0;padrao;ouro;2;2;R15 R11;corrigir 1 de [R11, R27] (Ouro);860.00;801.0;1441.80;0.60
+P0604;Marcelo Pereira Lima;Sao Joaquim de Bicas;2026-03-29;1;2;1;0;0;0;padrao;ouro;2;2;R06 R11;corrigir 1 de [R11, R17] (Ouro);1230.00;432.0;777.60;1.58
+P0605;Carlos Rodrigues Ferreira;Mateus Leme;2026-06-03;2;4;0;0;1;1;padrao;ouro;5;4+;R34 R24 R10 R28 R29;corrigir 3 de [R10, R28, R29, R20] (Ouro);4250.00;758.0;1364.40;3.11
+P0606;Felipe S. O.;Sao Joaquim de Bicas;2026-05-28;3;3;1;1;0;1;padrao;ouro;5;4+;R12 R07 R35 R28 R29;corrigir 2 de [R28, R29, R20] (Ouro);3930.00;690.0;1242.00;3.16
+P0607;Felipe Santos Barbosa;Juatuba;2026-04-13;2;3;1;1;0;0;padrao;ouro;4;4+;R12 R05 R08 R10;corrigir 2 de [R08, R10, R17] (Ouro);1250.00;380.0;684.00;1.83
+P0608;Eduardo Almeida Ferreira;Juatuba;2026-04-08;3;2;1;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;447.0;536.40;0.30
+P0609;Marcelo Souza Lopes;Para de Minas;2026-05-24;3;5;0;0;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R22] (Infraestrutura);2430.00;188.0;225.60;10.77
+P0610;Carlos Alves Alves;Itauna;2026-03-13;2;2;1;1;0;0;padrao;ouro;3;3;R12 R04 R29;corrigir 1 de [R29, R18] (Ouro);1360.00;312.0;561.60;2.42
+P0611;Marcelo Rodrigues Barbosa;Betim;2026-04-23;3;1;1;0;1;1;padrao;ouro;3;3;R33 R07 R21;;4260.00;351.0;631.80;6.74
+P0612;Ana Costa Silva;Juatuba;2026-04-05;2;3;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;574.0;688.80;0.55
+P0613;Rodrigo Soares Almeida;Mateus Leme;2026-05-03;6;6;3;0;2;1;reprovado;padrao;3;3;R04 R05 R21;corrigir 2 de [R04, R05, R06] (Bem-estar) | corrigir 1 de [R21, R25] (Infraestrutura);3400.00;1006.0;1207.20;2.82
+P0614;Maria Soares Ferreira;Igarape;2026-05-31;0;4;0;0;0;0;padrao;ouro;3;3;R08 R28 R29;corrigir 3 de [R08, R28, R29, R20] (Ouro);1500.00;462.0;831.60;1.80
+P0615;Lucas Costa Lopes;Para de Minas;2026-04-17;0;4;0;0;0;0;padrao;ouro;3;3;R01 R29 R18;corrigir 3 de [R01, R29, R18, R19] (Ouro);4820.00;914.0;1645.20;2.93
+P0616;Jose Lima Rodrigues;Sao Joaquim de Bicas;2026-03-31;2;4;1;0;0;1;padrao;ouro;5;4+;R04 R34 R02 R29 R03;corrigir 3 de [R02, R29, R03, R17] (Ouro);4130.00;886.0;1594.80;2.59
+P0617;Marlene Alves Martins;Sao Joaquim de Bicas;2026-05-04;3;6;2;0;1;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;228.0;273.60;1.39
+P0618;Cleuza Lima Santos;Sao Joaquim de Bicas;2026-03-19;3;5;1;0;1;1;padrao;ouro;7;4+;R06 R30 R26 R09 R28 R01 R29;corrigir 4 de [R09, R28, R01, R29, R19] (Ouro);7510.00;624.0;1123.20;6.69
+P0619;Cleuza Gomes Lima;Sao Joaquim de Bicas;2026-05-15;2;3;0;1;0;1;padrao;ouro;4;4+;R14 R32 R28 R29;corrigir 2 de [R28, R29, R19] (Ouro);2200.00;713.0;1283.40;1.71
+P0620;Marcelo Oliveira Ferreira;Pitangui;2026-03-29;3;1;0;0;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R35] (Qualidade do leite);520.00;625.0;750.00;0.69
+P0621;Felipe Gomes Soares;Florestal;2026-03-18;2;1;1;0;1;0;padrao;ouro;2;2;R04 R21;;2810.00;193.0;347.40;8.09
+P0622;Lucas Fernandes Ferreira;Esmeraldas;2026-05-23;5;7;1;2;2;0;reprovado;padrao;2;2;R13 R24;corrigir 1 de [R13, R14] (Gestao) | corrigir 1 de [R24, R22] (Infraestrutura);1700.00;256.0;307.20;5.53
+P0623;Felipe Gomes Pereira;Para de Minas;2026-04-26;4;3;2;0;2;0;reprovado;padrao;2;2;R04 R25;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R25, R26] (Infraestrutura);2810.00;496.0;595.20;4.72
+P0624;Maria Pereira Pereira;Igarape;2026-04-21;1;4;0;1;0;0;padrao;ouro;4;4+;R14 R28 R29 R27;corrigir 3 de [R28, R29, R27, R17] (Ouro);3100.00;1113.0;2003.40;1.55
+P0625;Gabriel Martins Lima;Mateus Leme;2026-05-11;3;0;0;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R23] (Infraestrutura);2430.00;483.0;579.60;4.19
+P0626;Eduardo Fernandes Lima;Mateus Leme;2026-04-18;1;3;0;0;1;0;padrao;ouro;3;3;R24 R01 R29;corrigir 2 de [R01, R29, R03] (Ouro);2860.00;670.0;1206.00;2.37
+P0627;Ana Oliveira Carvalho;Igarape;2026-03-27;1;5;0;0;1;0;padrao;ouro;5;4+;R22 R28 R02 R29 R27;corrigir 4 de [R28, R02, R29, R27, R19] (Ouro);6970.00;467.0;840.60;8.29
+P0628;Luiz A. S.;Pitangui;2026-03-26;2;1;1;0;0;1;padrao;ouro;2;2;R07 R34;;2130.00;374.0;673.20;3.16
+P0629;Gabriel Almeida Ribeiro;Sao Joaquim de Bicas;2026-06-04;3;4;1;1;0;1;padrao;ouro;6;4+;R16 R05 R30 R28 R01 R02;corrigir 3 de [R28, R01, R02, R29] (Ouro);3780.00;543.0;977.40;3.87
+P0630;Carlos Soares Oliveira;Itauna;2026-04-16;5;3;2;0;3;0;reprovado;padrao;3;3;R06 R24 R26;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 2 de [R24, R26, R23] (Infraestrutura);5660.00;909.0;1090.80;5.19
+P0631;Vera C. G.;Pitangui;2026-03-22;2;5;1;0;1;0;padrao;ouro;6;4+;R07 R26 R28 R29 R03 R17;corrigir 4 de [R28, R29, R03, R17, R19] (Ouro);9200.00;758.0;1364.40;6.74
+P0632;Vera Souza Alves;Esmeraldas;2026-05-23;0;1;0;0;0;0;ouro;;0;0;;;0.00;85.0;;
+P0633;Felipe Ferreira Carvalho;Mateus Leme;2026-05-12;1;3;0;0;1;0;padrao;ouro;3;3;R23 R29 R17;corrigir 2 de [R29, R17, R18] (Ouro);7640.00;573.0;1031.40;7.41
+P0634;Cleuza Ribeiro Souza;Pitangui;2026-06-01;1;7;0;0;1;0;padrao;ouro;7;4+;R22 R09 R28 R02 R29 R03 R17;corrigir 6 de [R09, R28, R02, R29, R03, R17, R18] (Ouro);9240.00;660.0;1188.00;7.78
+P0635;Carlos Silva Fernandes;Sao Joaquim de Bicas;2026-04-28;0;1;0;0;0;0;ouro;;0;0;;;0.00;891.0;;
+P0636;Rodrigo Alves Vieira;Itauna;2026-04-16;3;3;0;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R22] (Infraestrutura);2430.00;580.0;696.00;3.49
+P0637;Ana Lima Carvalho;Juatuba;2026-05-05;6;5;0;1;3;2;reprovado;padrao;3;3;R24 R26 R30;corrigir 2 de [R24, R26, R23] (Infraestrutura) | corrigir 1 de [R30, R35] (Qualidade do leite);5980.00;551.0;661.20;9.04
+P0638;Felipe L. B.;Pitangui;2026-04-12;0;1;0;0;0;0;ouro;;0;0;;;0.00;236.0;;
+P0639;Joao Ferreira Vieira;Para de Minas;2026-04-12;2;2;1;0;0;1;padrao;ouro;3;3;R06 R35 R29;corrigir 1 de [R29, R17] (Ouro);3040.00;428.0;770.40;3.95
+P0640;Felipe Ribeiro Rodrigues;Igarape;2026-05-15;2;6;0;0;1;1;padrao;ouro;7;4+;R31 R22 R28 R01 R29 R27 R20;corrigir 5 de [R28, R01, R29, R27, R20, R18] (Ouro);9630.00;785.0;1413.00;6.82
+P0641;Cleuza Carvalho Carvalho;Esmeraldas;2026-03-13;0;1;0;0;0;0;ouro;;0;0;;;0.00;868.0;;
+P0642;Pedro Ferreira Oliveira;Itauna;2026-04-10;3;3;2;1;0;0;reprovado;padrao;1;1;R05;corrigir 1 de [R05, R06] (Bem-estar);590.00;1025.0;1230.00;0.48
+P0643;Rafael Carvalho Martins;Para de Minas;2026-04-04;0;1;0;0;0;0;ouro;;0;0;;;0.00;441.0;;
+P0644;Marlene Lima Oliveira;Para de Minas;2026-05-17;1;5;0;0;1;0;padrao;ouro;5;4+;R23 R09 R28 R01 R29;corrigir 4 de [R09, R28, R01, R29, R20] (Ouro);6570.00;219.0;394.20;16.67
+P0645;Ana Barbosa Silva;Betim;2026-04-22;3;8;0;1;1;1;padrao;ouro;10;4+;R14 R31 R23 R08 R09 R10 R11 R28 R01 R29;corrigir 7 de [R08, R09, R10, R11, R28, R01, R29, R18] (Ouro);9260.00;243.0;437.40;21.17
+P0646;Jose Soares Oliveira;Juatuba;2026-03-19;2;4;1;0;1;0;padrao;ouro;5;4+;R07 R23 R08 R11 R29;corrigir 3 de [R08, R11, R29, R19] (Ouro);6810.00;280.0;504.00;13.51
+P0647;Rodrigo Martins Soares;Esmeraldas;2026-04-28;1;0;1;0;0;0;padrao;ouro;1;1;R06;;800.00;472.0;849.60;0.94
+P0648;Rafael Carvalho Costa;Juatuba;2026-04-04;3;6;0;1;1;1;padrao;ouro;8;4+;R16 R30 R22 R10 R28 R01 R29 R03;corrigir 5 de [R10, R28, R01, R29, R03, R20] (Ouro);7970.00;1149.0;2068.20;3.85
+P0649;Vera Santos Ferreira;Mateus Leme;2026-03-19;3;4;0;0;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R34] (Qualidade do leite);1120.00;755.0;906.00;1.24
+P0650;Gabriel Soares Martins;Mateus Leme;2026-04-16;3;3;0;1;1;1;padrao;ouro;5;4+;R12 R31 R24 R28 R29;corrigir 2 de [R28, R29, R20] (Ouro);4370.00;783.0;1409.40;3.10
+P0651;Gabriel Soares Pereira;Igarape;2026-06-07;4;3;1;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R23] (Infraestrutura);2430.00;455.0;546.00;4.45
+P0652;Marcos Oliveira Rodrigues;Itauna;2026-04-11;3;2;0;2;0;1;reprovado;padrao;1;1;R13;corrigir 1 de [R13, R15] (Gestao);250.00;829.0;994.80;0.25
+P0653;Marlene Fernandes Souza;Mateus Leme;2026-05-31;6;4;1;2;1;2;reprovado;padrao;2;2;R16 R32;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R32, R35] (Qualidade do leite);680.00;719.0;862.80;0.79
+P0654;Luiz Santos Rodrigues;Igarape;2026-05-24;1;5;0;1;0;0;padrao;ouro;5;4+;R16 R10 R28 R29 R20;corrigir 4 de [R10, R28, R29, R20, R19] (Ouro);3290.00;779.0;1402.20;2.35
+P0655;Jose Santos Rodrigues;Florestal;2026-03-26;0;1;0;0;0;0;ouro;;0;0;;;0.00;501.0;;
+P0656;Cleuza Fernandes Barbosa;Mateus Leme;2026-03-28;3;0;0;1;1;1;padrao;ouro;3;3;R16 R34 R21;;3710.00;1205.0;2169.00;1.71
+P0657;Rafael Pereira Almeida;Igarape;2026-03-20;4;1;1;2;1;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;60.0;72.00;2.22
+P0658;Antonio Fernandes Alves;Igarape;2026-06-06;2;2;0;0;1;1;padrao;ouro;3;3;R35 R25 R09;corrigir 1 de [R09, R11] (Ouro);4100.00;269.0;484.20;8.47
+P0659;Sandra Ferreira Barbosa;Florestal;2026-05-01;3;3;0;1;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R33] (Qualidade do leite);520.00;890.0;1068.00;0.49
+P0660;Luiz Vieira Barbosa;Sao Joaquim de Bicas;2026-03-14;3;2;0;0;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R34] (Qualidade do leite);520.00;1742.0;2090.40;0.25
+P0661;Jose S. F.;Sao Joaquim de Bicas;2026-03-12;4;3;2;0;2;0;reprovado;padrao;2;2;R04 R26;corrigir 1 de [R04, R07] (Bem-estar) | corrigir 1 de [R26, R23] (Infraestrutura);3790.00;1416.0;1699.20;2.23
+P0662;Antonio Santos Gomes;Florestal;2026-06-08;2;5;2;0;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;754.0;904.80;0.42
+P0663;Ana Alves Santos;Itauna;2026-04-23;2;0;1;1;0;0;padrao;ouro;2;2;R12 R04;;540.00;168.0;302.40;1.79
+P0664;Vera Vieira Costa;Para de Minas;2026-04-30;4;4;0;1;2;1;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R22] (Infraestrutura);2430.00;354.0;424.80;5.72
+P0665;Marcos F. O.;Mateus Leme;2026-05-10;6;2;1;1;2;2;reprovado;padrao;2;2;R21 R32;corrigir 1 de [R21, R23] (Infraestrutura) | corrigir 1 de [R32, R35] (Qualidade do leite);2950.00;864.0;1036.80;2.85
+P0666;Rodrigo Carvalho Lopes;Betim;2026-05-12;1;1;0;1;0;0;padrao;ouro;1;1;R15;;430.00;204.0;367.20;1.17
+P0667;Marcelo Ferreira Pereira;Para de Minas;2026-04-21;1;3;1;0;0;0;padrao;ouro;3;3;R04 R11 R29;corrigir 2 de [R11, R29, R18] (Ouro);1630.00;1205.0;2169.00;0.75
+P0668;Rafael Souza Lopes;Esmeraldas;2026-03-21;5;6;1;0;0;4;reprovado;padrao;3;3;R32 R30 R34;corrigir 3 de [R32, R30, R34, R31] (Qualidade do leite);2760.00;515.0;618.00;4.47
+P0669;Marcos Fernandes Lima;Juatuba;2026-05-19;0;3;0;0;0;0;padrao;ouro;2;2;R09 R29;corrigir 2 de [R09, R29, R17] (Ouro);1070.00;545.0;981.00;1.09
+P0670;Marlene Souza Barbosa;Betim;2026-03-28;1;1;1;0;0;0;padrao;ouro;1;1;R05;;590.00;504.0;907.20;0.65
+P0671;Sandra Gomes Barbosa;Juatuba;2026-03-30;1;3;1;0;0;0;padrao;ouro;3;3;R06 R08 R29;corrigir 2 de [R08, R29, R18] (Ouro);1780.00;421.0;757.80;2.35
+P0672;Rafael Lopes Gomes;Sao Joaquim de Bicas;2026-05-20;2;2;0;0;1;1;padrao;ouro;3;3;R33 R23 R01;corrigir 1 de [R01, R18] (Ouro);5800.00;432.0;777.60;7.46
+P0673;Ana Ribeiro Ferreira;Florestal;2026-03-19;7;7;2;2;0;3;reprovado;padrao;4;4+;R04 R12 R30 R34;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R12, R15] (Gestao) | corrigir 2 de [R30, R34, R31] (Qualidade do leite);2780.00;813.0;975.60;2.85
+P0674;Marcos Lopes Souza;Igarape;2026-03-30;5;6;0;0;2;3;reprovado;padrao;3;3;R21 R33 R30;corrigir 1 de [R21, R22] (Infraestrutura) | corrigir 2 de [R33, R30, R34] (Qualidade do leite);4370.00;693.0;831.60;5.25
+P0675;Gabriel Ribeiro Rodrigues;Sao Joaquim de Bicas;2026-04-21;4;7;1;1;2;0;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R23] (Infraestrutura);1450.00;777.0;932.40;1.56
+P0676;Ana Soares Silva;Itauna;2026-04-06;1;5;0;0;0;1;padrao;ouro;5;4+;R35 R11 R28 R29 R03;corrigir 4 de [R11, R28, R29, R03, R17] (Ouro);4200.00;116.0;208.80;20.11
+P0677;Antonio Rodrigues Ferreira;Juatuba;2026-04-06;3;4;0;1;1;1;padrao;ouro;6;4+;R12 R30 R26 R09 R28 R29;corrigir 3 de [R09, R28, R29, R18] (Ouro);6280.00;843.0;1517.40;4.14
+P0678;Antonio Souza Lima;Betim;2026-03-28;3;7;1;1;0;1;padrao;ouro;9;4+;R16 R04 R34 R10 R11 R28 R01 R29 R03;corrigir 6 de [R10, R11, R28, R01, R29, R03, R20] (Ouro);5370.00;567.0;1020.60;5.26
+P0679;Rodrigo Almeida Costa;Juatuba;2026-05-19;2;2;0;1;0;1;padrao;ouro;3;3;R16 R35 R11;corrigir 1 de [R11, R29] (Ouro);2010.00;851.0;1531.80;1.31
+P0680;Gabriel Oliveira Silva;Esmeraldas;2026-05-27;3;6;0;0;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R34] (Qualidade do leite);1120.00;557.0;668.40;1.68
+P0681;Bruno Alves Silva;Betim;2026-06-07;2;2;0;0;1;1;padrao;ouro;3;3;R35 R26 R28;corrigir 1 de [R28, R29] (Ouro);5350.00;102.0;183.60;29.14
+P0682;Jose Ribeiro Santos;Esmeraldas;2026-04-07;2;2;0;0;1;1;padrao;ouro;3;3;R31 R22 R09;corrigir 1 de [R09, R29] (Ouro);5080.00;1345.0;2421.00;2.10
+P0683;Joao Gomes Oliveira;Florestal;2026-04-06;0;6;0;0;0;0;padrao;ouro;5;4+;R08 R28 R02 R29 R27;corrigir 5 de [R08, R28, R02, R29, R27, R20] (Ouro);3720.00;64.0;115.20;32.29
+P0684;Joao Vieira Ferreira;Mateus Leme;2026-04-22;5;5;1;1;0;3;reprovado;padrao;2;2;R33 R30;corrigir 2 de [R33, R30, R35] (Qualidade do leite);1940.00;636.0;763.20;2.54
+P0685;Daniel Ferreira Alves;Para de Minas;2026-04-07;1;2;0;1;0;0;padrao;ouro;2;2;R13 R29;corrigir 1 de [R29, R18] (Ouro);1070.00;623.0;1121.40;0.95
+P0686;Joao Ribeiro Gomes;Igarape;2026-04-03;5;3;0;2;0;3;reprovado;padrao;3;3;R13 R33 R30;corrigir 1 de [R13, R15] (Gestao) | corrigir 2 de [R33, R30, R31] (Qualidade do leite);2190.00;136.0;163.20;13.42
+P0687;Cleuza Almeida Pereira;Betim;2026-05-07;3;3;0;0;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R21] (Infraestrutura);1450.00;683.0;819.60;1.77
+P0688;Ana Santos Fernandes;Betim;2026-04-03;1;1;0;0;0;1;padrao;ouro;1;1;R35;;1420.00;687.0;1236.60;1.15
+P0689;Rafael Martins Carvalho;Betim;2026-04-09;2;5;0;0;1;1;padrao;ouro;6;4+;R33 R22 R28 R01 R29 R27;corrigir 4 de [R28, R01, R29, R27, R20] (Ouro);7580.00;451.0;811.80;9.34
+P0690;Paulo Pereira Barbosa;Mateus Leme;2026-03-31;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;863.0;1553.40;0.22
+P0691;Maria Martins Oliveira;Florestal;2026-05-09;2;1;1;0;0;1;padrao;ouro;2;2;R07 R35;;2430.00;396.0;712.80;3.41
+P0692;Vera Ribeiro Almeida;Juatuba;2026-05-16;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;815.0;1467.00;0.23
+P0693;Cleuza Souza Carvalho;Mateus Leme;2026-04-16;1;2;0;0;1;0;padrao;ouro;2;2;R24 R09;corrigir 1 de [R09, R29] (Ouro);1700.00;78.0;140.40;12.11
+P0694;Paulo Ferreira Oliveira;Florestal;2026-05-18;4;6;1;2;0;1;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R13] (Gestao);160.00;539.0;646.80;0.25
+P0695;Gabriel Silva Souza;Mateus Leme;2026-05-24;0;2;0;0;0;0;padrao;ouro;1;1;R08;corrigir 1 de [R08, R29] (Ouro);160.00;516.0;928.80;0.17
+P0696;Francisco Costa Ferreira;Para de Minas;2026-05-18;2;6;0;2;0;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;718.0;861.60;0.19
+P0697;Jose Gomes Oliveira;Pitangui;2026-03-31;5;4;0;3;1;1;reprovado;padrao;2;2;R12 R16;corrigir 2 de [R12, R16, R13] (Gestao);320.00;887.0;1064.40;0.30
+P0698;Rodrigo Souza Lopes;Mateus Leme;2026-03-19;5;5;1;1;3;0;reprovado;padrao;2;2;R25 R22;corrigir 2 de [R25, R22, R26] (Infraestrutura);5840.00;296.0;355.20;16.44
+P0699;Rodrigo Souza Oliveira;Para de Minas;2026-05-19;1;6;1;0;0;0;padrao;ouro;6;4+;R05 R08 R11 R01 R29 R17;corrigir 5 de [R08, R11, R01, R29, R17, R18] (Ouro);5020.00;391.0;703.80;7.13
+P0700;Rodrigo Gomes Oliveira;Betim;2026-05-09;0;0;0;0;0;0;ouro;;0;0;;;0.00;531.0;;
+P0701;Marcos Pereira Soares;Esmeraldas;2026-03-18;1;1;0;0;1;0;padrao;ouro;1;1;R25;;2430.00;701.0;1261.80;1.93
+P0702;Rafael S. L.;Juatuba;2026-03-15;3;1;1;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;783.0;939.60;2.59
+P0703;Rodrigo Souza Oliveira;Para de Minas;2026-04-13;0;0;0;0;0;0;ouro;;0;0;;;0.00;397.0;;
+P0704;Antonio Almeida Lima;Igarape;2026-04-30;6;7;1;3;1;1;reprovado;padrao;2;2;R16 R13;corrigir 2 de [R16, R13, R14] (Gestao);410.00;725.0;870.00;0.47
+P0705;Marcos Costa Martins;Pitangui;2026-04-18;0;0;0;0;0;0;ouro;;0;0;;;0.00;130.0;;
+P0706;Jose Fernandes Lima;Betim;2026-05-15;7;3;1;4;1;1;reprovado;padrao;3;3;R12 R16 R14;corrigir 3 de [R12, R16, R14, R15] (Gestao);660.00;321.0;385.20;1.71
+P0707;Marcelo Carvalho Vieira;Juatuba;2026-04-01;4;6;0;1;2;1;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R26] (Infraestrutura);2430.00;455.0;546.00;4.45
+P0708;Marcelo Alves Ribeiro;Igarape;2026-06-08;9;7;3;0;2;4;reprovado;padrao;6;4+;R05 R06 R21 R33 R30 R34;corrigir 2 de [R05, R06, R07] (Bem-estar) | corrigir 1 de [R21, R23] (Infraestrutura) | corrigir 3 de [R33, R30, R34, R35] (Qualidade do leite);6880.00;355.0;426.00;16.15
+P0709;Cleuza Vieira Silva;Sao Joaquim de Bicas;2026-05-08;3;4;1;1;1;0;padrao;ouro;6;4+;R15 R05 R24 R28 R01 R29;corrigir 3 de [R28, R01, R29, R20] (Ouro);4400.00;163.0;293.40;15.00
+P0710;Paulo Oliveira Fernandes;Juatuba;2026-04-28;3;5;2;1;0;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;1090.0;1308.00;0.29
+P0711;Gabriel Barbosa Costa;Betim;2026-04-11;4;3;1;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R22] (Infraestrutura);2430.00;84.0;100.80;24.11
+P0712;Lucas Silva Souza;Florestal;2026-03-21;0;5;0;0;0;0;padrao;ouro;4;4+;R09 R10 R11 R28;corrigir 4 de [R09, R10, R11, R28, R29] (Ouro);1540.00;590.0;1062.00;1.45
+P0713;Eduardo Soares Martins;Pitangui;2026-05-22;5;4;1;1;1;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R31] (Qualidade do leite);520.00;687.0;824.40;0.63
+P0714;Daniel Barbosa Ferreira;Sao Joaquim de Bicas;2026-05-24;2;3;1;0;1;0;padrao;ouro;4;4+;R06 R25 R28 R29;corrigir 2 de [R28, R29, R03] (Ouro);4570.00;691.0;1243.80;3.67
+P0715;Marcos Lima Ferreira;Para de Minas;2026-04-18;2;3;0;0;1;1;padrao;ouro;4;4+;R31 R25 R09 R01;corrigir 2 de [R09, R01, R29] (Ouro);4690.00;308.0;554.40;8.46
+P0716;Bruno Lopes Lima;Sao Joaquim de Bicas;2026-05-09;2;4;1;0;0;1;padrao;ouro;5;4+;R04 R33 R11 R20 R17;corrigir 3 de [R11, R20, R17, R19] (Ouro);5510.00;763.0;1373.40;4.01
+P0717;Vera Rodrigues Gomes;Esmeraldas;2026-04-23;4;4;0;0;4;0;reprovado;padrao;3;3;R21 R25 R22;corrigir 3 de [R21, R25, R22, R23] (Infraestrutura);8270.00;1082.0;1298.40;6.37
+P0718;Daniel Fernandes Lopes;Florestal;2026-03-12;7;2;1;1;2;3;reprovado;padrao;3;3;R25 R30 R34;corrigir 1 de [R25, R26] (Infraestrutura) | corrigir 2 de [R30, R34, R31] (Qualidade do leite);4670.00;702.0;842.40;5.54
+P0719;Bruno Rodrigues Silva;Pitangui;2026-03-29;2;1;0;2;0;0;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;814.0;976.80;0.35
+P0720;Rodrigo Fernandes Pereira;Mateus Leme;2026-04-03;2;2;0;1;1;0;padrao;ouro;3;3;R16 R25 R29;corrigir 1 de [R29, R18] (Ouro);3410.00;817.0;1470.60;2.32
+P0721;Antonio Soares Pereira;Florestal;2026-04-18;5;2;2;0;2;1;reprovado;padrao;2;2;R06 R24;corrigir 1 de [R06, R07] (Bem-estar) | corrigir 1 de [R24, R23] (Infraestrutura);2250.00;526.0;631.20;3.56
+P0722;Francisco Silva Carvalho;Sao Joaquim de Bicas;2026-04-20;0;2;0;0;0;0;padrao;ouro;1;1;R27;corrigir 1 de [R27, R18] (Ouro);1420.00;722.0;1299.60;1.09
+P0723;Antonio Lima Rodrigues;Igarape;2026-03-19;2;4;0;0;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R30] (Qualidade do leite);520.00;637.0;764.40;0.68
+P0724;Francisco Santos Fernandes;Pitangui;2026-04-14;3;2;1;1;1;0;padrao;ouro;4;4+;R16 R06 R21 R29;corrigir 1 de [R29, R18] (Ouro);4210.00;259.0;466.20;9.03
+P0725;Francisco Silva Carvalho;Florestal;2026-04-21;3;4;1;1;0;1;padrao;ouro;6;4+;R14 R32 R06 R09 R29 R03;corrigir 3 de [R09, R29, R03, R18] (Ouro);3740.00;515.0;927.00;4.03
+P0726;Marlene Lima Santos;Para de Minas;2026-03-23;6;7;1;2;1;2;reprovado;padrao;2;2;R16 R30;corrigir 1 de [R16, R15] (Gestao) | corrigir 1 de [R30, R35] (Qualidade do leite);1280.00;74.0;88.80;14.41
+P0727;Marcos Lopes Souza;Betim;2026-03-24;1;3;0;0;1;0;padrao;ouro;3;3;R25 R28 R29;corrigir 2 de [R28, R29, R17] (Ouro);3770.00;733.0;1319.40;2.86
+P0728;Gabriel Pereira Lopes;Pitangui;2026-05-17;6;3;0;1;1;4;reprovado;padrao;3;3;R32 R33 R31;corrigir 3 de [R32, R33, R31, R35] (Qualidade do leite);2760.00;603.0;723.60;3.81
+P0729;Rafael Martins Barbosa;Igarape;2026-05-25;2;4;1;1;0;0;padrao;ouro;5;4+;R14 R06 R09 R11 R29;corrigir 3 de [R09, R11, R29, R17] (Ouro);2640.00;220.0;396.00;6.67
+P0730;Joao Pereira Lopes;Betim;2026-06-09;0;3;0;0;0;0;padrao;ouro;2;2;R29 R17;corrigir 2 de [R29, R17, R18] (Ouro);3250.00;621.0;1117.80;2.91
+P0731;Vera Barbosa Santos;Pitangui;2026-03-16;0;3;0;0;0;0;padrao;ouro;2;2;R02 R27;corrigir 2 de [R02, R27, R17] (Ouro);2220.00;370.0;666.00;3.33
+P0732;Jose Carvalho Carvalho;Esmeraldas;2026-05-02;3;4;1;2;0;0;reprovado;padrao;1;1;R14;corrigir 1 de [R14, R15] (Gestao);340.00;1041.0;1249.20;0.27
+P0733;Rodrigo Ferreira Rodrigues;Igarape;2026-05-29;2;0;1;0;1;0;padrao;ouro;2;2;R04 R22;;3790.00;414.0;745.20;5.09
+P0734;Eduardo Ribeiro Gomes;Betim;2026-03-31;2;2;0;1;0;1;padrao;ouro;3;3;R15 R34 R09;corrigir 1 de [R09, R29] (Ouro);1800.00;674.0;1213.20;1.48
+P0735;Gabriel Souza Costa;Esmeraldas;2026-06-04;3;4;2;0;1;0;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R07] (Bem-estar);380.00;861.0;1033.20;0.37
+P0736;Marcos Oliveira Fernandes;Igarape;2026-03-22;1;1;0;0;1;0;padrao;ouro;1;1;R25;;2430.00;125.0;225.00;10.80
+P0737;Sandra Barbosa Costa;Sao Joaquim de Bicas;2026-05-17;1;5;0;0;1;0;padrao;ouro;5;4+;R21 R09 R02 R29 R20;corrigir 4 de [R09, R02, R29, R20, R17] (Ouro);5750.00;643.0;1157.40;4.97
+P0738;Felipe Barbosa Silva;Pitangui;2026-05-06;3;4;1;0;1;1;padrao;ouro;6;4+;R04 R31 R22 R11 R28 R02;corrigir 3 de [R11, R28, R02, R29] (Ouro);6960.00;117.0;210.60;33.05
+P0739;Gabriel Lima Silva;Itauna;2026-05-11;3;3;1;0;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R25] (Infraestrutura);2430.00;776.0;931.20;2.61
+P0740;Eduardo Soares Souza;Igarape;2026-03-21;1;3;1;0;0;0;padrao;ouro;3;3;R04 R29 R17;corrigir 2 de [R29, R17, R19] (Ouro);3630.00;712.0;1281.60;2.83
+P0741;Marcelo Soares Carvalho;Betim;2026-05-23;4;2;1;1;1;1;padrao;ouro;5;4+;R04 R15 R32 R26 R01;corrigir 1 de [R01, R29] (Ouro);5330.00;922.0;1659.60;3.21
+P0742;Maria Vieira Martins;Itauna;2026-04-11;5;3;1;3;1;0;reprovado;padrao;2;2;R16 R14;corrigir 2 de [R16, R14, R15] (Gestao);500.00;857.0;1028.40;0.49
+P0743;Cleuza Fernandes Fernandes;Para de Minas;2026-04-23;4;5;1;1;2;0;reprovado;padrao;1;1;R25;corrigir 1 de [R25, R22] (Infraestrutura);2430.00;348.0;417.60;5.82
+P0744;Pedro Alves Vieira;Pitangui;2026-05-17;2;5;0;1;1;0;padrao;ouro;6;4+;R15 R24 R09 R28 R29 R03;corrigir 4 de [R09, R28, R29, R03, R17] (Ouro);4480.00;1349.0;2428.20;1.84
+P0745;Lucas Lopes Rodrigues;Florestal;2026-04-08;3;6;0;1;1;1;padrao;ouro;8;4+;R13 R31 R24 R08 R09 R28 R02 R29;corrigir 5 de [R08, R09, R28, R02, R29, R18] (Ouro);5670.00;850.0;1530.00;3.71
+P0746;Joao Ribeiro Silva;Igarape;2026-06-04;1;2;1;0;0;0;padrao;ouro;2;2;R07 R28;corrigir 1 de [R28, R29] (Ouro);1530.00;844.0;1519.20;1.01
+P0747;Lucas Lima Vieira;Mateus Leme;2026-06-03;2;3;0;0;1;1;padrao;ouro;4;4+;R33 R23 R09 R11;corrigir 2 de [R09, R11, R20] (Ouro);5890.00;233.0;419.40;14.04
+P0748;Ana Rodrigues Ribeiro;Pitangui;2026-05-25;2;5;0;1;1;0;padrao;ouro;6;4+;R13 R24 R28 R29 R03 R20;corrigir 4 de [R28, R29, R03, R20, R19] (Ouro);5500.00;810.0;1458.00;3.77
+P0749;Vera Costa Vieira;Mateus Leme;2026-03-31;3;3;0;1;1;1;padrao;ouro;5;4+;R13 R31 R26 R29 R03;corrigir 2 de [R29, R03, R20] (Ouro);6910.00;189.0;340.20;20.31
+P0750;Cleuza Costa Barbosa;Igarape;2026-03-20;1;1;0;1;0;0;padrao;ouro;1;1;R14;;340.00;823.0;1481.40;0.23
+P0751;Eduardo Barbosa Carvalho;Mateus Leme;2026-05-17;4;4;0;1;2;1;reprovado;padrao;1;1;R24;corrigir 1 de [R24, R25] (Infraestrutura);1450.00;223.0;267.60;5.42
+P0752;Gabriel Pereira Lopes;Itauna;2026-05-16;3;5;1;2;0;0;reprovado;padrao;1;1;R16;corrigir 1 de [R16, R13] (Gestao);160.00;527.0;632.40;0.25
+P0753;Antonio Ferreira Vieira;Juatuba;2026-05-09;2;4;0;1;1;0;padrao;ouro;5;4+;R14 R21 R28 R01 R29;corrigir 3 de [R28, R01, R29, R27] (Ouro);4700.00;883.0;1589.40;2.96
+P0754;Marcelo Lima Ferreira;Sao Joaquim de Bicas;2026-04-03;5;4;2;2;1;0;reprovado;padrao;2;2;R04 R16;corrigir 1 de [R04, R05] (Bem-estar) | corrigir 1 de [R16, R15] (Gestao);540.00;86.0;103.20;5.23
+P0755;Jose L. M.;Itauna;2026-06-03;4;5;1;0;1;2;reprovado;padrao;1;1;R30;corrigir 1 de [R30, R35] (Qualidade do leite);1120.00;655.0;786.00;1.42
+P0756;Marlene Alves Soares;Esmeraldas;2026-04-06;0;0;0;0;0;0;ouro;;0;0;;;0.00;642.0;;
+P0757;Marlene Ribeiro Alves;Sao Joaquim de Bicas;2026-04-23;5;5;0;1;2;2;reprovado;padrao;2;2;R25 R32;corrigir 1 de [R25, R22] (Infraestrutura) | corrigir 1 de [R32, R31] (Qualidade do leite);2950.00;292.0;350.40;8.42
+P0758;Antonio Costa Carvalho;Para de Minas;2026-05-10;2;3;0;0;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R34] (Qualidade do leite);820.00;783.0;939.60;0.87
+P0759;Marcelo Silva Soares;Juatuba;2026-05-03;0;1;0;0;0;0;ouro;;0;0;;;0.00;814.0;;
+P0760;Felipe Alves Vieira;Sao Joaquim de Bicas;2026-04-25;3;3;1;1;1;0;padrao;ouro;5;4+;R15 R05 R22 R09 R28;corrigir 2 de [R09, R28, R29] (Ouro);5200.00;810.0;1458.00;3.57
+P0761;Bruno Silva Costa;Esmeraldas;2026-04-22;4;4;1;2;1;0;reprovado;padrao;1;1;R12;corrigir 1 de [R12, R16] (Gestao);160.00;454.0;544.80;0.29
+P0762;Vera Silva Martins;Igarape;2026-05-29;2;2;1;0;0;1;padrao;ouro;3;3;R06 R31 R27;corrigir 1 de [R27, R19] (Ouro);3640.00;362.0;651.60;5.59
+P0763;Antonio Souza Ferreira;Igarape;2026-04-13;2;4;1;0;0;1;padrao;ouro;5;4+;R06 R34 R29 R03 R20;corrigir 3 de [R29, R03, R20, R18] (Ouro);5200.00;327.0;588.60;8.83
+P0764;Rodrigo Ribeiro Fernandes;Florestal;2026-05-22;4;2;1;1;1;1;padrao;ouro;5;4+;R04 R15 R32 R23 R11;corrigir 1 de [R11, R29] (Ouro);6150.00;1361.0;2449.80;2.51
+P0765;Pedro Carvalho Lima;Igarape;2026-05-24;1;9;1;0;0;0;padrao;ouro;9;4+;R06 R08 R09 R10 R11 R02 R29 R03 R17;corrigir 8 de [R08, R09, R10, R11, R02, R29, R03, R17, R18] (Ouro);7040.00;647.0;1164.60;6.04
+P0766;Rodrigo Alves Oliveira;Juatuba;2026-05-18;1;1;1;0;0;0;padrao;ouro;1;1;R06;;800.00;702.0;1263.60;0.63
+P0767;Bruno Rodrigues Gomes;Para de Minas;2026-06-01;2;5;0;1;1;0;padrao;ouro;6;4+;R16 R23 R11 R28 R29 R27;corrigir 4 de [R11, R28, R29, R27, R18] (Ouro);7740.00;772.0;1389.60;5.57
+P0768;Bruno Carvalho Costa;Itauna;2026-03-24;2;2;0;1;1;0;padrao;ouro;3;3;R14 R25 R08;corrigir 1 de [R08, R29] (Ouro);2930.00;880.0;1584.00;1.85
+P0769;Cleuza Vieira Soares;Igarape;2026-03-11;3;4;1;1;1;0;padrao;ouro;6;4+;R14 R05 R26 R09 R11 R29;corrigir 3 de [R09, R11, R29, R18] (Ouro);5840.00;335.0;603.00;9.68
+P0770;Paulo Barbosa Barbosa;Pitangui;2026-03-11;2;2;0;1;1;0;padrao;ouro;3;3;R16 R26 R11;corrigir 1 de [R11, R03] (Ouro);4000.00;137.0;246.60;16.22
+P0771;Pedro Souza Vieira;Igarape;2026-05-28;4;4;0;1;2;1;reprovado;padrao;1;1;R26;corrigir 1 de [R26, R23] (Infraestrutura);3410.00;829.0;994.80;3.43
+P0772;Marlene Martins Costa;Juatuba;2026-03-30;1;7;0;0;1;0;padrao;ouro;7;4+;R23 R08 R09 R10 R11 R28 R29;corrigir 6 de [R08, R09, R10, R11, R28, R29, R20] (Ouro);6910.00;194.0;349.20;19.79
+P0773;Ana Martins Alves;Itauna;2026-06-06;1;3;0;0;0;1;padrao;ouro;3;3;R34 R08 R29;corrigir 2 de [R08, R29, R27] (Ouro);2100.00;325.0;585.00;3.59
+P0774;Jose Lopes Oliveira;Esmeraldas;2026-04-21;4;4;2;1;0;1;reprovado;padrao;1;1;R04;corrigir 1 de [R04, R06] (Bem-estar);380.00;854.0;1024.80;0.37
+P0775;Paulo Lopes Gomes;Igarape;2026-03-29;4;5;1;1;0;2;reprovado;padrao;1;1;R33;corrigir 1 de [R33, R30] (Qualidade do leite);820.00;851.0;1021.20;0.80
+P0776;Marcelo Alves Costa;Esmeraldas;2026-04-17;3;4;1;0;0;2;reprovado;padrao;1;1;R31;corrigir 1 de [R31, R35] (Qualidade do leite);1420.00;452.0;542.40;2.62
+P0777;Daniel Silva Oliveira;Florestal;2026-03-15;1;0;0;1;0;0;padrao;ouro;1;1;R15;;430.00;804.0;1447.20;0.30
+P0778;Marcos Gomes Lopes;Para de Minas;2026-04-03;1;2;0;1;0;0;padrao;ouro;2;2;R15 R29;corrigir 1 de [R29, R27] (Ouro);1250.00;574.0;1033.20;1.21
+P0779;Paulo Soares Martins;Betim;2026-04-21;1;3;0;0;0;1;padrao;ouro;3;3;R33 R09 R01;corrigir 2 de [R09, R01, R20] (Ouro);1660.00;443.0;797.40;2.08
+P0780;Pedro Silva Souza;Igarape;2026-05-16;2;2;0;0;0;2;reprovado;padrao;1;1;R32;corrigir 1 de [R32, R34] (Qualidade do leite);520.00;794.0;952.80;0.55
+P0781;Cleuza Gomes Ferreira;Esmeraldas;2026-04-05;2;1;1;0;0;1;padrao;ouro;2;2;R07 R35;;2430.00;777.0;1398.60;1.74
+P0782;Maria Souza Lopes;Florestal;2026-04-21;4;6;0;1;3;0;reprovado;padrao;2;2;R24 R21;corrigir 2 de [R24, R21, R23] (Infraestrutura);3880.00;646.0;775.20;5.01
+P0783;Daniel Rodrigues Fernandes;Esmeraldas;2026-05-25;1;3;0;0;1;0;padrao;ouro;3;3;R23 R28 R29;corrigir 2 de [R28, R29, R17] (Ouro);5730.00;655.0;1179.00;4.86
+P0784;Eduardo Gomes Gomes;Juatuba;2026-04-27;0;1;0;0;0;0;ouro;;0;0;;;0.00;284.0;;
+P0785;Carlos Carvalho Pereira;Pitangui;2026-04-09;4;2;0;1;3;0;reprovado;padrao;2;2;R25 R22;corrigir 2 de [R25, R22, R23] (Infraestrutura);5840.00;840.0;1008.00;5.79
+P0786;Sandra Souza Silva;Betim;2026-05-10;1;0;0;0;0;1;padrao;ouro;1;1;R32;;520.00;138.0;248.40;2.09
+P0787;Daniel Carvalho Martins;Betim;2026-06-07;1;4;1;0;0;0;padrao;ouro;4;4+;R07 R29 R03 R17;corrigir 3 de [R29, R03, R17, R19] (Ouro);5270.00;788.0;1418.40;3.72
+P0788;Vera Martins Costa;Juatuba;2026-06-09;1;2;0;1;0;0;padrao;ouro;2;2;R13 R09;corrigir 1 de [R09, R03] (Ouro);500.00;247.0;444.60;1.12
+P0789;Sandra Ribeiro Rodrigues;Florestal;2026-06-08;4;4;1;1;1;1;padrao;ouro;7;4+;R13 R06 R30 R26 R28 R02 R29;corrigir 3 de [R28, R02, R29, R19] (Ouro);7720.00;1393.0;2507.40;3.08
+P0790;Marlene Lopes Silva;Para de Minas;2026-05-07;0;1;0;0;0;0;ouro;;0;0;;;0.00;714.0;;
+P0791;Eduardo Costa Pereira;Para de Minas;2026-03-13;1;3;0;0;0;1;padrao;ouro;3;3;R35 R08 R29;corrigir 2 de [R08, R29, R03] (Ouro);2400.00;793.0;1427.40;1.68
+P0792;Bruno Carvalho Costa;Sao Joaquim de Bicas;2026-05-25;3;3;1;1;0;1;padrao;ouro;5;4+;R14 R05 R31 R09 R11;corrigir 2 de [R09, R11, R29] (Ouro);3030.00;559.0;1006.20;3.01
+P0793;Marcelo Soares Lima;Pitangui;2026-05-20;3;3;0;1;1;1;padrao;ouro;5;4+;R14 R34 R23 R11 R02;corrigir 2 de [R11, R02, R29] (Ouro);7080.00;898.0;1616.40;4.38
+P0794;Gabriel Pereira Alves;Mateus Leme;2026-04-16;2;5;1;0;1;0;padrao;ouro;6;4+;R07 R24 R10 R28 R01 R29;corrigir 4 de [R10, R28, R01, R29, R20] (Ouro);4730.00;315.0;567.00;8.34
+P0795;Daniel Soares Santos;Igarape;2026-04-12;0;1;0;0;0;0;ouro;;0;0;;;0.00;1304.0;;
+P0796;Marlene Costa Martins;Florestal;2026-04-13;1;2;0;0;1;0;padrao;ouro;2;2;R25 R29;corrigir 1 de [R29, R27] (Ouro);3250.00;803.0;1445.40;2.25
+P0797;Pedro Ribeiro Almeida;Sao Joaquim de Bicas;2026-06-01;4;8;0;2;0;2;reprovado;padrao;2;2;R16 R32;corrigir 1 de [R16, R14] (Gestao) | corrigir 1 de [R32, R30] (Qualidade do leite);680.00;343.0;411.60;1.65
+P0798;Maria Silva Fernandes;Esmeraldas;2026-06-02;0;1;0;0;0;0;ouro;;0;0;;;0.00;148.0;;
+P0799;Marcos V. P.;Pitangui;2026-05-07;4;6;2;2;0;0;reprovado;padrao;2;2;R04 R12;corrigir 1 de [R04, R07] (Bem-estar) | corrigir 1 de [R12, R16] (Gestao);540.00;896.0;1075.20;0.50
+P0800;Jose Fernandes Ribeiro;Pitangui;2026-05-04;3;2;0;1;2;0;reprovado;padrao;1;1;R21;corrigir 1 de [R21, R26] (Infraestrutura);2430.00;595.0;714.00;3.40

@@ -1,0 +1,36 @@
+requisito_id;nivel;pilar;descricao;verificacao;custo_correcao_reais
+R01;OURO;Bem-estar;Limpeza dos bebedouros;visita;590
+R02;OURO;Bem-estar;Procedimento de descorna (anestesia/analgesia);visita;800
+R03;OURO;Bem-estar;Registro de descorna;visita;1010
+R04;PADRAO;Bem-estar;Acesso dos animais a comida e agua;visita;380
+R05;PADRAO;Bem-estar;Calendario sanitario;visita;590
+R06;PADRAO;Bem-estar;Fonte de alimentos confiaveis;visita;800
+R07;PADRAO;Bem-estar;Livre de maus tratos animais;visita;1010
+R08;OURO;Gestao;Assistencia tecnica;visita;160
+R09;OURO;Gestao;Cadastro Ambiental Rural;visita;250
+R10;OURO;Gestao;Captacao e correto destino de efluentes;visita;340
+R11;OURO;Gestao;Manutencao e regulagem do tanque e equipamento de ordenha;visita;430
+R12;PADRAO;Gestao;Fixacao dos procedimentos;visita;160
+R13;PADRAO;Gestao;Identificacao do animal;visita;250
+R14;PADRAO;Gestao;Leis trabalhistas;visita;340
+R15;PADRAO;Gestao;Registros de tratamentos;visita;430
+R16;PADRAO;Gestao;Registros de trocas de partes de borrachas da ordenhadeira/tanque;visita;160
+R17;OURO;Infraestrutura;Armazenamento de agroquimicos;visita;2430
+R18;OURO;Infraestrutura;Gerador eletrico;visita;3410
+R19;OURO;Infraestrutura;Sala de espera/Sala de ordenha;visita;4390
+R20;OURO;Infraestrutura;Sala do leite (nivel 2);visita;1450
+R21;PADRAO;Infraestrutura;Armazenamento de medicamentos;visita;2430
+R22;PADRAO;Infraestrutura;Patio de manobra em boas condicoes;visita;3410
+R23;PADRAO;Infraestrutura;Sala de alimentos;visita;4390
+R24;PADRAO;Infraestrutura;Sala do leite;visita;1450
+R25;PADRAO;Infraestrutura;Sala de ordenha/Sala de espera/Agua quente;visita;2430
+R26;PADRAO;Infraestrutura;Separacao de lixo veterinario;visita;3410
+R27;OURO;Qualidade do leite;Analise de agua;visita;1420
+R28;OURO;Qualidade do leite;CCS menor que 400 mil cel/ml;laboratorio;520
+R29;OURO;Qualidade do leite;CPP menor que 50 mil ufc/ml;laboratorio;820
+R30;PADRAO;Qualidade do leite;CPP menor que 300 mil ufc/ml;laboratorio;1120
+R31;PADRAO;Qualidade do leite;Deteccao de mastite;visita;1420
+R32;PADRAO;Qualidade do leite;Marcacao de animais tratados;visita;520
+R33;PADRAO;Qualidade do leite;Sanitizacao dos tetos pre e pos ordenha;visita;820
+R34;PADRAO;Qualidade do leite;Tanque de refrigeracao e ordenhadeira (limpeza);visita;1120
+R35;PADRAO;Qualidade do leite;Termometro;visita;1420

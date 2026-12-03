@@ -1,0 +1,846 @@
+produtor_id;nome;cpf;municipio;data_entrada;situacao;telefone;data_ultima_visita_tecnica
+P0262;Daniel Soares Soares;521.390.264-46;Esmeraldas;2024-03-07;ativo;(31) 93406-4212;2026-05-08
+P0478;Antonio Silva Carvalho;49032578130;Betim;2018-09-29;ativo;(31) 96416-4728;2026-05-25
+P0464;Luiz Soares Gomes;644.170.930-95;Sao Joaquim de Bicas;2025-01-12;ativo;(31) 92361-9173;2026-04-23
+P0152;Bruno Ribeiro Ferreira;58492987629;Sao Joaquim de Bicas;2018-03-29;ativo;(31) 98527-6750;2026-03-27
+P0780;Pedro  Silva  Souza;266.436.431-13;Igarape;2022-04-19;ativo;(31) 92193-5773;2026-03-28
+P0171;Paulo Ferreira Vieira;995.250.436-76;Igarape;2023-01-07;ativo;(31) 96985-5550;2026-04-25
+P0309;Cleuza Rodrigues Barbosa;406.896.582-51;Para de Minas;2017-12-26;ativo;(31) 97980-4225;2026-04-28
+P0756;Marlene Alves Soares;610.550.371-14;Esmeraldas;2024-05-29;ativo;(31) 96538-9742;2026-05-19
+P9008;MARLENE SOUZA LOPES;74536513181;ESMERALDAS;2022-12-12;ativo;(31) 96094-5483;2026-03-11
+P8028;Joao Lopes Barbosa;269.825.198-98;Pitangui;2021-10-26;inativo;(31) 92107-5263;
+P0036;Joao Alves Soares;988.606.248-63;Esmeraldas;2021-02-26;ativo;(31) 92570-8150;2026-05-19
+P0074;Paulo Silva Martins;749.874.522-68;Betim;2018-06-16;ativo;(31) 94776-8598;2026-04-21
+P0746;Joao Ribeiro Silva;891.413.378-85;Igarape;2020-05-12;ativo;(31) 92555-4942;2026-05-06
+P0081;Eduardo  Martins  Barbosa;91165332986;Florestal;2019-03-27;ativo;(31) 95301-7267;2026-03-29
+P0145;Marcelo Carvalho Carvalho;242.947.444-97;Itauna;2020-02-28;ativo;(31) 97844-2522;2026-06-07
+P0670; Marlene Souza Barbosa ;254.146.512-91;Betim;2018-07-12;ativo;(31) 99209-5112;2026-03-07
+P0061;Vera Santos Ferreira;441.205.895-66;Pitangui;2023-05-01;ativo;(31) 94481-2627;2026-05-17
+P0395;Cleuza Silva Lopes;286.138.939-19;Betim;2019-05-14;ativo;(31) 94650-8269;2026-04-09
+P0258;Eduardo Ribeiro Barbosa;417.253.449-30;Esmeraldas;2018-08-16;ativo;(31) 95074-3080;2026-05-07
+P0018;Marcelo Martins Lopes;12830623137;florestal;2017-12-21;ativo;(31) 92579-4261;2026-06-06
+P0068;Sandra Barbosa Lopes;332.255.213-72;Florestal;2022-02-06;ativo;(31) 95570-2424;2026-03-27
+P0705;Marcos Costa Martins;362.173.304-19;Pitangui;2022-10-30;ativo;(31) 95176-5531;2026-03-07
+P0275;Vera Ferreira Lopes;158.897.481-56;Florestal;2023-11-22;ativo;(31) 94800-3148;2026-06-19
+P0667;Marcelo Ferreira Pereira;77589011915;PARA DE MINAS;2023-08-19;ativo;(31) 95751-8962;2026-05-04
+P0608; Eduardo Almeida Ferreira ;524.659.728-50;Juatuba;2023-02-06;ativo;(31) 96222-7524;2026-05-24
+P0302;Pedro Souza Martins;220.902.877-12;Betim;2024-06-24;ativo;(31) 99094-4100;2026-05-16
+P0094;Vera Fernandes Souza;192.351.252-51;Esmeraldas;2023-12-01;ativo;(31) 91392-5041;2026-03-20
+P0372;Sandra Souza Lima;79419171921;Sao Joaquim de Bicas;2020-07-05;ativo;(31) 95921-8936;2026-06-03
+P0547;Eduardo Fernandes Alves;499.587.735-83;Itauna;2022-12-29;ativo;(31) 93467-6074;2026-04-22
+P0683;Joao Gomes Oliveira;751.511.477-53;Florestal;2023-03-18;ativo;(31) 95284-3961;2026-04-10
+P0682;Jose Ribeiro Santos;810.266.410-21;Esmeraldas;2022-05-29;ativo;(31) 93433-3678;2026-05-15
+P0056;Cleuza Rodrigues Carvalho;761.218.555-33;Florestal;2019-03-12;ativo;(31) 92882-8823;2026-04-30
+P0620;Marcelo Oliveira Ferreira;289.953.845-37;Pitangui;2023-09-18;ativo;(31) 92061-8186;2026-05-27
+P0220;Rafael Martins Costa;630.786.212-51;Pitangui;2023-12-25;ativo;(31) 91763-8724;2026-06-08
+P0551;Luiz Souza Ribeiro;302.458.512-76;Pitangui;2023-08-15;ativo;(31) 94697-6139;2026-04-24
+P0668;Rafael Souza Lopes;704.713.683-21;Esmeraldas;2017-12-14;ativo;(31) 97218-6308;2026-03-10
+P0161;Daniel Silva Almeida;665.884.945-49;Itauna;2022-12-18;ativo;(31) 97837-5870;2026-04-05
+P0423;MARLENE SOUZA GOMES;62145970094;Florestal;2022-10-04;ativo;(31) 97617-6695;2026-05-24
+P0231;Lucas Silva Silva;884.582.885-97;Betim;2022-02-16;ativo;(31) 99269-7131;2026-03-29
+P0568;Rodrigo Ferreira Carvalho;755.112.409-66;Sao Joaquim de Bicas;2024-08-15;ativo;(31) 92762-1986;2026-03-19
+P0318;JOSE MARTINS FERREIRA;639.382.228-73;Betim;2020-07-19;ativo;(31) 95226-4579;2026-04-13
+P0519;SANDRA MARTINS ALMEIDA;93036378091;Mateus Leme;2021-08-27;ativo;(31) 97088-5935;2026-03-17
+P0010;Cleuza Silva Carvalho;617.372.838-69;Mateus Leme;2023-03-21;ativo;(31) 95696-1510;2026-04-14
+P0773;Ana Martins Alves;400.250.337-57;Itauna;2023-07-14;ativo;(31) 93043-8554;2026-05-28
+P0691;Maria Martins Oliveira;286.566.486-47;Florestal;2021-02-21;ativo;(31) 98029-7232;2026-05-17
+P0046;Cleuza Alves Costa;483.883.607-18;Juatuba;2019-10-31;ativo;(31) 98643-8775;2026-05-04
+P0218;Ana Barbosa Almeida;777.846.352-66;Juatuba;2023-01-07;ativo;(31) 91289-3117;2026-05-06
+P0398;Gabriel V. O.;339.394.986-55;Mateus Leme;2021-10-23;ativo;(31) 92021-9455;2026-06-13
+P0567; Marcelo Martins Barbosa ;860.861.181-17;betim;2025-03-18;ativo;(31) 97631-6102;2026-05-12
+P0558;Rodrigo Barbosa Oliveira;917.409.247-38;Sao Joaquim de Bicas;2019-12-01;ativo;(31) 98627-1303;2026-06-16
+P0329;Francisco C. L.;175.882.544-55;Betim;2021-09-17;ativo;(31) 92347-2842;2026-03-27
+P8002;Paulo Pereira Oliveira;342.784.871-50;Betim;2016-01-23;inativo;(31) 93624-8276;
+P0615;Lucas Costa Lopes;184.464.657-99;Para de Minas;2018-03-28;ativo;(31) 92666-4463;2026-03-11
+P0409;Jose Soares Carvalho;196.198.984-66;Florestal;2019-01-24;ativo;(31) 97610-6440;2026-04-21
+P0763;Antonio Souza Ferreira;256.765.123-87;Igarape;2022-10-24;ativo;(31) 96466-8678;2026-03-24
+P0247;Lucas Martins Alves;751.728.647-87;Sao Joaquim de Bicas;2025-04-04;ativo;(31) 98743-1479;2026-05-01
+P0176;Bruno Lima Rodrigues;614.232.184-19;Itauna;2024-12-15;ativo;(31) 91462-9827;2026-05-02
+P0188;Ana Fernandes Almeida;184.663.627-63;Mateus Leme;2021-10-21;ativo;(31) 92585-1770;2026-05-02
+P0390;Luiz Silva Souza;190.730.581-96;Esmeraldas;2022-04-24;ativo;(31) 97701-1220;2026-05-14
+P0173;Francisco F. R.;86889488651;sao joaquim de bicas;2023-10-07;ativo;(31) 95953-5369;2026-04-19
+P0263;Antonio A. A.;58845779641;Para de Minas;2022-10-15;ativo;(31) 98342-1573;2026-06-15
+P0376;Marlene Soares Barbosa;659.681.637-68;Igarape;2019-01-23;ativo;(31) 99089-2999;2026-05-27
+P0295;Joao O. G.;484.234.955-84;Mateus Leme;2022-05-02;ativo;(31) 99889-7696;2026-03-06
+P0186;Carlos Santos Lima;235.687.485-63;Mateus Leme;2022-07-04;ativo;(31) 98122-4444;2026-04-16
+P0686;Joao Ribeiro Gomes;246.640.957-79;Igarape;2021-06-22;ativo;(31) 98192-8280;2026-04-25
+P0651;Gabriel Soares Pereira;67578835512;Igarape;2022-11-06;ativo;(31) 98941-4704;2026-04-01
+P0663;Ana Alves Santos;579.406.481-72;Itauna;2021-12-02;ativo;(31) 93886-9625;2026-05-16
+P0243;Rafael Ribeiro Silva;96393181928;Igarape;2020-05-15;ativo;(31) 99676-5356;2026-05-30
+P0754;Marcelo Lima Ferreira;30826069970;Sao Joaquim de Bicas;2023-08-07;ativo;(31) 99018-7835;2026-04-08
+P0455;Carlos C. A.;61756438127;Igarape;2020-12-05;ativo;(31) 96158-7948;2026-04-04
+P8008;Gabriel Fernandes Lopes;464.962.272-76;Betim;2022-01-16;inativo;(31) 98796-9996;
+P0020;Maria S. B.;338.572.300-40;Itauna;2022-01-09;ativo;(31) 97770-6833;2026-06-01
+P0643;Rafael Carvalho Martins;302.955.999-69;Para de Minas;2024-08-06;ativo;(31) 97395-9592;2026-06-18
+P0371;MARIA LOPES ALVES;418.496.627-45;igarape;2024-10-29;ativo;(31) 91607-6176;2026-03-10
+P0157;Marcos Barbosa Fernandes;49298977011;Para de Minas;2019-05-15;ativo;(31) 96581-4064;2026-03-09
+P0314;Felipe Pereira Rodrigues;27151573386;Betim;2025-07-08;ativo;(31) 92488-9142;2026-05-30
+P0121;Ana Souza Lopes;65772768279;Mateus Leme;2024-07-18;ativo;(31) 99901-1725;2026-04-02
+P0135;Gabriel Lima Carvalho;50611276376;Pitangui;2025-03-08;ativo;(31) 99194-2832;2026-06-09
+P0609;Marcelo Souza Lopes;812.741.688-74;para de minas;2019-05-21;ativo;(31) 91897-9600;2026-06-12
+P0415;Francisco Carvalho Pereira;373.173.373-26;Sao Joaquim de Bicas;2020-01-07;ativo;(31) 97943-6491;2026-03-06
+P0082;Vera Carvalho Alves;73945790865;Igarape;2022-07-16;ativo;(31) 95838-1088;2026-04-16
+P0570;Marlene Pereira Ferreira;169.677.566-43;Betim;2023-02-23;ativo;(31) 99242-1151;2026-03-30
+P0669;Marcos Fernandes Lima;69231127469;Juatuba;2022-03-13;ativo;(31) 99740-7039;2026-03-25
+P0246;Marcos Lopes Alves;75941826228;Itauna;2022-12-25;ativo;(31) 92898-9098;2026-05-15
+P0778;MARCOS GOMES LOPES;671.665.881-92;Para de Minas;2020-02-11;ativo;(31) 98760-3149;2026-04-17
+P0030;Ana S. V.;520.575.638-83;Florestal;2025-01-07;ativo;(31) 92575-6162;2026-03-18
+P0228;VERA RIBEIRO FERREIRA;332.725.339-46;Juatuba;2023-06-06;ativo;(31) 98542-4494;2026-04-07
+P0492;Marcos Gomes Souza;655.915.759-61;Sao Joaquim de Bicas;2019-03-12;ativo;(31) 98440-4280;2026-06-10
+P0762;Vera Silva Martins;322.626.861-72;Igarape;2018-07-14;ativo;(31) 95971-3567;2026-06-08
+P0210;Vera F. S.;570.731.276-78;itauna;2020-05-18;ativo;(31) 92559-7830;2026-03-13
+P0771;Pedro Souza Vieira;545.881.401-77;igarape;2021-09-18;ativo;(31) 98299-2643;2026-06-03
+P0277;Felipe Souza Fernandes;92879027481;Sao Joaquim de Bicas;2019-04-29;ativo;(31) 99616-1121;2026-06-16
+P0759;Marcelo Silva Soares;656.448.653-54;Juatuba;2022-02-28;ativo;(31) 91602-9475;2026-03-21
+P0425;Daniel Pereira Silva;970.331.395-87;florestal;2022-11-24;ativo;(31) 99365-9823;2026-04-16
+P0259;Vera  Rodrigues  Lopes;262.622.107-38;Pitangui;2023-07-17;ativo;(31) 98778-7770;2026-05-09
+P0396;Marcelo Silva Fernandes;799.702.849-25;Betim;2018-05-29;ativo;(31) 97648-4752;2026-03-14
+P0624;Maria Pereira Pereira;530.665.126-69;Igarape;2023-04-03;ativo;(31) 93968-8479;2026-05-26
+P0403;Jose P. S.;704.198.393-36;Itauna;2020-12-19;ativo;(31) 91948-5608;2026-05-09
+P0024;Joao Martins Silva;81518526115;Mateus Leme;2020-03-26;ativo;(31) 92131-6506;2026-05-29
+P0522;Gabriel Gomes Lopes;102.864.479-66;Igarape;2021-02-18;ativo;(31) 94146-9041;2026-03-26
+P0661;Jose S. F.;158.851.613-84;Sao Joaquim de Bicas;2017-12-28;ativo;(31) 98349-8700;2026-05-28
+P0363;Jose  Ribeiro  Ferreira;92397936882;Para de Minas;2023-03-07;ativo;(31) 98800-8224;2026-05-03
+P0776;Marcelo Alves Costa;854.135.523-10;Esmeraldas;2019-04-14;ativo;(31) 93960-2215;2026-04-02
+P0772;Marlene Martins Costa;36310630625;Juatuba;2018-01-26;ativo;(31) 94444-5152;2026-05-13
+P0718;Daniel Fernandes Lopes;88540896930;Florestal;2018-10-03;ativo;(31) 93249-2151;2026-06-09
+P8001;Luiz Carvalho Martins;700.590.974-21;Pitangui;2017-08-30;inativo;(31) 99370-4234;
+P0021;Sandra F. A.;827.299.600-93;Juatuba;2022-07-09;ativo;(31) 98212-8020;2026-04-29
+P0429;MARCELO VIEIRA MARTINS;517.293.394-20;Juatuba;2024-10-10;ativo;(31) 95511-2676;2026-04-22
+P0031;Marcos Lopes Santos;872.757.976-65;sao joaquim de bicas;2021-07-02;ativo;(31) 97609-3962;2026-03-07
+P0457;Cleuza Vieira Barbosa;302.320.746-80;Betim;2018-03-10;ativo;(31) 97479-4727;2026-05-18
+P0720;Rodrigo Fernandes Pereira;25734435398;Mateus Leme;2019-11-10;ativo;(31) 96523-8273;2026-05-02
+P0008;Carlos Costa Rodrigues;63070711436;Pitangui;2024-04-20;ativo;(31) 93585-2208;2026-04-22
+P0234; Luiz Soares Gomes ;58442725555;Pitangui;2021-04-21;ativo;(31) 97782-1445;2026-05-11
+P8021;Bruno Fernandes Lima;814.686.634-64;Itauna;2016-04-27;inativo;(31) 94257-9854;
+P0027;Marcos Ribeiro Gomes;395.586.221-88;Betim;2023-10-21;ativo;(31) 91297-4937;2026-06-02
+P0344;Vera Oliveira Rodrigues;16084811882;Pitangui;2020-09-03;ativo;(31) 98394-5208;2026-03-30
+P0166;Jose Fernandes Pereira;652.216.304-61;Betim;2020-10-25;ativo;(31) 95183-1281;2026-03-29
+P0798;Maria Silva Fernandes;689.203.820-94;Esmeraldas;2024-03-11;ativo;(31) 91195-4483;2026-04-04
+P9013;Cleuza G. L.;77110863578;SAO JOAQUIM DE BICAS;2024-06-10;ativo;(31) 93822-2830;2026-04-19
+P0782;Maria Souza Lopes;70671722987;Florestal;2024-09-28;ativo;(31) 99944-4185;2026-05-14
+P0575;Bruno Soares Oliveira;252.104.686-50;Itauna;2022-05-16;ativo;(31) 93244-9982;2026-04-29
+P0766;Rodrigo Alves Oliveira;135.153.393-47;Juatuba;2023-04-08;ativo;(31) 94620-4182;2026-06-14
+P0225;Gabriel Soares Pereira;120.865.629-75;Sao Joaquim de Bicas;2023-12-10;ativo;(31) 94267-5020;2026-03-10
+P8027;Antonio Soares Ferreira;715.675.393-76;Igarape;2018-10-04;inativo;(31) 95024-7692;
+P0211;Marlene Vieira Oliveira;71758293037;JUATUBA;2023-12-27;ativo;(31) 91212-1091;2026-05-18
+P0605;Carlos Rodrigues Ferreira;28090651529;Mateus Leme;2022-07-01;ativo;(31) 94524-4637;2026-06-15
+P0327;Vera Gomes Oliveira;424.677.231-65;Juatuba;2020-07-10;ativo;(31) 97051-7004;2026-04-29
+P8026;Bruno Pereira Silva;263.699.442-55;Pitangui;2021-05-27;inativo;(31) 94678-9792;
+P0520;Maria Vieira Ferreira;639.730.591-18;Para de Minas;2023-12-30;ativo;(31) 98079-3259;2026-03-22
+P0412;Marcos Lopes Pereira;118.374.866-38;Florestal;2018-11-30;ativo;(31) 94244-1647;2026-03-27
+P0227;Paulo Soares Lima;173.295.292-58;Betim;2018-10-19;ativo;(31) 99162-1603;2026-05-28
+P0025;Joao Pereira Gomes;559.129.639-34;Mateus Leme;2020-08-15;ativo;(31) 93417-1774;2026-05-12
+P0410;Daniel Soares Ribeiro;563.672.494-36;Sao Joaquim de Bicas;2024-09-29;ativo;(31) 94949-8793;2026-03-29
+P0241;Daniel Carvalho Alves;615.480.448-66;Sao Joaquim de Bicas;2018-11-04;ativo;(31) 93970-9059;2026-04-05
+P0531;Eduardo Lima Lopes;26666427468;Pitangui;2021-09-02;ativo;(31) 94339-2760;2026-03-30
+P0083;Rafael Martins Soares;75793478648;Pitangui;2024-04-01;ativo;(31) 92895-9155;2026-04-30
+P0012;Eduardo Santos Almeida;81325358836;Pitangui;2021-01-11;ativo;(31) 96959-4444;2026-05-01
+P0361;Lucas Silva Lima;883.122.273-43;Juatuba;2025-04-08;ativo;(31) 94252-8643;2026-06-11
+P0627;Ana Oliveira Carvalho;12995334378;Igarape;2018-12-25;ativo;(31) 95995-9599;2026-05-21
+P0589;Cleuza Silva Alves;542.446.883-90;Para de Minas;2025-04-01;ativo;(31) 91806-9225;2026-05-25
+P0053;Luiz Lima Alves;853.765.563-58;Igarape;2020-04-11;ativo;(31) 92261-4151;2026-06-17
+P0721;Antonio Soares Pereira;528.429.676-76;Florestal;2020-05-02;ativo;(31) 93446-3577;2026-04-24
+P0638;Felipe L. B.;896.598.872-42;Pitangui;2023-11-12;ativo;(31) 97595-2718;2026-03-06
+P0051;Rafael Lopes Souza;49563479120;Juatuba;2021-02-26;ativo;(31) 99321-6290;2026-06-02
+P0659;Sandra Ferreira Barbosa;74393933648;Florestal;2020-05-03;ativo;(31) 99902-3165;2026-03-09
+P0089;Sandra C. S.;11238224925;Igarape;2025-03-18;ativo;(31) 94259-3674;2026-06-13
+P0548;Carlos Pereira Lopes;862.341.461-94;Mateus Leme;2022-10-23;ativo;(31) 99531-5654;2026-03-27
+P0091;Luiz Ferreira Martins;741.751.469-84;Florestal;2018-09-13;ativo;(31) 93900-1808;2026-04-29
+P0151;Cleuza Ferreira Santos;289.146.167-77;Para de Minas;2022-04-13;ativo;(31) 94038-9768;2026-03-26
+P8023;Antonio Costa Soares;596.915.696-56;Betim;2019-09-12;inativo;(31) 93630-5431;
+P0162;Paulo Alves Carvalho;91578524242;Betim;2025-01-05;ativo;(31) 98727-9550;2026-03-25
+P0677;Antonio Rodrigues Ferreira;742.750.396-63;Juatuba;2019-01-13;ativo;(31) 96175-7522;2026-06-13
+P0439;Maria Fernandes Ribeiro;93521215380;Para de Minas;2021-06-28;ativo;(31) 98847-6098;2026-05-08
+P0238;Eduardo Vieira Lima;347.717.771-43;Pitangui;2024-12-05;ativo;(31) 91563-6314;2026-06-14
+P0529;FRANCISCO SILVA LOPES;24662876230;Betim;2023-05-09;ativo;(31) 91941-4270;2026-03-25
+P0438;Paulo Barbosa Rodrigues;106.594.448-52;Para de Minas;2023-04-25;ativo;(31) 92638-4313;2026-03-20
+P0328;Bruno Fernandes Pereira;727.283.817-82;Pitangui;2020-01-30;ativo;(31) 93569-4305;2026-06-06
+P0397;Paulo Vieira Santos;359.566.107-36;Igarape;2018-10-25;ativo;(31) 97678-3055;2026-05-16
+P0115;Carlos Fernandes Vieira;267.536.540-77;Betim;2025-02-25;ativo;(31) 94275-6694;2026-06-01
+P0596;Marlene Fernandes Silva;825.923.370-65;Igarape;2024-08-26;ativo;(31) 98269-4710;2026-03-27
+P0641;Cleuza  Carvalho  Carvalho;45090838285;esmeraldas;2023-12-16;ativo;(31) 97747-5180;2026-04-27
+P0542;Jose Barbosa Barbosa;39545134792;Florestal;2020-02-07;ativo;(31) 96495-1121;2026-06-18
+P0336;Maria Silva Barbosa;666.556.845-26;Pitangui;2025-03-30;ativo;(31) 95097-1770;2026-03-27
+P0055;Gabriel Martins Fernandes;930.589.336-12;Esmeraldas;2020-01-13;ativo;(31) 92969-5754;2026-05-11
+P0725;Francisco Silva Carvalho;15554698459;Florestal;2025-08-02;ativo;(31) 93626-8254;2026-03-06
+P0197;Maria Gomes Carvalho;147.846.388-92;Florestal;2020-08-31;ativo;(31) 95843-7045;2026-05-14
+P0132;Cleuza Lopes Martins;343.295.832-29;Juatuba;2019-10-20;ativo;(31) 97105-6551;2026-03-10
+P0268;CARLOS ALMEIDA SOARES;637.405.661-57;Pitangui;2023-11-22;ativo;(31) 93570-4087;2026-04-15
+P9002;Sandra  Martins  Almeida;93036378091;MATEUS LEME;2021-08-27;ativo;(31) 95672-4090;2026-03-13
+P0621;Felipe Gomes Soares;10335970095;Florestal;2019-11-15;ativo;(31) 91327-5724;2026-05-30
+P0463;Bruno Alves Souza;237.650.466-46;Florestal;2023-06-10;ativo;(31) 92547-5336;2026-03-14
+P0537;Paulo Pereira Costa;973.823.538-87;Igarape;2021-09-05;ativo;(31) 99347-9104;2026-05-07
+P0130;Gabriel Lima Lima;181.857.935-13;Florestal;2020-10-17;ativo;(31) 91741-3500;2026-03-28
+P0172;Lucas Ribeiro Santos;77251820137;Itauna;2019-07-20;ativo;(31) 94431-2128;2026-04-24
+P0637;Ana Lima Carvalho;749.427.429-47;Juatuba;2021-09-01;ativo;(31) 94548-6490;2026-03-22
+P0180;Sandra Fernandes Silva;89477211097;Pitangui;2025-07-04;ativo;(31) 96461-2705;2026-03-11
+P0222;Jose Soares Rodrigues;993.106.134-88;Betim;2022-10-31;ativo;(31) 97260-1635;2026-03-23
+P0009;Marcos Martins Lopes;84886129184;Esmeraldas;2018-10-10;ativo;(31) 97532-8890;2026-04-14
+P0288;Antonio Ferreira Vieira;141.202.909-25;Betim;2023-09-10;ativo;(31) 92157-9627;2026-04-08
+P0346;Rodrigo Rodrigues Alves;810.437.282-79;Esmeraldas;2024-05-19;ativo;(31) 93743-4573;2026-05-31
+P8016;Marcelo Martins Carvalho;485.557.150-33;Betim;2019-06-07;inativo;(31) 95003-6485;
+P0479;Marlene Carvalho Fernandes;636.946.399-37;Esmeraldas;2018-01-27;ativo;(31) 95852-6259;2026-03-11
+P0505;ANA ALVES ALMEIDA;69562413178;Esmeraldas;2019-09-28;ativo;(31) 94420-5786;2026-05-04
+P0300;Eduardo Rodrigues Rodrigues;99996370557;Betim;2018-05-28;ativo;(31) 99350-2819;2026-03-12
+P0080;Cleuza Soares Soares;363.393.447-35;Florestal;2019-09-05;ativo;(31) 94242-1760;2026-04-01
+P0003;Bruno Lopes Vieira;456.310.415-58;Mateus Leme;2020-06-23;ativo;(31) 93506-4201;2026-03-25
+P0707;Marcelo Carvalho Vieira;789.912.995-73;Juatuba;2019-08-05;ativo;(31) 95495-3964;2026-04-19
+P0212;Jose Costa Santos;362.604.606-83;Mateus Leme;2022-05-25;ativo;(31) 94461-2926;2026-06-08
+P0407;Ana Rodrigues Barbosa;236.472.382-32;Mateus Leme;2024-06-20;ativo;(31) 99526-9795;2026-05-16
+P0745;Lucas Lopes Rodrigues;434.331.625-89;Florestal;2021-04-20;ativo;(31) 91253-9188;2026-04-20
+P0452;Paulo  Silva  Pereira;747.829.618-78;Sao Joaquim de Bicas;2019-12-02;ativo;(31) 97403-6045;2026-05-12
+P0512;Gabriel Ribeiro Fernandes;307.876.610-10;Igarape;2023-08-17;ativo;(31) 97145-2537;2026-05-09
+P0007;Paulo Alves Lima;821.119.827-88;Esmeraldas;2024-12-09;ativo;(31) 93538-8087;2026-04-06
+P0735;Gabriel Souza Costa;29215021249;Esmeraldas;2023-06-07;ativo;(31) 98796-5548;2026-05-27
+P0202;Antonio Santos Vieira;64794899333;Sao Joaquim de Bicas;2019-12-22;ativo;(31) 97899-3589;2026-04-15
+P0702;Rafael S. L.;561.288.854-15;Juatuba;2018-06-02;ativo;(31) 93007-9741;2026-03-23
+P0196;Sandra Soares Almeida;541.800.783-54;Igarape;2019-11-19;ativo;(31) 95504-3941;2026-03-17
+P0680;Gabriel  Oliveira  Silva;559.815.889-47;Esmeraldas;2024-09-11;ativo;(31) 95585-8347;2026-06-18
+P8029;Antonio Ribeiro Barbosa;908.541.462-16;Igarape;2017-06-29;inativo;(31) 93057-1473;
+P0784;Eduardo Gomes Gomes;78255435152;Juatuba;2025-01-17;ativo;(31) 95666-7865;2026-03-29
+P0325;Marcos Rodrigues Alves;95698745354;Para de Minas;2021-05-04;ativo;(31) 95860-9199;2026-04-28
+P0404;Eduardo Martins Lopes;888.539.453-56;Sao Joaquim de Bicas;2022-11-19;ativo;(31) 98706-9096;2026-05-21
+P0272;Jose Costa Costa;40934559742;Mateus Leme;2020-03-31;ativo;(31) 93092-2179;2026-03-06
+P0350;Carlos Ribeiro Alves;706.505.388-86;Esmeraldas;2023-07-28;ativo;(31) 98661-4064;2026-03-24
+P0716;Bruno Lopes Lima;747.894.966-78;Sao Joaquim de Bicas;2020-01-07;ativo;(31) 97364-8326;2026-06-11
+P0333;Daniel Martins Fernandes;933.315.982-47;Florestal;2018-10-16;ativo;(31) 93068-5011;2026-06-01
+P9003;FELIPE ALVES VIEIRA;97295758219;SAO JOAQUIM DE BICAS;2018-04-22;ativo;(31) 95866-4897;2026-05-12
+P0580;Sandra Gomes Gomes;198.312.418-39;Sao Joaquim de Bicas;2022-11-03;ativo;(31) 97935-1501;2026-04-28
+P0482;Maria Carvalho Rodrigues;228.669.316-46;Igarape;2020-03-12;ativo;(31) 92374-9446;2026-06-19
+P0250;Maria Souza Souza;402.879.252-70;SAO JOAQUIM DE BICAS;2020-11-25;ativo;(31) 92931-9806;2026-03-23
+P0737;Sandra Barbosa Costa;751.237.327-75;sao joaquim de bicas;2020-12-28;ativo;(31) 95655-4850;2026-03-18
+P0233;Gabriel Vieira Gomes;652.754.578-59;Esmeraldas;2020-04-13;ativo;(31) 95424-4556;2026-03-16
+P0235;Marcelo Santos Lima;62427864995;Betim;2025-06-04;ativo;(31) 98075-7463;2026-06-14
+P0774;Jose Lopes Oliveira;97016145698;Esmeraldas;2021-05-18;ativo;(31) 93256-3346;2026-04-26
+P0448;Gabriel Lopes Vieira;917.759.579-84;Sao Joaquim de Bicas;2023-09-16;ativo;(31) 98035-4599;2026-05-15
+P0226;Marcelo Gomes Ribeiro;506.733.957-63;Itauna;2018-02-27;ativo;(31) 96604-2504;2026-06-15
+P8022;Marlene Santos Lima;122.168.410-98;Para de Minas;2019-10-31;inativo;(31) 97280-8341;
+P0028;Luiz Lopes Lima;397.341.598-87;para de minas;2019-08-26;ativo;(31) 97139-8181;2026-06-14
+P8025;Ana Santos Ferreira;631.800.637-69;Esmeraldas;2021-12-10;inativo;(31) 99685-5635;
+P0257;Vera Soares Souza;730.451.149-76;Betim;2023-08-04;ativo;(31) 97045-1806;2026-03-29
+P0644;MARLENE LIMA OLIVEIRA;734.415.515-83;Para de Minas;2020-06-14;ativo;(31) 99095-2334;2026-05-06
+P0516;Bruno C. B.;317.317.890-85;JUATUBA;2020-04-24;ativo;(31) 99504-4609;2026-04-11
+P0599; Daniel Soares Pereira ;313.298.893-19;Juatuba;2023-01-20;ativo;(31) 93106-6313;2026-03-28
+P0499;Luiz Barbosa Soares;31024477029;FLORESTAL;2018-01-03;ativo;(31) 92623-6405;2026-03-12
+P0253; Rafael Santos Costa ;121.550.997-51;Betim;2023-11-15;ativo;(31) 99867-8905;2026-06-03
+P0317;Maria  Costa  Rodrigues;722.419.743-66;Mateus Leme;2022-05-08;ativo;(31) 97074-4096;2026-03-25
+P0656;Cleuza Fernandes Barbosa;690.906.370-36;Mateus Leme;2019-04-23;ativo;(31) 93747-7858;2026-06-11
+P0530;PAULO FERNANDES LIMA;31739928740;Para de Minas;2024-05-13;ativo;(31) 92160-1261;2026-03-10
+P0495;Marlene Alves Martins;747.276.507-50;Igarape;2023-09-03;ativo;(31) 98162-8723;2026-05-01
+P0593;Maria C. V.;764.804.546-49;Igarape;2023-01-20;ativo;(31) 96121-1523;2026-04-26
+P0326;Rafael Ferreira Martins;578.603.910-48;Itauna;2019-11-23;ativo;(31) 93575-9291;2026-05-31
+P0384;Marcos Gomes Gomes;19595715310;Itauna;2024-01-18;ativo;(31) 93609-6950;2026-05-22
+P0584;Maria Lima Santos;964.861.862-93;Mateus Leme;2020-07-26;ativo;(31) 94721-8829;2026-06-10
+P0508;Joao Silva Pereira;692.324.109-61;Itauna;2023-09-10;ativo;(31) 96889-2726;2026-06-11
+P0447;Cleuza Silva Alves;641.240.330-90;PARA DE MINAS;2022-09-27;ativo;(31) 97841-1973;2026-04-24
+P0576;Joao Barbosa Fernandes;256.315.461-56;Betim;2021-01-27;ativo;(31) 96479-4978;2026-03-14
+P0510;Cleuza  Martins  Costa;595.924.304-46;BETIM;2018-03-25;ativo;(31) 96488-4041;2026-03-06
+P0052;Marlene Costa Gomes;393.936.505-54;Igarape;2021-01-19;ativo;(31) 98243-4949;2026-03-15
+P0310;Jose Santos Barbosa;474.165.503-58;Sao Joaquim de Bicas;2022-04-06;ativo;(31) 93380-9970;2026-03-06
+P0474;Paulo Santos Pereira;808.834.522-32;Florestal;2021-11-22;ativo;(31) 94933-1905;2026-06-02
+P0090;Vera Santos Carvalho;337.424.393-90;Mateus Leme;2022-03-31;ativo;(31) 97714-3773;2026-06-02
+P0267;Vera Santos Ribeiro;616.943.940-18;Mateus Leme;2023-01-25;ativo;(31) 96412-1260;2026-04-18
+P0126;Francisco Ribeiro Souza;226.472.865-86;Sao Joaquim de Bicas;2019-04-23;ativo;(31) 93463-2463;2026-05-08
+P0461;Gabriel Fernandes Soares;940.856.792-63;Mateus Leme;2020-07-19;ativo;(31) 99688-7707;2026-06-19
+P0681;Bruno Alves Silva;85618411631;BETIM;2020-05-25;ativo;(31) 99547-2384;2026-03-07
+P0355;Antonio Alves Alves;169.328.774-79;JUATUBA;2018-07-23;ativo;(31) 93406-6556;2026-05-20
+P0650;Gabriel Soares Martins;355.470.766-76;Mateus Leme;2020-12-12;ativo;(31) 98135-5725;2026-05-09
+P0597;Lucas Ferreira Pereira;193.666.399-24;Esmeraldas;2019-03-26;ativo;(31) 94991-1415;2026-04-20
+P0711;Gabriel Barbosa Costa;65764044194;betim;2023-05-17;ativo;(31) 97556-3215;2026-05-13
+P0630;Carlos Soares Oliveira;40044831763;Itauna;2019-08-25;ativo;(31) 98301-1563;2026-04-05
+P0064;Jose Vieira Martins;40729648022;ITAUNA;2019-10-22;ativo;(31) 98117-8349;2026-06-10
+P0026;Vera Barbosa Vieira;749.666.550-38;Betim;2022-09-22;ativo;(31) 93541-4904;2026-06-02
+P0673;ANA RIBEIRO FERREIRA;382.393.142-40;Florestal;2018-08-31;ativo;(31) 92784-8497;2026-05-07
+P0783;Daniel  Rodrigues  Fernandes;30961730895;Esmeraldas;2020-10-08;ativo;(31) 95739-5746;2026-03-23
+P0625;Gabriel Martins Lima;544.462.751-97;Mateus Leme;2018-05-10;ativo;(31) 94447-1135;2026-04-04
+P0601;Cleuza Ribeiro Oliveira;50276078899;Mateus Leme;2020-08-21;ativo;(31) 94917-8338;2026-05-28
+P0544;Rafael Vieira Lopes;796.227.544-25;Pitangui;2023-01-03;ativo;(31) 99241-8480;2026-05-05
+P0484;Felipe C. V.;992.789.950-86;Sao Joaquim de Bicas;2020-01-13;ativo;(31) 96944-5002;2026-06-16
+P0712;Lucas Silva Souza;86578540026;Florestal;2024-02-23;ativo;(31) 92776-6249;2026-06-04
+P9001;Vera F. S.;57073127678;ITAUNA;2020-05-18;ativo;(31) 97297-2112;2026-03-12
+P0744;Pedro Alves Vieira;504.692.327-98;Pitangui;2022-04-17;ativo;(31) 97383-4958;2026-04-02
+P0153;Rodrigo P. S.;28381054691;Sao Joaquim de Bicas;2021-08-12;ativo;(31) 92211-5201;2026-06-01
+P0427; Ana Alves Vieira ;338.766.685-23;Juatuba;2024-02-05;ativo;(31) 99143-7891;2026-05-05
+P0794;Gabriel Pereira Alves;930.200.179-23;Mateus Leme;2022-07-06;ativo;(31) 91543-1349;2026-03-26
+P0120;Cleuza B. A.;314.260.976-22;Esmeraldas;2018-01-25;ativo;(31) 97153-5807;2026-04-23
+P0107;Antonio Lima Lopes;320.932.581-58;Pitangui;2025-01-12;ativo;(31) 97031-6083;2026-04-03
+P0280;Gabriel Vieira Costa;612.232.763-97;Florestal;2024-02-27;ativo;(31) 96301-5686;2026-06-08
+P0602;PAULO OLIVEIRA RODRIGUES;351.245.736-85;Juatuba;2022-01-22;ativo;(31) 92643-9373;2026-03-09
+P0261;Ana Almeida Vieira;769.154.303-70;Juatuba;2021-12-05;ativo;(31) 92978-3488;2026-04-13
+P0019;Antonio Vieira Costa;328.305.481-87;Para de Minas;2022-05-01;ativo;(31) 92435-6413;2026-05-10
+P0362;Vera Costa Carvalho;291.138.445-60;Para de Minas;2022-08-22;ativo;(31) 96324-5967;2026-05-29
+P0167;Pedro Ferreira Vieira;462.832.189-65;Florestal;2021-06-30;ativo;(31) 92654-3572;2026-04-02
+P0292;Bruno Soares Ferreira;79752998645;Mateus Leme;2021-11-25;ativo;(31) 95292-7274;2026-06-19
+P0274;Luiz Soares Barbosa;180.794.568-57;PARA DE MINAS;2024-02-05;ativo;(31) 98608-9456;2026-04-25
+P0634;Cleuza Ribeiro Souza;17243484170;Pitangui;2024-10-11;ativo;(31) 96778-8506;2026-06-11
+P0405;Vera Lopes Silva;599.669.924-33;mateus leme;2018-07-28;ativo;(31) 99513-6712;2026-03-09
+P0401;Francisco Souza Barbosa;937.998.808-98;Betim;2023-04-24;ativo;(31) 94893-9006;2026-05-25
+P0432;Marcelo Ribeiro Vieira;637.690.153-18;Mateus Leme;2018-07-26;ativo;(31) 98881-1543;2026-06-01
+P0694;Paulo Ferreira Oliveira;135.868.591-70;florestal;2019-04-02;ativo;(31) 98123-7020;2026-05-04
+P0320;Rafael Oliveira Ferreira;73145272295;para de minas;2020-09-16;ativo;(31) 92081-4539;2026-04-09
+P0078;Vera Martins Fernandes;34277530315;Itauna;2024-06-27;ativo;(31) 93386-8175;2026-04-06
+P0613;Rodrigo Soares Almeida;481.789.743-13;Mateus Leme;2023-12-26;ativo;(31) 98270-4712;2026-05-24
+P0731; Vera Barbosa Santos ;133.305.521-17;Pitangui;2023-01-05;ativo;(31) 95642-8277;2026-04-05
+P0104;Pedro Ferreira Lopes;132.240.836-36;Betim;2022-12-22;ativo;(31) 95943-5544;2026-04-18
+P0306;Marcos Carvalho Lopes;308.491.219-73;Betim;2023-04-15;ativo;(31) 93009-4608;2026-06-14
+P0693;Cleuza Souza Carvalho;561.773.630-58;Mateus Leme;2018-07-14;ativo;(31) 92278-1966;2026-03-20
+P0559;Paulo S. S.;644.481.236-26;Para de Minas;2024-11-13;ativo;(31) 92045-6208;2026-05-19
+P0216; Cleuza Gomes Souza ;63969117715;Igarape;2021-12-16;ativo;(31) 94643-2304;2026-05-22
+P0477;Ana Martins Fernandes;936.842.529-55;Para de Minas;2024-07-25;ativo;(31) 93459-1266;2026-03-16
+P0550;Luiz Ribeiro Souza;16599269476;Betim;2019-06-29;ativo;(31) 95028-1237;2026-03-06
+P0123;Paulo Gomes Vieira;21468120075;Betim;2021-02-23;ativo;(31) 95859-9168;2026-06-02
+P0321;Joao Santos Rodrigues;81147897765;Pitangui;2018-05-25;ativo;(31) 99819-3362;2026-03-06
+P0122;Vera Vieira Almeida;933.642.894-33;Betim;2018-01-10;ativo;(31) 91451-7708;2026-04-14
+P0273;Joao Rodrigues Alves;32685144545;Mateus Leme;2025-03-16;ativo;(31) 91248-6935;2026-04-30
+P0749;Vera Costa Vieira;86138322067;mateus leme;2020-10-16;ativo;(31) 95416-5316;2026-04-26
+P0013;Ana Soares Lima;910.416.470-97;Pitangui;2020-11-25;ativo;(31) 95028-9475;2026-05-20
+P0504;Sandra Barbosa Lopes;700.444.784-47;Mateus Leme;2019-11-10;ativo;(31) 96911-9075;2026-05-21
+P0073;Pedro Fernandes Pereira;556.238.786-76;Esmeraldas;2018-07-03;ativo;(31) 97012-3011;2026-06-04
+P0450;Daniel  Silva  Silva;210.883.721-22;Igarape;2022-10-01;ativo;(31) 92003-8192;2026-06-03
+P8004;Ana Ribeiro Rodrigues;628.461.815-81;Esmeraldas;2020-03-23;inativo;(31) 98274-3290;
+P0106;Paulo Almeida Carvalho;481.253.971-86;Juatuba;2019-10-01;ativo;(31) 97252-6097;2026-04-15
+P0471;Felipe Gomes Lopes;73578728776;Esmeraldas;2024-02-13;ativo;(31) 97790-7164;2026-04-16
+P0254;Rodrigo Lopes Lima;640.532.693-74;Sao Joaquim de Bicas;2024-10-02;ativo;(31) 99063-1831;2026-05-04
+P0703;Rodrigo Souza Oliveira;796.807.385-50;Para de Minas;2019-11-13;ativo;(31) 99735-1704;2026-05-07
+P0434;Sandra Fernandes Vieira;30733469677;Para de Minas;2018-05-05;ativo;(31) 93062-6338;2026-04-04
+P8012;Eduardo Carvalho Rodrigues;861.662.927-57;Pitangui;2020-09-16;inativo;(31) 97227-3715;
+P0065;Rodrigo Lima Oliveira;29725922863;Juatuba;2021-02-01;ativo;(31) 93395-6483;2026-03-29
+P0590;Antonio Souza Almeida;705.254.109-32;Juatuba;2025-07-16;ativo;(31) 94688-4308;2026-03-20
+P0304;Paulo Silva Carvalho;514.117.386-90;Para de Minas;2021-05-14;ativo;(31) 98891-5835;2026-05-15
+P0617;Marlene Alves Martins;718.605.685-10;Sao Joaquim de Bicas;2021-05-16;ativo;(31) 92738-2698;2026-04-22
+P0736;Marcos Oliveira Fernandes;210.574.448-60;igarape;2020-06-02;ativo;(31) 93749-9255;2026-03-21
+P0322;Carlos Souza Gomes;52059937162;Mateus Leme;2022-12-11;ativo;(31) 99162-8423;2026-03-12
+P0501;Paulo Oliveira Almeida;428.466.955-55;Sao Joaquim de Bicas;2023-09-02;ativo;(31) 99933-4409;2026-04-28
+P0219;Cleuza Vieira Ferreira;148.190.518-51;Florestal;2024-05-15;ativo;(31) 98387-9706;2026-04-11
+P0050;Rafael  Vieira  Almeida;829.694.353-97;betim;2019-11-30;ativo;(31) 99932-2769;2026-06-10
+P0408;Luiz Martins Ferreira;865.220.424-59;Pitangui;2018-02-26;ativo;(31) 92802-5453;2026-06-14
+P0443;Rodrigo Costa Vieira;48921464230;Betim;2021-06-30;ativo;(31) 97246-7362;2026-06-10
+P0358;Rodrigo V. V.;510.859.945-23;Betim;2021-02-16;ativo;(31) 98798-1441;2026-05-02
+P0281;Vera Santos Santos;727.816.931-66;Juatuba;2021-06-11;ativo;(31) 97030-6572;2026-06-08
+P0459;Sandra Vieira Almeida;313.222.281-75;Sao Joaquim de Bicas;2022-08-05;ativo;(31) 96856-5031;2026-04-22
+P0646;Jose Soares Oliveira;494.885.789-71;Juatuba;2022-10-28;ativo;(31) 96574-7925;2026-04-05
+P0140;Gabriel Fernandes Costa;409.214.633-46;Pitangui;2024-09-29;ativo;(31) 99372-2484;2026-06-06
+P0752;Gabriel Pereira Lopes;191.116.891-26;ITAUNA;2022-08-22;ativo;(31) 94138-2691;2026-04-08
+P0137;Pedro Soares Rodrigues;979.527.488-94;Betim;2024-07-17;ativo;(31) 91264-5914;2026-04-29
+P0319;Felipe Souza Almeida;353.971.770-97;Para de Minas;2023-08-04;ativo;(31) 97109-6841;2026-05-26
+P0381;MARLENE PEREIRA OLIVEIRA;33377170755;Itauna;2021-05-29;ativo;(31) 93309-7258;2026-06-06
+P0341;Cleuza Oliveira Silva;70368892125;Para de Minas;2022-10-30;ativo;(31) 92151-3913;2026-03-29
+P0067;Paulo Santos Soares;509.597.802-47;Sao Joaquim de Bicas;2022-09-22;ativo;(31) 98164-9913;2026-05-10
+P0460;Jose Lopes Costa;181.218.513-22;Mateus Leme;2023-09-05;ativo;(31) 97318-6937;2026-06-12
+P0446;Sandra Lima Martins;380.262.559-74;Betim;2024-08-15;ativo;(31) 93815-5721;2026-03-17
+P0747;Lucas Lima Vieira;85665477376;Mateus Leme;2023-04-20;ativo;(31) 97027-9410;2026-06-10
+P0581;Eduardo Silva Carvalho;42360246597;Betim;2018-01-09;ativo;(31) 97465-4251;2026-06-14
+P0032;Cleuza Soares Silva;96158659275;Betim;2019-12-30;ativo;(31) 97450-1504;2026-04-09
+P0271;Bruno Fernandes Lopes;823.905.613-59;Itauna;2021-09-20;ativo;(31) 98675-4936;2026-04-26
+P0150;Pedro Oliveira Almeida;82263527135;Juatuba;2025-01-12;ativo;(31) 96137-9091;2026-03-22
+P0513;Maria Vieira Barbosa;845.192.567-45;Florestal;2019-04-15;ativo;(31) 91390-8914;2026-05-19
+P0168;Eduardo Gomes Costa;63799146551;Igarape;2022-12-12;ativo;(31) 94468-7421;2026-05-19
+P0215;Rafael Rodrigues Fernandes;948.994.590-97;Itauna;2023-11-17;ativo;(31) 92316-7276;2026-04-14
+P0726;Marlene Lima Santos;511.637.952-60;Para de Minas;2025-02-26;ativo;(31) 93512-4174;2026-04-13
+P0797;Pedro Ribeiro Almeida;66483912333;sao joaquim de bicas;2018-08-21;ativo;(31) 93557-1999;2026-03-10
+P0301;Daniel Ferreira Pereira;65613943276;Betim;2019-07-04;ativo;(31) 95637-4056;2026-06-12
+P0111;Francisco Alves Soares;464.528.628-98;Sao Joaquim de Bicas;2019-12-15;ativo;(31) 92416-5928;2026-06-17
+P0200;Lucas Soares Souza;73833836360;Itauna;2025-06-10;ativo;(31) 96115-1199;2026-03-25
+P0155;Rafael Fernandes Rodrigues;237.370.401-70;Pitangui;2023-09-30;ativo;(31) 97627-2800;2026-04-24
+P8020;Rodrigo Costa Rodrigues;941.684.354-87;Para de Minas;2020-08-15;inativo;(31) 94068-2903;
+P0563;Vera Rodrigues Carvalho;882.369.547-30;Mateus Leme;2018-11-24;ativo;(31) 97168-7568;2026-05-03
+P0640;Felipe Ribeiro Rodrigues;875.462.900-38;Igarape;2022-07-03;ativo;(31) 92595-5368;2026-04-02
+P0418;Jose Almeida Costa;97745813290;Mateus Leme;2025-05-05;ativo;(31) 93945-8776;2026-04-18
+P0203;Marcelo Soares Souza;830.274.794-71;Itauna;2024-02-24;ativo;(31) 98196-2621;2026-05-08
+P0087;Luiz Soares Lopes;43073461166;Mateus Leme;2023-05-31;ativo;(31) 95807-9031;2026-06-14
+P0445;Rafael Lopes Almeida;579.789.376-60;Itauna;2023-09-25;ativo;(31) 96206-7686;2026-05-03
+P0124;Paulo Almeida Oliveira;93373085387;Mateus Leme;2020-11-09;ativo;(31) 93807-7536;2026-05-07
+P0356;Marlene Rodrigues Vieira;338.657.648-13;Itauna;2023-02-23;ativo;(31) 97419-9388;2026-03-18
+P0696;Francisco  Costa  Ferreira;963.403.863-25;Para de Minas;2021-09-26;ativo;(31) 97012-5576;2026-05-28
+P0354;Carlos Ribeiro Gomes;434.417.949-96;Esmeraldas;2023-04-08;ativo;(31) 96782-5666;2026-04-13
+P0699;Rodrigo Souza Oliveira;324.374.296-20;Para de Minas;2020-12-30;ativo;(31) 93463-9305;2026-05-11
+P0710;Paulo Oliveira Fernandes;38327127650;juatuba;2019-12-07;ativo;(31) 97950-8931;2026-04-17
+P8015;Felipe Barbosa Costa;255.738.253-58;Juatuba;2017-04-26;inativo;(31) 97497-1749;
+P0156; Antonio Ribeiro Martins ;838.735.525-47;Para de Minas;2018-04-23;ativo;(31) 94538-5184;2026-03-14
+P0792;Bruno Carvalho Costa;965.879.803-91;Sao Joaquim de Bicas;2021-09-03;ativo;(31) 95941-7296;2026-05-20
+P0195;Luiz Rodrigues Costa;148.355.811-25;Juatuba;2020-11-16;ativo;(31) 93442-3876;2026-05-30
+P0528;Paulo Oliveira Silva;396.475.551-71;sao joaquim de bicas;2018-01-13;ativo;(31) 93199-4637;2026-04-26
+P0431;Carlos Almeida Martins;663.132.857-42;Para de Minas;2019-08-24;ativo;(31) 98077-4581;2026-06-03
+P9014;Vera  Carvalho  Gomes;94289177849;PITANGUI;2019-10-07;ativo;(31) 92523-4245;2026-05-18
+P0606;Felipe S. O.;709.770.852-11;Sao Joaquim de Bicas;2022-04-17;ativo;(31) 91685-8827;2026-04-10
+P0500;Carlos Souza Gomes;64619715396;Itauna;2019-08-30;ativo;(31) 96751-8650;2026-04-21
+P0689;Rafael Martins Carvalho;31729780545;Betim;2020-11-17;ativo;(31) 97660-2017;2026-03-15
+P8006;Felipe Almeida Almeida;484.354.103-31;Betim;2022-07-12;inativo;(31) 91153-9427;
+P0685;Daniel Ferreira Alves;727.213.195-58;Para de Minas;2021-11-01;ativo;(31) 93762-3800;2026-05-05
+P0549; Gabriel Souza Costa ;376.718.242-29;Para de Minas;2024-08-28;ativo;(31) 96602-9379;2026-05-13
+P0189;ANTONIO RODRIGUES LOPES;526.299.833-85;Betim;2022-04-16;ativo;(31) 94548-4630;2026-06-03
+P0757;Marlene Ribeiro Alves;355.419.870-69;Sao Joaquim de Bicas;2024-07-24;ativo;(31) 97976-7017;2026-06-01
+P0654;Luiz Santos Rodrigues;25012119454;Igarape;2018-01-26;ativo;(31) 98115-2492;2026-04-03
+P0502;Eduardo Oliveira Silva;869.447.517-85;Esmeraldas;2023-04-02;ativo;(31) 91306-9501;2026-06-15
+P0498;Sandra Costa Fernandes;29316250777;Igarape;2020-08-15;ativo;(31) 99302-9219;2026-04-15
+P0741;Marcelo Soares Carvalho;455.126.930-21;Betim;2019-05-10;ativo;(31) 91414-5543;2026-05-08
+P0730;Joao Pereira Lopes;48973447535;Betim;2025-01-29;ativo;(31) 98043-5006;2026-05-01
+P0072;Daniel Alves Santos;25166781078;Juatuba;2019-12-13;ativo;(31) 91175-6519;2026-04-25
+P0511;Carlos Alves Barbosa;60119940655;Pitangui;2022-01-06;ativo;(31) 91027-2064;2026-05-20
+P0588;Lucas G. A.;93028234470;Mateus Leme;2020-05-11;ativo;(31) 98492-3340;2026-06-11
+P0040;Ana Fernandes Gomes;755.715.613-54;Sao Joaquim de Bicas;2025-01-30;ativo;(31) 96449-1464;2026-04-05
+P0147;Gabriel Ferreira Costa;838.690.644-66;Juatuba;2023-07-24;ativo;(31) 92589-1271;2026-03-24
+P0193;ANTONIO RODRIGUES CARVALHO;130.290.355-50;Itauna;2018-11-10;ativo;(31) 93895-7271;2026-06-18
+P0242;Ana Lima Costa;79133240364;Mateus Leme;2023-01-30;ativo;(31) 91754-6672;2026-04-03
+P0399;Rafael Lopes Gomes;970.943.988-33;Pitangui;2023-01-24;ativo;(31) 98428-1032;2026-04-27
+P0556;Cleuza Rodrigues Ribeiro;34468888660;Juatuba;2021-11-28;ativo;(31) 92049-4530;2026-06-03
+P0761;Bruno  Silva  Costa;87316574787;Esmeraldas;2025-01-18;ativo;(31) 93835-7264;2026-06-13
+P0413;Paulo Pereira Alves;24056515068;Mateus Leme;2023-02-25;ativo;(31) 99891-7429;2026-04-04
+P0449;Antonio Santos Vieira;56648976234;Pitangui;2021-02-13;ativo;(31) 91546-3400;2026-03-23
+P0419; Antonio Oliveira Martins ;53025230823;Juatuba;2022-03-19;ativo;(31) 94717-1198;2026-05-07
+P0539;Rodrigo Ferreira Rodrigues;476.893.502-78;Juatuba;2019-07-21;ativo;(31) 95138-6805;2026-06-07
+P0339;Lucas Lima Pereira;99024268187;Igarape;2018-09-06;ativo;(31) 99818-7093;2026-03-19
+P0764;Rodrigo Ribeiro Fernandes;613.841.634-86;Florestal;2021-06-27;ativo;(31) 94340-4821;2026-04-17
+P0190;Antonio M. R.;833.503.453-75;Florestal;2022-01-28;ativo;(31) 98041-8449;2026-04-09
+P0367;Ana Pereira Pereira;282.894.270-97;Pitangui;2023-11-19;ativo;(31) 93077-4831;2026-06-03
+P0647;Rodrigo  Martins  Soares;213.756.974-82;Esmeraldas;2021-05-09;ativo;(31) 99378-8580;2026-04-26
+P0692;Vera Ribeiro Almeida;992.684.487-32;Juatuba;2019-04-26;ativo;(31) 97358-9372;2026-06-03
+P0270;Carlos Gomes Alves;882.131.557-61;Mateus Leme;2023-07-06;ativo;(31) 96668-4198;2026-04-26
+P0174;Eduardo Martins Almeida;616.689.326-54;Esmeraldas;2022-10-09;ativo;(31) 92167-4720;2026-04-13
+P0187;Daniel Lima Gomes;11141572997;Florestal;2024-10-07;ativo;(31) 96054-9495;2026-04-23
+P8005;Jose Oliveira Alves;962.947.132-96;Itauna;2016-01-31;inativo;(31) 94462-6339;
+P0116;Francisco A. S.;369.291.374-78;Juatuba;2024-12-25;ativo;(31) 96984-2576;2026-05-21
+P0592;Marcelo Barbosa Oliveira;920.705.708-74;Florestal;2020-01-28;ativo;(31) 98995-2415;2026-05-24
+P0163;Ana Gomes Oliveira;571.312.626-26;Para de Minas;2024-07-05;ativo;(31) 92426-6704;2026-04-21
+P0004;Marcelo Lima Silva;53836144999;Sao Joaquim de Bicas;2018-02-28;ativo;(31) 98147-9130;2026-06-01
+P0626;EDUARDO FERNANDES LIMA;875.256.160-66;Mateus Leme;2022-03-01;ativo;(31) 93489-1334;2026-04-04
+P0248;Paulo Gomes Lopes;615.473.634-94;itauna;2021-09-05;ativo;(31) 98841-3952;2026-04-14
+P0543;RODRIGO COSTA PEREIRA;390.105.707-61;Igarape;2018-08-06;ativo;(31) 93432-8087;2026-03-06
+P0294;Carlos Almeida Ferreira;223.895.498-19;Florestal;2018-01-09;ativo;(31) 97029-6507;2026-06-08
+P0652;Marcos Oliveira Rodrigues;343.673.287-47;Itauna;2020-09-26;ativo;(31) 94858-7897;2026-04-02
+P0751;Eduardo Barbosa Carvalho;820.958.148-22;Mateus Leme;2025-05-10;ativo;(31) 93120-1696;2026-05-08
+P0678;Antonio Souza Lima;454.480.920-81;Betim;2018-09-10;ativo;(31) 93651-8704;2026-03-22
+P0534;Maria Soares Soares;45774756859;SAO JOAQUIM DE BICAS;2022-03-30;ativo;(31) 91824-3028;2026-04-25
+P0256;Daniel Carvalho Vieira;176.314.311-40;Esmeraldas;2023-06-04;ativo;(31) 96478-9082;2026-03-28
+P0127;Felipe Ribeiro Ferreira;513.282.196-34;Sao Joaquim de Bicas;2021-05-10;ativo;(31) 92472-8946;2026-03-08
+P0098;Eduardo Alves Gomes;138.431.773-24;Esmeraldas;2025-01-05;ativo;(31) 97840-6440;2026-03-30
+P0719;Bruno Rodrigues Silva;162.750.739-25;Pitangui;2020-06-09;ativo;(31) 99745-4377;2026-05-04
+P0532;Antonio Fernandes Oliveira;30544188893;Sao Joaquim de Bicas;2021-03-28;ativo;(31) 98380-3942;2026-04-29
+P0352;Francisco Fernandes Gomes;808.296.288-33;Juatuba;2020-06-18;ativo;(31) 98155-3455;2026-06-19
+P0616;Jose Lima Rodrigues;899.660.655-15;Sao Joaquim de Bicas;2022-10-12;ativo;(31) 93240-7741;2026-06-02
+P0456;Luiz Pereira Alves;572.359.266-15;Betim;2019-10-28;ativo;(31) 91276-4283;2026-04-01
+P9009; Gabriel Oliveira Gomes ;45796090229;ESMERALDAS;2024-03-21;ativo;(31) 92763-8544;2026-03-18
+P0603;Joao Rodrigues Oliveira;61350551947;Pitangui;2021-03-10;ativo;(31) 91870-8767;2026-06-19
+P0665;Marcos F. O.;214.967.963-38;Mateus Leme;2019-11-21;ativo;(31) 94042-6104;2026-04-30
+P0538;Marcelo Almeida Barbosa;37842667915;Juatuba;2024-05-05;ativo;(31) 92218-5524;2026-04-30
+P0382;Francisco Carvalho Fernandes;453.827.908-87;Pitangui;2022-09-02;ativo;(31) 96782-6365;2026-04-05
+P0628;Luiz A. S.;48579457731;Pitangui;2019-05-17;ativo;(31) 99678-5388;2026-03-13
+P0063;Felipe Ferreira Carvalho;630.678.349-78;Itauna;2025-07-11;ativo;(31) 98709-4233;2026-06-02
+P0786;Sandra  Souza  Silva;308.481.934-86;Betim;2020-11-24;ativo;(31) 99440-1737;2026-03-27
+P0058;PAULO VIEIRA ALVES;676.502.872-53;Itauna;2025-02-19;ativo;(31) 98314-2754;2026-05-17
+P0283;Rafael Almeida Lopes;706.910.669-28;Para de Minas;2020-03-31;ativo;(31) 94029-4765;2026-03-25
+P0062;Carlos Martins Lopes;94952182985;Itauna;2019-02-27;ativo;(31) 94787-7835;2026-06-12
+P0338;Paulo Lima Pereira;811.402.672-68;Igarape;2023-09-23;ativo;(31) 97544-1615;2026-05-18
+P0610;Carlos Alves Alves;495.184.663-54;Itauna;2022-11-21;ativo;(31) 98053-2654;2026-03-26
+P0791;Eduardo Costa Pereira;814.979.576-15;Para de Minas;2023-08-06;ativo;(31) 93589-2438;2026-04-12
+P0266;Maria Ribeiro Soares;12323330776;betim;2019-05-04;ativo;(31) 99256-1266;2026-06-10
+P0524;Carlos  Vieira  Barbosa;882.716.208-20;Sao Joaquim de Bicas;2023-11-08;ativo;(31) 98947-1045;2026-04-04
+P0095;Lucas Vieira Lopes;29937423828;Sao Joaquim de Bicas;2025-07-02;ativo;(31) 98081-3488;2026-03-17
+P0489;Ana Pereira Oliveira;16562481548;Esmeraldas;2025-07-26;ativo;(31) 95116-6844;2026-05-07
+P0043;Marlene Gomes Souza;636.803.147-21;Sao Joaquim de Bicas;2023-08-30;ativo;(31) 96041-3078;2026-06-02
+P0337;Marlene Pereira Almeida;803.489.160-47;Sao Joaquim de Bicas;2021-07-12;ativo;(31) 94192-5301;2026-03-25
+P0614;Maria Soares Ferreira;372.994.208-71;Igarape;2022-06-05;ativo;(31) 94610-3488;2026-05-16
+P0411;Sandra Oliveira Lima;476.950.508-43;Igarape;2020-02-23;ativo;(31) 93394-4462;2026-03-16
+P0117;Sandra Pereira Gomes;389.382.323-26;Sao Joaquim de Bicas;2021-06-10;ativo;(31) 95344-3616;2026-04-30
+P0324;Rafael Rodrigues Martins;223.349.248-21;Florestal;2020-05-27;ativo;(31) 97272-6010;2026-05-28
+P0607;Felipe Santos Barbosa;41460847611;Juatuba;2023-06-13;ativo;(31) 97725-6637;2026-06-01
+P0368;Rodrigo Silva Soares;281.326.507-57;Florestal;2019-04-03;ativo;(31) 92473-9004;2026-06-08
+P9006;JOSE MARTINS FERREIRA;63938222873;BETIM;2020-07-19;ativo;(31) 95995-9872;2026-03-27
+P0527;Maria Barbosa Costa;572.461.378-97;Para de Minas;2022-02-15;ativo;(31) 91698-4039;2026-05-15
+P0119;Marlene Silva Barbosa;115.607.648-19;Juatuba;2024-01-31;ativo;(31) 96923-6119;2026-06-14
+P0289;Vera S. R.;94740787824;Igarape;2018-05-31;ativo;(31) 91914-6353;2026-04-28
+P0560;Joao Fernandes Barbosa;33631146465;Esmeraldas;2025-03-29;ativo;(31) 94487-5591;2026-04-14
+P0069;Antonio Oliveira Soares;443.663.983-37;Igarape;2023-04-13;ativo;(31) 96054-2900;2026-04-05
+P0639;Joao Ferreira Vieira;171.596.792-87;para de minas;2023-04-30;ativo;(31) 93499-4672;2026-04-13
+P0518;Pedro Silva Almeida;110.545.238-82;Betim;2021-01-12;ativo;(31) 96972-4746;2026-06-03
+P0373;Bruno Pereira Costa;222.470.268-83;Mateus Leme;2019-05-16;ativo;(31) 92417-6896;2026-04-05
+P0569;Sandra Vieira Costa;410.807.275-59;Itauna;2019-09-09;ativo;(31) 94748-9376;2026-04-26
+P0688;Ana Santos Fernandes;138.380.249-38;Betim;2019-12-25;ativo;(31) 97525-7125;2026-04-22
+P0313;Daniel Alves Lima;45115361685;Para de Minas;2025-06-29;ativo;(31) 94354-3367;2026-03-28
+P0149;ANA SOUZA COSTA;92110312336;Itauna;2022-11-22;ativo;(31) 93879-9209;2026-06-07
+P0296;RAFAEL OLIVEIRA FERNANDES;299.666.347-35;Pitangui;2023-05-01;ativo;(31) 93806-5475;2026-05-11
+P0714;Daniel Barbosa Ferreira;657.839.408-12;Sao Joaquim de Bicas;2019-04-21;ativo;(31) 94018-7976;2026-04-01
+P0453;Eduardo Oliveira Fernandes;151.967.132-49;Sao Joaquim de Bicas;2020-12-06;ativo;(31) 95415-9863;2026-05-29
+P0229;Felipe Alves Almeida;494.717.437-34;Para de Minas;2021-03-14;ativo;(31) 95380-1255;2026-05-18
+P0649;Vera Santos Ferreira;28716252673;Mateus Leme;2025-03-14;ativo;(31) 92536-1400;2026-05-01
+P0483;Marcos Carvalho Carvalho;765.311.759-83;Mateus Leme;2021-11-08;ativo;(31) 91807-1287;2026-05-15
+P0417; Bruno Almeida Oliveira ;514.260.115-91;Betim;2025-04-05;ativo;(31) 95711-7028;2026-06-06
+P0136;Joao Oliveira Martins;232.661.687-85;Juatuba;2018-05-13;ativo;(31) 94782-9194;2026-05-12
+P0359;Sandra Gomes Vieira;935.207.620-72;Mateus Leme;2020-02-21;ativo;(31) 92957-2341;2026-06-03
+P0493;Francisco Vieira Ferreira;999.288.792-93;Igarape;2022-10-02;ativo;(31) 95103-7518;2026-06-19
+P0587;Joao Souza Pereira;989.939.692-32;Florestal;2020-10-20;ativo;(31) 94470-8847;2026-06-18
+P0015;Lucas Fernandes Oliveira;67759153351;Florestal;2018-05-14;ativo;(31) 91440-4536;2026-04-25
+P0182;Maria Almeida Souza;17985239161;Juatuba;2023-12-12;ativo;(31) 92577-1556;2026-04-07
+P0037;Ana Lima Fernandes;999.725.650-19;Florestal;2022-12-29;ativo;(31) 98372-5186;2026-06-03
+P0595; Marcelo Rodrigues Vieira ;665.886.752-62;Pitangui;2019-02-06;ativo;(31) 91238-9919;2026-06-16
+P0467;Bruno Vieira Lima;310.524.991-10;Itauna;2019-10-14;ativo;(31) 98566-6882;2026-04-18
+P0206;Joao Ribeiro Souza;868.718.230-84;Sao Joaquim de Bicas;2019-11-17;ativo;(31) 97846-5403;2026-03-07
+P0545;Gabriel Rodrigues Vieira;474.609.762-44;Esmeraldas;2023-03-25;ativo;(31) 97190-3761;2026-03-09
+P0276;Joao Lima Vieira;93121318565;Igarape;2025-05-03;ativo;(31) 91562-3417;2026-04-04
+P0016;Bruno Rodrigues Fernandes;563.781.328-53;Sao Joaquim de Bicas;2025-07-31;ativo;(31) 99117-2768;2026-04-05
+P0709;Cleuza Vieira Silva;655.147.840-85;sao joaquim de bicas;2021-04-13;ativo;(31) 98876-9106;2026-03-10
+P0029;ANTONIO SOUZA ALMEIDA;57751811389;Esmeraldas;2020-05-02;ativo;(31) 98432-3145;2026-05-11
+P0572;Ana Ferreira Santos;46954546582;Mateus Leme;2021-02-15;ativo;(31) 94837-1796;2026-03-14
+P0389;Maria Santos Santos;339.709.221-38;Igarape;2023-06-28;ativo;(31) 92224-3252;2026-05-09
+P0785;Carlos  Carvalho  Pereira;101.780.694-95;Pitangui;2021-10-23;ativo;(31) 94174-4020;2026-06-06
+P0674;Marcos Lopes Souza;437.582.323-80;Igarape;2018-05-27;ativo;(31) 95248-6634;2026-03-12
+P0496;Luiz Soares Rodrigues;953.627.811-39;Sao Joaquim de Bicas;2021-05-11;ativo;(31) 93944-4124;2026-05-18
+P0770;Paulo Barbosa Barbosa;577.211.446-91;Pitangui;2020-06-08;ativo;(31) 96029-2403;2026-05-27
+P0146;Pedro Barbosa Gomes;967.484.583-39;Pitangui;2019-06-10;ativo;(31) 98618-3814;2026-04-02
+P0488;Ana Souza Ferreira;404.915.680-63;Betim;2024-10-23;ativo;(31) 96366-3426;2026-06-17
+P0795;Daniel Soares Santos;585.843.839-77;Igarape;2020-04-25;ativo;(31) 99346-3715;2026-05-24
+P0437;Cleuza Santos Costa;717.438.775-69;Igarape;2023-04-02;ativo;(31) 92390-8239;2026-05-09
+P0728;Gabriel Pereira Lopes;811.405.849-51;Pitangui;2023-07-19;ativo;(31) 91558-8780;2026-05-04
+P0084;Rodrigo Pereira Alves;616.881.554-41;Para de Minas;2018-07-01;ativo;(31) 92850-6307;2026-04-15
+P0428;MARCOS BARBOSA OLIVEIRA;545.778.655-56;Mateus Leme;2020-01-13;ativo;(31) 95806-3368;2026-05-02
+P0370;Lucas Souza Ferreira;682.786.196-28;Mateus Leme;2019-07-13;ativo;(31) 99885-7060;2026-05-06
+P8010;Gabriel Pereira Carvalho;715.150.404-32;Pitangui;2020-11-04;inativo;(31) 95139-7092;
+P0331; Ana Lima Fernandes ;841.669.107-48;Itauna;2018-09-29;ativo;(31) 97359-3852;2026-05-08
+P0042;FRANCISCO RIBEIRO LIMA;955.265.939-45;Mateus Leme;2021-07-16;ativo;(31) 92735-3729;2026-04-06
+P0470;Lucas Fernandes Silva;294.406.723-47;Sao Joaquim de Bicas;2020-06-20;ativo;(31) 95936-3340;2026-05-25
+P0564;Lucas Costa Barbosa;534.540.242-66;Igarape;2018-01-10;ativo;(31) 98641-8271;2026-04-07
+P0787;Daniel Carvalho Martins;60543593221;Betim;2021-06-30;ativo;(31) 98130-6114;2026-04-14
+P0675;Gabriel Ribeiro Rodrigues;660.340.922-40;Sao Joaquim de Bicas;2018-08-15;ativo;(31) 98388-7039;2026-06-17
+P0760;Felipe Alves Vieira;972.957.582-19;Sao Joaquim de Bicas;2018-04-22;ativo;(31) 91520-7745;2026-04-11
+P0001;Marcelo Alves Silva;95430784617;BETIM;2019-07-03;ativo;(31) 95577-2633;2026-06-16
+P0191;Marlene R. V.;175.211.646-84;Mateus Leme;2024-06-16;ativo;(31) 99565-1560;2026-03-19
+P0562;Vera S. P.;937.448.570-81;Juatuba;2023-09-21;ativo;(31) 93226-6892;2026-05-26
+P0635;Carlos Silva Fernandes;19327339967;Sao Joaquim de Bicas;2025-02-20;ativo;(31) 98666-1495;2026-05-27
+P0185;Rafael Rodrigues Silva;217.243.345-25;Juatuba;2020-03-03;ativo;(31) 91234-9578;2026-03-18
+P0485;Jose Lopes Vieira;402.530.802-63;Esmeraldas;2021-02-25;ativo;(31) 92367-7003;2026-05-23
+P0365;Carlos Souza Carvalho;514.991.793-68;Florestal;2019-03-08;ativo;(31) 91211-2329;2026-03-21
+P0303;Sandra Lima Lopes;628.742.337-80;Juatuba;2020-10-28;ativo;(31) 98628-9504;2026-04-04
+P0554;Ana Silva Silva;32814880677;Juatuba;2020-10-05;ativo;(31) 99786-2640;2026-06-09
+P0700;Rodrigo Gomes Oliveira;973.239.430-95;Betim;2023-04-11;ativo;(31) 95093-7252;2026-04-28
+P0701;Marcos Pereira Soares;92244376875;Esmeraldas;2018-05-14;ativo;(31) 94881-1742;2026-03-31
+P0209;Eduardo Lima Fernandes;690.656.297-32;Esmeraldas;2019-04-22;ativo;(31) 99230-7697;2026-06-08
+P8003;Sandra Pereira Barbosa;660.481.151-59;Pitangui;2016-06-17;inativo;(31) 98106-5651;
+P0093;Marcos Lopes Martins;821.942.787-25;Juatuba;2021-10-07;ativo;(31) 98190-9404;2026-05-15
+P0045;Paulo Pereira Pereira;861.726.737-84;Betim;2024-12-25;ativo;(31) 96024-3000;2026-04-16
+P0507;Maria Carvalho Pereira;402.237.231-44;Para de Minas;2023-07-06;ativo;(31) 91201-8927;2026-04-11
+P8013;Luiz Ribeiro Carvalho;822.355.222-37;Mateus Leme;2018-06-22;inativo;(31) 96810-8649;
+P0047;Luiz Alves Barbosa;167.930.764-10;Betim;2023-06-24;ativo;(31) 98573-1448;2026-04-06
+P0583;Rodrigo Vieira Lopes;53112478363;Sao Joaquim de Bicas;2020-01-21;ativo;(31) 96899-1435;2026-06-10
+P9010; Eduardo Gomes Gomes ;78255435152;JUATUBA;2025-01-17;ativo;(31) 94149-9688;2026-06-01
+P0375;Gabriel Lima Lima;319.351.511-35;Pitangui;2024-04-19;ativo;(31) 97854-7768;2026-06-07
+P0066;Antonio Barbosa Martins;754.765.438-31;Para de Minas;2025-04-26;ativo;(31) 98904-9313;2026-06-08
+P0658;Antonio Fernandes Alves;404.161.620-20;Igarape;2019-11-27;ativo;(31) 92700-4485;2026-03-13
+P0577;Eduardo Rodrigues Soares;23440273089;PARA DE MINAS;2019-07-16;ativo;(31) 98210-4933;2026-05-04
+P0039;Marcos Fernandes Soares;145.473.530-63;Betim;2024-11-12;ativo;(31) 94224-4632;2026-05-14
+P0265;Vera Martins Fernandes;50932970623;juatuba;2018-04-11;ativo;(31) 91844-1030;2026-04-16
+P0323;Rodrigo Alves Souza;457.533.672-48;Esmeraldas;2020-08-22;ativo;(31) 96693-5016;2026-04-30
+P0473;Maria Pereira Fernandes;592.560.436-23;Igarape;2021-08-28;ativo;(31) 94361-8134;2026-04-11
+P0469;Francisco Costa Carvalho;798.581.265-89;Juatuba;2021-01-25;ativo;(31) 93812-6109;2026-06-18
+P0334;Luiz Carvalho Oliveira;89859598243;Sao Joaquim de Bicas;2018-10-22;ativo;(31) 96452-5571;2026-05-31
+P0612;Ana Costa Silva;448.995.565-89;Juatuba;2022-04-27;ativo;(31) 96870-8880;2026-03-28
+P0035;Sandra C. A.;27373343529;Itauna;2022-09-24;ativo;(31) 91073-1896;2026-06-13
+P0540;Marlene Costa Santos;89899986637;Sao Joaquim de Bicas;2022-04-05;ativo;(31) 93880-7511;2026-04-06
+P0687;Cleuza Almeida Pereira;51516224422;Betim;2019-04-19;ativo;(31) 93415-1305;2026-05-16
+P0430;Eduardo Soares Silva;21759980361;Betim;2020-12-05;ativo;(31) 97181-1748;2026-05-30
+P0054;Bruno Fernandes Silva;420.395.418-76;Itauna;2025-04-27;ativo;(31) 96041-4335;2026-05-09
+P0349;Pedro Soares Soares;321.303.655-68;Sao Joaquim de Bicas;2023-06-17;ativo;(31) 94296-9728;2026-04-03
+P0230;Rodrigo O. V.;29458275365;Florestal;2018-09-13;ativo;(31) 93038-1510;2026-03-10
+P0224;Sandra Carvalho Soares;405.986.616-44;Itauna;2022-05-10;ativo;(31) 93634-1194;2026-04-04
+P0491;Luiz Lopes Soares;196.840.572-95;Juatuba;2021-01-12;ativo;(31) 95759-2510;2026-04-14
+P0112;Jose Costa Carvalho;16247929884;Para de Minas;2022-11-15;ativo;(31) 97361-2088;2026-03-08
+P0611;Marcelo Rodrigues Barbosa;960.314.503-94;betim;2024-09-02;ativo;(31) 91154-8725;2026-05-27
+P0077;Marlene Lima Ribeiro;87855963113;Itauna;2019-07-05;ativo;(31) 91325-6723;2026-03-10
+P0244;Cleuza Vieira Martins;602.688.220-83;Igarape;2020-01-30;ativo;(31) 91594-3337;2026-03-08
+P0383;Carlos G. R.;317.839.945-88;Mateus Leme;2022-01-19;ativo;(31) 96388-8752;2026-05-24
+P0194;Joao Souza Almeida;82613924181;Florestal;2020-06-11;ativo;(31) 93452-3133;2026-05-04
+P0096;Jose Souza Pereira;951.541.515-96;Mateus Leme;2025-08-01;ativo;(31) 93436-7261;2026-04-25
+P0514;Joao Pereira Barbosa;721.329.167-67;Florestal;2025-06-30;ativo;(31) 91811-9278;2026-04-20
+P0414;Marcos Almeida Fernandes;788.467.197-96;Juatuba;2023-08-05;ativo;(31) 95236-8268;2026-04-20
+P0793;Marcelo Soares Lima;755.632.644-72;Pitangui;2022-03-13;ativo;(31) 94250-1946;2026-06-03
+P0394;Paulo Oliveira Lima;368.111.759-55;Para de Minas;2021-12-24;ativo;(31) 98630-1671;2026-04-19
+P0217;Marcos Ferreira Carvalho;933.343.609-99;pitangui;2020-03-18;ativo;(31) 99841-3554;2026-05-12
+P0034;Rafael S. R.;410.384.766-21;Florestal;2019-10-12;ativo;(31) 93479-8459;2026-06-13
+P9005;Rodrigo F. R.;45360932774;IGARAPE;2018-09-10;ativo;(31) 91360-1717;2026-05-10
+P0533;Maria Barbosa Almeida;32822817876;Betim;2022-09-03;ativo;(31) 94381-5238;2026-03-13
+P0038;Jose Santos Lima;192.300.937-40;Itauna;2019-07-05;ativo;(31) 99146-4694;2026-05-07
+P0481;Joao Gomes Souza;530.325.825-27;FLORESTAL;2019-02-09;ativo;(31) 92127-6666;2026-03-11
+P0002;Antonio Martins Lopes;159.473.381-99;Sao Joaquim de Bicas;2025-04-12;ativo;(31) 99023-2776;2026-05-08
+P0181;Lucas Soares Souza;653.277.744-24;Mateus Leme;2019-06-05;ativo;(31) 95102-1673;2026-05-23
+P0308;Gabriel Ribeiro Santos;787.900.776-15;Pitangui;2024-04-09;ativo;(31) 94339-2923;2026-04-02
+P0653;Marlene Fernandes Souza;42365570544;mateus leme;2023-08-13;ativo;(31) 91418-9859;2026-04-12
+P0316;Cleuza Santos Costa;267.397.333-65;Florestal;2021-06-20;ativo;(31) 94605-2049;2026-03-16
+P0753;Antonio Ferreira Vieira;89942131435;Juatuba;2018-10-30;ativo;(31) 98142-2744;2026-05-22
+P0392;Ana Silva Silva;300.998.773-34;Pitangui;2024-03-12;ativo;(31) 99379-9505;2026-03-12
+P0490;Gabriel Souza Oliveira;281.324.739-32;Juatuba;2023-08-11;ativo;(31) 98283-5591;2026-04-03
+P0208;Jose Rodrigues Rodrigues;982.329.471-23;para de minas;2019-04-07;ativo;(31) 96835-9709;2026-03-06
+P0636;Rodrigo Alves Vieira;494.625.841-16;Itauna;2018-05-17;ativo;(31) 94914-5455;2026-03-31
+P0622;Lucas  Fernandes  Ferreira;200.315.986-95;Esmeraldas;2022-07-18;ativo;(31) 97738-4756;2026-04-05
+P0503;Gabriel Costa Oliveira;39367761545;Itauna;2025-06-07;ativo;(31) 96660-5731;2026-03-14
+P0282;Francisco Gomes Almeida;784.848.399-93;Esmeraldas;2025-01-07;ativo;(31) 93634-1188;2026-04-15
+P0110;Joao Barbosa Lopes;695.202.345-93;Para de Minas;2020-01-31;ativo;(31) 93587-5576;2026-04-16
+P0582;Joao Soares Souza;417.424.541-53;Betim;2019-11-04;ativo;(31) 98854-9034;2026-04-17
+P0159;Gabriel Fernandes Barbosa;68294739778;Itauna;2021-09-08;ativo;(31) 91019-2991;2026-03-11
+P0486;Cleuza Costa Lima;538.637.697-72;Esmeraldas;2019-02-03;ativo;(31) 95956-6264;2026-05-07
+P0631;Vera C. G.;942.891.778-49;Pitangui;2019-10-07;ativo;(31) 91558-8076;2026-06-18
+P0378;Ana Lima Martins;553.118.718-46;Itauna;2023-12-31;ativo;(31) 97361-6019;2026-05-04
+P0444;Luiz Oliveira Silva;34420192655;Juatuba;2022-11-02;ativo;(31) 96009-4119;2026-04-20
+P0022;Pedro Vieira Lopes;10840681533;Esmeraldas;2020-08-18;ativo;(31) 99735-5194;2026-03-26
+P0385;Pedro Fernandes Alves;95854285982;Igarape;2019-10-26;ativo;(31) 98092-3687;2026-03-17
+P0183;Felipe Gomes Ferreira;985.239.569-32;Igarape;2025-05-28;ativo;(31) 91512-3281;2026-04-18
+P0049;Francisco Almeida Martins;221.397.266-76;Mateus Leme;2024-02-02;ativo;(31) 97153-1963;2026-04-28
+P0017;Rafael Soares Souza;267.263.188-98;Betim;2021-03-26;ativo;(31) 96516-7811;2026-06-19
+P0579;Marlene Souza Lopes;745.365.131-81;Esmeraldas;2022-12-12;ativo;(31) 95380-2186;2026-03-24
+P0781;Cleuza Gomes Ferreira;533.904.814-41;Esmeraldas;2020-12-06;ativo;(31) 91947-2946;2026-05-07
+P0454; Marcelo Martins Souza ;351.382.172-94;Mateus Leme;2022-10-25;ativo;(31) 92059-9562;2026-04-22
+P0377;Cleuza Soares Vieira;541.364.551-30;Igarape;2021-02-23;ativo;(31) 97331-1707;2026-05-12
+P0546;Felipe Soares Martins;199.584.838-28;Betim;2018-02-11;ativo;(31) 97615-9810;2026-05-09
+P0458;Marlene  Ribeiro  Lima;775.550.106-42;Sao Joaquim de Bicas;2021-03-12;ativo;(31) 94436-5598;2026-06-15
+P0076;Joao Alves Ribeiro;443.849.474-16;BETIM;2020-09-30;ativo;(31) 93038-3302;2026-05-14
+P8007;Cleuza Alves Alves;519.299.203-77;Juatuba;2017-03-01;inativo;(31) 99284-2427;
+P0086;Marcos Gomes Oliveira;598.972.976-75;Igarape;2018-06-25;ativo;(31) 91346-2712;2026-03-07
+P0097;Pedro Vieira Fernandes;473.585.133-63;Para de Minas;2023-03-23;ativo;(31) 95224-5217;2026-03-08
+P0573;Vera Alves Martins;41335210479;Igarape;2018-12-03;ativo;(31) 97987-5791;2026-04-01
+P0332;Rafael  Gomes  Santos;507.329.336-15;Juatuba;2024-01-16;ativo;(31) 99130-9533;2026-05-23
+P0141;Ana Gomes Ribeiro;745.359.690-17;Juatuba;2021-04-16;ativo;(31) 95479-1934;2026-04-11
+P0722;Francisco Silva Carvalho;17139736494;Sao Joaquim de Bicas;2019-04-21;ativo;(31) 95762-8327;2026-04-14
+P0070;Daniel Oliveira Souza;410.647.393-70;Betim;2018-01-07;ativo;(31) 99118-9940;2026-03-30
+P0768;Bruno Carvalho Costa;31689341446;Itauna;2021-06-29;ativo;(31) 94740-4748;2026-04-12
+P0071;Marcos Silva Almeida;59881344046;Pitangui;2019-02-22;ativo;(31) 97735-9475;2026-04-26
+P0424;Felipe Pereira Ribeiro;829.733.660-30;Mateus Leme;2018-11-29;ativo;(31) 94032-1642;2026-06-13
+P0571;Rodrigo Ribeiro Soares;71264356414;Igarape;2022-08-21;ativo;(31) 98585-9409;2026-05-06
+P0727;Marcos Lopes Souza;85617118779;Betim;2018-01-07;ativo;(31) 95109-7415;2026-03-20
+P0521;Vera Oliveira Lopes;16487539727;Mateus Leme;2017-12-17;ativo;(31) 97367-8985;2026-06-14
+P0565;Ana Souza Fernandes;54770957583;Pitangui;2024-01-08;ativo;(31) 92739-3792;2026-05-18
+P0536;Marcos Souza Lopes;339.586.290-68;Juatuba;2021-04-23;ativo;(31) 94473-9284;2026-04-24
+P0165;Marlene Alves Vieira;169.322.546-79;Esmeraldas;2019-02-15;ativo;(31) 93314-8301;2026-04-14
+P0048;DANIEL LOPES FERREIRA;351.826.417-98;Mateus Leme;2024-11-14;ativo;(31) 96551-7185;2026-03-23
+P0400;Rodrigo Carvalho Soares;55679181768;Pitangui;2020-07-19;ativo;(31) 94768-5014;2026-05-03
+P0366;Maria Lima Soares;465.587.228-42;Itauna;2018-11-11;ativo;(31) 97285-8468;2026-03-12
+P0618;Cleuza Lima Santos;13038950324;Sao Joaquim de Bicas;2023-11-08;ativo;(31) 94483-1640;2026-06-02
+P0251; Marcos Costa Gomes ;74174918558;Igarape;2022-05-04;ativo;(31) 94225-9713;2026-05-25
+P0305;Francisco Vieira Barbosa;900.910.585-53;Juatuba;2022-12-16;ativo;(31) 99972-2023;2026-05-03
+P0433;Eduardo Barbosa Oliveira;984.863.667-82;Pitangui;2023-03-21;ativo;(31) 94596-7064;2026-05-04
+P0105;Felipe Carvalho Lima;745.695.295-74;Sao Joaquim de Bicas;2021-05-01;ativo;(31) 97208-4400;2026-04-03
+P0133;Rodrigo Soares Lima;971.665.438-37;Juatuba;2020-08-22;ativo;(31) 96302-3459;2026-03-18
+P0245;Antonio Martins Lopes;58685429320;mateus leme;2024-05-25;ativo;(31) 94780-5320;2026-05-08
+P0213;Sandra Rodrigues Almeida;923.812.428-10;Betim;2024-10-20;ativo;(31) 99406-4496;2026-06-12
+P0557;Eduardo Almeida Oliveira;38658733193;Juatuba;2020-02-04;ativo;(31) 94913-7922;2026-04-29
+P0684;Joao Vieira Ferreira;492.775.911-99;mateus leme;2022-01-03;ativo;(31) 99542-3527;2026-03-25
+P0555;Sandra Ferreira Ribeiro;916.821.317-98;Esmeraldas;2023-03-23;ativo;(31) 96313-6917;2026-06-17
+P0732;Jose Carvalho Carvalho;695.220.744-66;Esmeraldas;2019-03-26;ativo;(31) 99753-6360;2026-06-05
+P0451;Eduardo Alves Vieira;678.389.598-22;JUATUBA;2022-04-22;ativo;(31) 95869-2861;2026-04-18
+P0204;Jose Oliveira Oliveira;814.378.849-79;Para de Minas;2021-06-29;ativo;(31) 96585-5491;2026-03-21
+P0330;Luiz Alves Soares;548.170.792-35;Pitangui;2019-09-05;ativo;(31) 91707-9827;2026-05-16
+P0758;Antonio Costa Carvalho;155.706.177-38;Para de Minas;2024-10-18;ativo;(31) 92559-6457;2026-05-03
+P0655;Jose Santos Rodrigues;904.389.463-30;Florestal;2021-01-04;ativo;(31) 96583-7672;2026-03-06
+P0697;Jose Gomes Oliveira;32282246943;Pitangui;2022-07-04;ativo;(31) 96594-5808;2026-06-05
+P0169;Felipe  Ferreira  Santos;58046833441;Itauna;2020-08-16;ativo;(31) 93343-4954;2026-04-04
+P0311;Joao Vieira Martins;321.759.398-87;Igarape;2019-01-21;ativo;(31) 94521-9121;2026-06-11
+P0402;Bruno Souza Alves;478.530.761-26;Pitangui;2018-07-24;ativo;(31) 94168-6144;2026-04-21
+P0315;MARLENE SOARES RODRIGUES;460.600.795-35;Juatuba;2020-09-15;ativo;(31) 95466-5001;2026-06-02
+P0435;Marcos Alves Silva;18371929659;Esmeraldas;2019-03-04;ativo;(31) 91160-8170;2026-06-02
+P0724;Francisco Santos Fernandes;482.316.315-22;pitangui;2019-06-30;ativo;(31) 91440-4043;2026-05-23
+P0566;Cleuza Costa Lopes;261.302.223-46;Sao Joaquim de Bicas;2018-07-23;ativo;(31) 98332-2968;2026-04-28
+P0468;Marcelo Soares Alves;600.106.125-15;Pitangui;2022-08-27;ativo;(31) 98389-6900;2026-06-08
+P0523;Paulo  Soares  Souza;89880081611;Itauna;2022-06-10;ativo;(31) 95719-6853;2026-04-16
+P0666;Rodrigo Carvalho Lopes;68663344920;Betim;2021-09-09;ativo;(31) 97636-8723;2026-05-30
+P0717;Vera Rodrigues Gomes;439.152.335-72;Esmeraldas;2020-02-18;ativo;(31) 96269-3680;2026-06-10
+P0100;VERA LIMA MARTINS;224.505.598-17;Pitangui;2019-11-15;ativo;(31) 94834-8684;2026-03-12
+P0442;Marcos F. A.;272.431.589-42;Esmeraldas;2021-08-28;ativo;(31) 94137-2714;2026-05-04
+P0585;Cleuza Silva Alves;667.400.957-77;Igarape;2020-03-23;ativo;(31) 99595-8445;2026-06-05
+P0436;Eduardo Costa Vieira;476.867.511-19;Pitangui;2023-11-30;ativo;(31) 93516-3073;2026-06-06
+P0506;Maria Soares Alves;99592096654;Betim;2018-02-28;ativo;(31) 94244-9664;2026-04-29
+P8024;Marlene Santos Vieira;879.339.361-60;Mateus Leme;2018-04-15;inativo;(31) 93501-6337;
+P0102;Marcelo Lima Gomes;19490670642;Pitangui;2019-09-10;ativo;(31) 93810-2841;2026-05-24
+P9012;PEDRO SOARES RODRIGUES;97952748894;BETIM;2024-07-17;ativo;(31) 94390-4709;2026-06-17
+P0285;Gabriel Pereira Ferreira;996.884.959-36;Esmeraldas;2022-11-14;ativo;(31) 91314-1578;2026-06-01
+P0198;Eduardo Oliveira Lopes;232.971.617-83;Para de Minas;2018-08-22;ativo;(31) 92576-5378;2026-03-28
+P0633;Felipe Ferreira Carvalho;73759599396;Mateus Leme;2024-02-10;ativo;(31) 92869-5632;2026-06-10
+P0769;Cleuza Vieira Soares;578.310.399-79;Igarape;2023-06-26;ativo;(31) 92555-2560;2026-05-06
+P0160;Ana Fernandes Fernandes;54930449811;Itauna;2022-01-13;ativo;(31) 94054-2951;2026-04-21
+P0144;Antonio Alves Lima;360.918.810-98;Itauna;2023-11-18;ativo;(31) 91125-2489;2026-04-06
+P0005;Rafael Ribeiro Carvalho;447.437.255-82;Itauna;2025-06-16;ativo;(31) 94255-6377;2026-06-05
+P0695;Gabriel Silva Souza;70990539871;Mateus Leme;2021-05-14;ativo;(31) 91482-6598;2026-04-24
+P0134;Paulo Martins Costa;31292799161;Betim;2019-05-09;ativo;(31) 94735-4098;2026-06-11
+P0706;Jose Fernandes Lima;409.725.804-78;Betim;2025-07-19;ativo;(31) 94850-4136;2026-04-15
+P9015;ANA RODRIGUES SOARES;67884995583;IGARAPE;2022-02-18;ativo;(31) 96367-9906;2026-04-21
+P0426;Vera Santos Costa;728.595.754-46;Igarape;2024-05-08;ativo;(31) 99463-7992;2026-05-29
+P8011;Bruno Ribeiro Soares;996.662.619-57;Sao Joaquim de Bicas;2022-05-14;inativo;(31) 91721-8531;
+P0578;Rafael Alves Ribeiro;14222797538;Pitangui;2019-11-14;ativo;(31) 93219-1095;2026-05-30
+P0671;Sandra Gomes Barbosa;653.381.444-89;juatuba;2018-01-19;ativo;(31) 99206-4604;2026-03-25
+P0255;Antonio Martins Almeida;75036843688;Itauna;2022-04-26;ativo;(31) 97885-3399;2026-05-09
+P0788;Vera Martins Costa;313.683.125-55;Juatuba;2021-03-18;ativo;(31) 91932-2475;2026-05-15
+P0287; Paulo Ferreira Barbosa ;69426273413;Igarape;2022-09-15;ativo;(31) 95529-1542;2026-05-31
+P0374;Luiz Ribeiro Lopes;10477068991;Juatuba;2025-04-16;ativo;(31) 94237-2140;2026-03-11
+P0148; Gabriel Soares Oliveira ;108.217.542-56;Esmeraldas;2020-02-01;ativo;(31) 93395-7941;2026-03-08
+P0779;Paulo Soares Martins;665.804.216-84;Betim;2018-07-21;ativo;(31) 97703-8276;2026-04-20
+P0369;Luiz Oliveira Fernandes;329.370.543-39;Juatuba;2020-06-16;ativo;(31) 99212-7730;2026-04-22
+P0041;Rafael Gomes Oliveira;70861327077;Igarape;2020-08-04;ativo;(31) 92886-6779;2026-03-23
+P0604;Marcelo Pereira Lima;512.961.716-99;SAO JOAQUIM DE BICAS;2023-04-07;ativo;(31) 93571-6785;2026-06-05
+P0125;Gabriel Fernandes Rodrigues;642.907.584-22;Florestal;2021-11-11;ativo;(31) 96101-1124;2026-06-05
+P0178;Marcelo Costa Rodrigues;786.368.880-86;Para de Minas;2019-12-18;ativo;(31) 97652-4768;2026-06-07
+P0553;Bruno Pereira Carvalho;431.530.963-14;Betim;2019-07-04;ativo;(31) 94974-1533;2026-03-07
+P0101;Joao Santos Pereira;327.549.274-36;Para de Minas;2023-09-15;ativo;(31) 93924-8530;2026-03-27
+P0777;Daniel Silva Oliveira;71619132735;Florestal;2025-03-18;ativo;(31) 99947-8589;2026-03-20
+P0129;Daniel Gomes Ribeiro;399.590.458-12;Sao Joaquim de Bicas;2024-11-21;ativo;(31) 96066-6676;2026-06-10
+P0131;Rodrigo P. R.;122.501.366-64;itauna;2023-10-02;ativo;(31) 96958-3875;2026-03-13
+P0748;Ana Rodrigues Ribeiro;613.903.256-27;Pitangui;2024-02-06;ativo;(31) 98201-1763;2026-04-01
+P0278;Eduardo Rodrigues Ferreira;673.717.175-25;Igarape;2021-07-20;ativo;(31) 94169-5249;2026-03-19
+P0240;Joao Pereira Vieira;413.861.525-77;Mateus Leme;2019-10-24;ativo;(31) 93482-2207;2026-04-24
+P0014;Bruno Lopes Vieira;831.745.704-60;Itauna;2024-06-29;ativo;(31) 97893-6329;2026-04-26
+P0509;Marcelo Ferreira Lopes;684.360.516-98;Pitangui;2025-04-15;ativo;(31) 91026-4146;2026-05-14
+P0715;Marcos Lima Ferreira;270.745.569-20;Para de Minas;2019-01-28;ativo;(31) 93696-1845;2026-05-13
+P0416;Luiz Oliveira Fernandes;89330628695;Para de Minas;2020-06-05;ativo;(31) 96277-6683;2026-05-05
+P0223;Carlos Rodrigues Souza;160.353.980-25;Sao Joaquim de Bicas;2018-04-16;ativo;(31) 96879-8071;2026-04-06
+P0406;Marcelo Carvalho Santos;63094161025;Betim;2025-02-05;ativo;(31) 96489-9975;2026-05-31
+P0114;Maria Santos Rodrigues;49492950232;Igarape;2021-08-09;ativo;(31) 93404-8223;2026-04-29
+P0561;Maria Vieira Ribeiro;10942487062;Mateus Leme;2021-04-22;ativo;(31) 91244-3930;2026-06-18
+P0733;Rodrigo Ferreira Rodrigues;45360932774;IGARAPE;2018-09-10;ativo;(31) 91606-7878;2026-04-30
+P0462;Jose Martins Fernandes;429.561.174-42;Betim;2018-04-09;ativo;(31) 99358-4073;2026-06-06
+P8030;Luiz Pereira Alves;490.979.287-26;Betim;2020-10-26;inativo;(31) 97181-4611;
+P0600;Vera Barbosa Silva;306.428.683-45;Sao Joaquim de Bicas;2020-01-17;ativo;(31) 96921-1297;2026-05-25
+P0060;Gabriel Lima Carvalho;226.653.505-28;Mateus Leme;2021-06-10;ativo;(31) 98571-5140;2026-05-04
+P0623;Felipe Gomes Pereira;257.766.467-95;Para de Minas;2021-11-27;ativo;(31) 96604-6909;2026-06-06
+P0142;Luiz Lopes Alves;273.198.696-14;Para de Minas;2018-11-25;ativo;(31) 95126-1020;2026-03-13
+P0164;Paulo Rodrigues Rodrigues;82681841561;Juatuba;2025-05-09;ativo;(31) 99711-8917;2026-06-11
+P0103;Felipe Vieira Martins;236.760.716-39;Betim;2020-07-19;ativo;(31) 94928-2557;2026-05-28
+P0497;Bruno Almeida Ferreira;643.163.518-68;Itauna;2019-07-15;ativo;(31) 92346-9898;2026-04-28
+P0085;ANA RODRIGUES SOARES;678.849.955-83;Igarape;2022-02-18;ativo;(31) 98247-1919;2026-05-09
+P0108;Vera Lopes Barbosa;368.348.241-97;Igarape;2022-04-12;ativo;(31) 98742-1486;2026-04-15
+P0598;Maria Fernandes Santos;16820369391;Para de Minas;2020-03-12;ativo;(31) 94989-2590;2026-05-21
+P0388;Eduardo F. S.;79020512386;Igarape;2023-02-26;ativo;(31) 92091-5843;2026-03-31
+P0387;Marlene Oliveira Lima;849.793.897-12;Esmeraldas;2025-03-11;ativo;(31) 96056-5788;2026-04-22
+P0586;Joao Silva Oliveira;216.526.766-18;Itauna;2023-02-19;ativo;(31) 96237-1512;2026-04-13
+P0360;Marcelo Alves Souza;24573672425;Juatuba;2021-02-17;ativo;(31) 92566-9889;2026-06-05
+P0059;Carlos Martins Lopes;692.193.823-68;Sao Joaquim de Bicas;2018-07-31;ativo;(31) 95903-4001;2026-05-10
+P8014;Joao Pereira Rodrigues;432.300.597-90;Esmeraldas;2018-03-09;inativo;(31) 99689-8088;
+P0364;Gabriel Souza Carvalho;963.144.357-38;Esmeraldas;2023-12-25;ativo;(31) 98468-1139;2026-06-07
+P0214;Pedro Martins Gomes;599.270.859-99;Florestal;2019-07-30;ativo;(31) 98385-8343;2026-04-07
+P0154;Pedro  Lima  Lopes;180.591.709-31;Esmeraldas;2024-03-28;ativo;(31) 97391-2891;2026-03-30
+P0441;Marcos Santos Alves;888.223.921-79;Florestal;2025-01-28;ativo;(31) 93783-5069;2026-06-05
+P0619;Cleuza Gomes Lima;77110863578;Sao Joaquim de Bicas;2024-06-10;ativo;(31) 92469-6970;2026-05-04
+P0739;GABRIEL LIMA SILVA;954.547.750-20;Itauna;2025-02-05;ativo;(31) 93601-1350;2026-04-20
+P0535;FRANCISCO FERREIRA RODRIGUES;432.858.147-82;Florestal;2024-06-28;ativo;(31) 92374-2160;2026-06-10
+P0033;Rafael Carvalho Gomes;51983051757;Mateus Leme;2020-05-17;ativo;(31) 98208-5054;2026-05-31
+P0184;Felipe Rodrigues Martins;785.699.134-51;igarape;2025-04-29;ativo;(31) 93590-8657;2026-03-10
+P0698;Rodrigo Souza Lopes;48579349774;Mateus Leme;2018-02-16;ativo;(31) 93725-4931;2026-04-25
+P0664;Vera Vieira Costa;803.379.940-39;Para de Minas;2025-07-15;ativo;(31) 95721-9852;2026-06-03
+P0299;Carlos Alves Barbosa;74591257650;Sao Joaquim de Bicas;2022-12-27;ativo;(31) 92724-1250;2026-03-18
+P0629;Gabriel Almeida Ribeiro;309.553.654-16;Sao Joaquim de Bicas;2023-11-18;ativo;(31) 92743-7328;2026-05-24
+P0236;Francisco Fernandes Oliveira;126.119.979-89;Igarape;2024-08-17;ativo;(31) 97443-3821;2026-03-06
+P0708;MARCELO ALVES RIBEIRO;72798291771;Igarape;2021-05-02;ativo;(31) 96060-5506;2026-05-08
+P0284;CLEUZA FERNANDES SILVA;909.910.978-64;Esmeraldas;2018-02-06;ativo;(31) 97571-5399;2026-06-04
+P8017;Jose Fernandes Martins;424.743.308-94;Betim;2021-09-20;inativo;(31) 98298-4813;
+P0723;Antonio Lima Rodrigues;32523260528;Igarape;2020-10-26;ativo;(31) 91767-5979;2026-06-19
+P0391;Cleuza Ferreira Almeida;928.383.512-18;Mateus Leme;2024-08-13;ativo;(31) 92605-2154;2026-03-07
+P0487;Cleuza Barbosa Santos;772.322.491-78;igarape;2021-11-01;ativo;(31) 94828-6397;2026-04-19
+P0023;Maria Fernandes Gomes;21733368522;Mateus Leme;2024-11-25;ativo;(31) 91037-2843;2026-04-08
+P0380;Luiz Oliveira Carvalho;44446952437;Para de Minas;2021-01-30;ativo;(31) 98767-5461;2026-04-19
+P0345;Marcelo Martins Ribeiro;79359435350;PITANGUI;2025-04-04;ativo;(31) 94691-1607;2026-04-23
+P0704;Antonio Almeida Lima;588.637.634-45;Igarape;2018-05-09;ativo;(31) 93133-5410;2026-03-07
+P0291;Cleuza Carvalho Lopes;837.932.496-85;Para de Minas;2023-06-27;ativo;(31) 91552-8989;2026-05-08
+P9004;Felipe  Gomes  Soares;10335970095;FLORESTAL;2019-11-15;ativo;(31) 99690-9832;2026-04-10
+P0775;Paulo Lopes Gomes;224.654.898-78;Igarape;2018-02-21;ativo;(31) 97761-9623;2026-03-17
+P0645;ANA BARBOSA SILVA;429.987.996-83;Betim;2020-10-27;ativo;(31) 94526-9048;2026-06-02
+P0676;Ana Soares Silva;322.652.154-89;Itauna;2022-05-20;ativo;(31) 95552-5474;2026-06-16
+P0290;Paulo Lopes Ribeiro;91653455875;Juatuba;2021-05-26;ativo;(31) 98693-5167;2026-05-01
+P0738;Felipe Barbosa Silva;14864587613;Pitangui;2023-02-08;ativo;(31) 92887-1201;2026-04-19
+P0252;VERA SILVA SILVA;898.787.466-70;Pitangui;2018-07-05;ativo;(31) 97588-9100;2026-03-31
+P0177;Carlos Rodrigues Martins;98665672032;itauna;2025-07-13;ativo;(31) 96079-5531;2026-06-19
+P0515;Francisco  Silva  Alves;57057319284;Esmeraldas;2020-01-18;ativo;(31) 91204-4520;2026-03-14
+P0279;RODRIGO SILVA MARTINS;945.516.562-12;Para de Minas;2022-09-22;ativo;(31) 98779-6946;2026-04-06
+P0475;Vera Ribeiro Soares;578.574.136-49;Florestal;2022-05-06;ativo;(31) 98573-9983;2026-03-19
+P0347;Ana Ferreira Rodrigues;34946569419;Igarape;2025-03-20;ativo;(31) 94091-4670;2026-06-09
+P0342;Gabriel Martins Oliveira;788.379.986-40;Esmeraldas;2018-10-29;ativo;(31) 91242-3340;2026-05-15
+P0494;ANTONIO OLIVEIRA SOARES;47459598970;Betim;2024-04-24;ativo;(31) 97378-1683;2026-04-23
+P8018;Joao Ferreira Lopes;699.719.742-18;Florestal;2017-09-23;inativo;(31) 93230-5147;
+P0118;Lucas Soares Souza;948.167.954-76;Igarape;2018-10-08;ativo;(31) 95297-4864;2026-05-24
+P0044;Marcos Rodrigues Pereira;558.955.653-89;Juatuba;2020-12-11;ativo;(31) 93362-1404;2026-03-11
+P0525;Rafael Gomes Costa;711.555.310-32;Sao Joaquim de Bicas;2023-04-13;ativo;(31) 96111-1879;2026-04-08
+P0799;Marcos V. P.;855.439.103-61;Pitangui;2022-09-12;ativo;(31) 93928-7775;2026-04-09
+P0734;Eduardo Ribeiro Gomes;99894912443;Betim;2024-04-30;ativo;(31) 98643-9135;2026-03-17
+P0128;Ana Silva Martins;75545136263;Juatuba;2018-08-12;ativo;(31) 91724-6620;2026-03-28
+P0386;Joao Pereira Pereira;498.675.156-40;Esmeraldas;2023-01-13;ativo;(31) 91678-8895;2026-06-04
+P0420;Gabriel Carvalho Lopes;111.384.510-55;IGARAPE;2022-04-01;ativo;(31) 99538-4324;2026-05-06
+P0109;Marcos Alves Alves;912.327.266-34;Florestal;2023-08-09;ativo;(31) 98183-9643;2026-05-03
+P0139;Antonio Alves Santos;757.452.237-86;Para de Minas;2020-07-24;ativo;(31) 91372-6599;2026-05-09
+P0541;Lucas Silva Carvalho;51394472366;Florestal;2018-03-26;ativo;(31) 94610-7220;2026-04-17
+P0249;Marlene Oliveira Lima;186.717.425-90;Pitangui;2018-05-09;ativo;(31) 97591-3669;2026-04-28
+P0379;Paulo Alves Silva;668.118.630-42;Pitangui;2019-03-07;ativo;(31) 91216-3090;2026-05-24
+P0690;Paulo Pereira Barbosa;59916081041;Mateus Leme;2021-05-16;ativo;(31) 99974-6270;2026-03-30
+P0099;Maria Fernandes Silva;72997383662;Igarape;2023-01-02;ativo;(31) 91436-9460;2026-05-03
+P0476;Francisco Gomes Ferreira;337.818.587-39;Igarape;2023-08-13;ativo;(31) 93671-5946;2026-04-04
+P0740;Eduardo Soares Souza;35546370485;Igarape;2022-05-15;ativo;(31) 93376-9948;2026-04-29
+P0335;Eduardo Almeida Souza;40140298433;para de minas;2021-09-21;ativo;(31) 92363-2777;2026-04-04
+P0657;Rafael Pereira Almeida;869.262.850-93;Igarape;2023-02-12;ativo;(31) 93265-9164;2026-06-07
+P0642;Pedro Ferreira Oliveira;714.108.314-30;Itauna;2021-05-06;ativo;(31) 92672-9209;2026-03-25
+P0264;Gabriel Alves Oliveira;438.982.398-58;Mateus Leme;2018-03-20;ativo;(31) 92170-6638;2026-05-18
+P0260;Marcelo Ribeiro Soares;969.212.443-85;Mateus Leme;2024-02-19;ativo;(31) 96283-3558;2026-04-02
+P0179;Bruno Martins Oliveira;822.329.847-81;Igarape;2023-11-05;ativo;(31) 92750-7700;2026-04-30
+P8009;Luiz Pereira Carvalho;776.911.630-51;Sao Joaquim de Bicas;2020-06-05;inativo;(31) 98235-4680;
+P0800;JOSE FERNANDES RIBEIRO;27813828360;Pitangui;2018-09-12;ativo;(31) 98609-5343;2026-03-23
+P0092;JOAO ALMEIDA MARTINS;963.940.820-20;Sao Joaquim de Bicas;2022-12-05;ativo;(31) 93265-1185;2026-04-17
+P0340;Luiz Lima Vieira;469.581.881-78;Sao Joaquim de Bicas;2019-05-27;ativo;(31) 92953-6903;2026-05-09
+P0472;Vera Silva Ferreira;55968736489;Mateus Leme;2019-06-04;ativo;(31) 99520-3613;2026-05-10
+P0594;Maria Carvalho Almeida;353.568.870-97;Betim;2021-10-01;ativo;(31) 93744-3607;2026-06-08
+P0343;Vera Alves Pereira;733.669.649-50;Florestal;2022-11-27;ativo;(31) 92661-8480;2026-04-03
+P0755;Jose L. M.;121.751.553-55;Itauna;2025-01-21;ativo;(31) 98587-2743;2026-04-26
+P0789;Sandra Ribeiro Rodrigues;552.449.146-22;Florestal;2024-12-11;ativo;(31) 94322-6467;2026-03-08
+P0632;Vera Souza Alves;77151614565;Esmeraldas;2024-11-28;ativo;(31) 96217-5002;2026-04-13
+P0199;Francisco Alves Oliveira;369.838.409-13;Itauna;2023-05-02;ativo;(31) 94894-6872;2026-04-23
+P0351;Bruno Barbosa Barbosa;925.990.614-85;Para de Minas;2019-08-31;ativo;(31) 93654-4020;2026-06-01
+P0517;Felipe Almeida Souza;289.428.997-90;Betim;2022-03-04;ativo;(31) 94181-3964;2026-03-22
+P0088;Carlos Silva Ferreira;197.673.988-88;Juatuba;2019-06-02;ativo;(31) 99735-5134;2026-05-17
+P0312;MARIA VIEIRA FERREIRA;453.983.227-13;Itauna;2024-07-18;ativo;(31) 96314-1610;2026-06-15
+P0552;Paulo Oliveira Oliveira;66028926330;Pitangui;2020-02-19;ativo;(31) 92100-6840;2026-05-04
+P0353;Pedro Almeida Costa;518.209.418-51;Itauna;2018-08-22;ativo;(31) 96111-6670;2026-05-19
+P0357;Luiz Martins Almeida;805.790.392-29;Esmeraldas;2019-10-02;ativo;(31) 94642-8723;2026-05-06
+P8019;Jose Barbosa Ferreira;954.236.815-56;Esmeraldas;2016-05-08;inativo;(31) 97378-4648;
+P0790;Marlene Lopes Silva;52665515920;Para de Minas;2023-08-09;ativo;(31) 97855-6081;2026-06-08
+P0421;Gabriel Lopes Silva;959.878.209-77;Mateus Leme;2019-07-28;ativo;(31) 92662-3487;2026-04-14
+P0440;Marlene Soares Oliveira;11571522213;Pitangui;2025-08-01;ativo;(31) 97230-2123;2026-06-19
+P0079;Marlene Santos Silva;313.469.839-62;ESMERALDAS;2021-06-15;ativo;(31) 99308-7055;2026-03-13
+P0075;Luiz Oliveira Almeida;912.699.654-54;Florestal;2020-01-03;ativo;(31) 92957-5607;2026-03-29
+P0175;Maria Fernandes Fernandes;265.793.860-25;Betim;2022-07-07;ativo;(31) 91198-9515;2026-03-09
+P0269;Bruno  Barbosa  Lopes;214.366.539-41;Mateus Leme;2023-07-05;ativo;(31) 91446-1384;2026-04-07
+P0286;Francisco Alves Pereira;734.671.226-57;PITANGUI;2019-01-25;ativo;(31) 97032-4540;2026-04-21
+P0221;Ana Alves Silva;42067373053;Para de Minas;2024-10-29;ativo;(31) 99358-8683;2026-04-05
+P0237;Marcelo Ribeiro Soares;23191968491;MATEUS LEME;2025-01-24;ativo;(31) 98459-9345;2026-05-31
+P0393;Rodrigo S. C.;13842831541;Florestal;2024-06-06;ativo;(31) 99826-8203;2026-06-08
+P0672; Rafael Lopes Gomes ;96556236919;Sao Joaquim de Bicas;2025-02-22;ativo;(31) 91276-6425;2026-05-16
+P0232;Marlene Costa Oliveira;620.585.737-49;Florestal;2022-01-06;ativo;(31) 92971-3931;2026-06-19
+P0011;MARCELO MARTINS RIBEIRO;404.951.498-16;Pitangui;2022-01-28;ativo;(31) 99976-4757;2026-04-07
+P9007;Rodrigo  Carvalho  Soares;55679181768;PITANGUI;2020-07-19;ativo;(31) 96985-4831;2026-06-15
+P0660;Luiz Vieira Barbosa;846.992.704-83;Sao Joaquim de Bicas;2019-06-05;ativo;(31) 91598-2499;2026-06-06
+P0796;Marlene Costa Martins;670.428.240-57;Florestal;2022-07-15;ativo;(31) 93395-7479;2026-04-13
+P0480;Eduardo Ribeiro Rodrigues;946.690.756-59;Para de Minas;2023-04-17;ativo;(31) 99221-1173;2026-04-01
+P0192;Ana Gomes Vieira;67155664131;Para de Minas;2018-12-18;ativo;(31) 94550-9705;2026-05-20
+P0750; Cleuza Costa Barbosa ;504.125.850-41;Igarape;2021-03-26;ativo;(31) 92152-9818;2026-05-16
+P0297;Francisco Carvalho Rodrigues;783.998.891-21;Igarape;2022-06-24;ativo;(31) 92209-3935;2026-05-03
+P0767;Bruno Rodrigues Gomes;789.200.837-20;Para de Minas;2020-10-31;ativo;(31) 99935-5802;2026-05-01
+P0742;MARIA VIEIRA MARTINS;29829433961;Itauna;2020-10-12;ativo;(31) 95427-2814;2026-04-13
+P0207;Antonio Alves Lima;472.221.399-26;Para de Minas;2019-08-12;ativo;(31) 96300-1463;2026-03-26
+P0679;Rodrigo Almeida Costa;82184765858;Juatuba;2022-10-14;ativo;(31) 95231-9346;2026-04-25
+P0205;Vera S. F.;29995079671;Sao Joaquim de Bicas;2023-08-25;ativo;(31) 97577-4800;2026-03-18
+P0298; Gabriel Vieira Fernandes ;260.884.602-36;Betim;2025-02-03;ativo;(31) 93318-7292;2026-05-09
+P0743;Cleuza Fernandes Fernandes;585.284.988-16;Para de Minas;2023-08-12;ativo;(31) 92397-6863;2026-06-17
+P0143;Daniel Ferreira Almeida;693.844.503-73;Pitangui;2018-11-02;ativo;(31) 93689-3496;2026-05-16
+P0662;Antonio Santos Gomes;735.813.571-70;Florestal;2019-07-26;ativo;(31) 99558-4473;2026-04-13
+P0158;Ana Santos Almeida;89742317890;Betim;2021-09-24;ativo;(31) 92159-4978;2026-03-14
+P0113;Gabriel O. G.;457.960.902-29;Esmeraldas;2024-03-21;ativo;(31) 95567-5154;2026-04-20
+P0348;Lucas Oliveira Barbosa;53130652555;Pitangui;2024-03-19;ativo;(31) 92754-9732;2026-04-05
+P0466;Joao Gomes Ferreira;25575354847;Mateus Leme;2020-06-22;ativo;(31) 93949-8414;2026-04-15
+P0239;Rafael Lopes Fernandes;26453739676;Juatuba;2019-07-15;ativo;(31) 92881-2699;2026-04-14
+P0201;Marcelo M. B.;449.751.426-23;Mateus Leme;2025-03-29;ativo;(31) 96110-6273;2026-05-06
+P0138; Vera Martins Gomes ;578.211.558-20;Florestal;2021-03-04;ativo;(31) 94353-3993;2026-05-05
+P0729;Rafael Martins Barbosa;972.594.851-33;Igarape;2020-04-18;ativo;(31) 99195-1522;2026-05-11
+P0648; Rafael Carvalho Costa ;88110187637;Juatuba;2019-09-01;ativo;(31) 95267-4445;2026-03-22
+P0293;Bruno Fernandes Souza;78439171057;Itauna;2019-10-15;ativo;(31) 94809-1231;2026-05-11
+P9011;Marcos  Fernandes  Almeida;27243158942;ESMERALDAS;2021-08-28;ativo;(31) 98057-4389;2026-04-06
+P0170;Marlene Gomes Ferreira;154.923.926-42;Mateus Leme;2018-06-17;ativo;(31) 92136-4358;2026-04-08
+P0057;Rafael Almeida Gomes;535.467.945-98;Pitangui;2020-04-12;ativo;(31) 95770-6131;2026-03-08
+P0422;Carlos Ferreira Souza;992.783.618-21;Esmeraldas;2023-12-23;ativo;(31) 91594-5964;2026-06-11
+P0574;Luiz  Ribeiro  Pereira;368.989.481-64;Juatuba;2018-08-03;ativo;(31) 97247-8262;2026-03-10
+P0591;Luiz Fernandes Alves;44369984528;Para de Minas;2024-07-30;ativo;(31) 91528-1179;2026-03-25
+P0465;Daniel Alves Carvalho;127.531.465-45;Pitangui;2020-09-10;ativo;(31) 94965-8443;2026-05-27
+P0006;Marcos Soares Almeida;296.822.571-35;Betim;2018-05-02;ativo;(31) 93967-7766;2026-05-03
+P0307;Antonio Alves Gomes;206.770.554-52;Sao Joaquim de Bicas;2021-03-21;ativo;(31) 91348-2362;2026-05-27
+P0765;Pedro Carvalho Lima;98946377039;Igarape;2018-08-03;ativo;(31) 99709-6142;2026-04-01
+P0526;Marcelo Alves Pereira;854.444.206-95;Sao Joaquim de Bicas;2025-07-03;ativo;(31) 93124-4481;2026-03-07
+P0713;Eduardo Soares Martins;248.882.236-89;Pitangui;2024-03-19;ativo;(31) 95963-3151;2026-05-21
